@@ -1,0 +1,25 @@
+@startuml
+' Figura 11.1 - As quatro familias NoSQL (versao compacta, 2 x 2)
+skinparam monochrome true
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontSize 15
+skinparam rectangleRoundCorner 12
+skinparam nodesep 14
+skinparam ranksep 14
+
+rectangle "NoSQL (um guarda-chuva)" as raiz
+
+rectangle "Documentos\n\n{ bateria: B-0101,\n  temperatura: 42.8 }\n\nMongoDB, CouchDB" as doc
+rectangle "Chave-valor\n\n'carga:B-0101' -> 12\n'carga:B-0102' -> 96\n\nRedis (ou Valkey)" as kv
+rectangle "Colunas largas\n\nlinha B-0101 | 08:00 | 08:01\n(muito dado, muitas máquinas)\n\nCassandra, HBase" as col
+rectangle "Grafos\n\n(Otávio) -indicou-> (Zé)\n-comprou-> (B-0101)\n\nNeo4j" as grafo
+
+raiz -[hidden]down-> doc
+raiz -[hidden]down-> kv
+doc -[hidden]right-> kv
+col -[hidden]right-> grafo
+doc -[hidden]down-> col
+kv -[hidden]down-> grafo
+@enduml

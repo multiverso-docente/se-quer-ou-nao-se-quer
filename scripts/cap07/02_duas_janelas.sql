@@ -1,0 +1,65 @@
+-- ============================================================
+-- Se quer ou não se quer? SQL ou NoSQL (vol. 1)
+-- Capítulo 7: Ou tudo, ou nada
+-- Praticódigo, Parte 4: duas pessoas, uma bateria
+-- ============================================================
+-- ESTE ARQUIVO NÃO É PARA RODAR DE UMA VEZ.
+-- Ele precisa de DUAS janelas do MySQL abertas lado a lado: chame-as de A e B.
+--   Windows: abra o MySQL Command Line Client duas vezes.
+--   Máquina virtual: use um segundo terminal (no Ubuntu Server, Alt+F2 abre outro).
+-- Em cada janela, escreva primeiro:  USE e_letrica;
+-- Depois, siga a ordem dos passos, alternando as janelas exatamente como indicado.
+-- ============================================================
+
+-- Janela A: deixe UMA única bateria no estoque.
+-- UPDATE pecas SET estoque_atual = 1 WHERE id = 1;
+
+-- ------------------------------------------------------------
+-- CENA 1: a venda sem cuidado
+-- ------------------------------------------------------------
+-- 1) janela A:
+--    START TRANSACTION;
+--    SELECT estoque_atual FROM pecas WHERE id = 1;            -- A vê: 1 bateria
+--
+-- 2) janela B:
+--    START TRANSACTION;
+--    SELECT estoque_atual FROM pecas WHERE id = 1;            -- B também vê: 1 bateria
+--
+-- 3) janela A:
+--    UPDATE pecas SET estoque_atual = 0 WHERE id = 1;         -- A vende a bateria e grava 0
+--    COMMIT;
+--
+-- 4) janela B:
+--    UPDATE pecas SET estoque_atual = 0 WHERE id = 1;         -- B também "vende" a bateria e grava 0
+--    COMMIT;
+--
+-- Resultado: duas vendas, UMA bateria. O banco não reclamou de nada: cada
+-- transação, olhando só para a sua leitura, achou tudo em ordem.
+-- É a "atualização perdida".
+
+-- Volte ao ponto de partida (na janela A):
+-- UPDATE pecas SET estoque_atual = 1 WHERE id = 1;
+
+-- ------------------------------------------------------------
+-- CENA 2: com a trava FOR UPDATE
+-- ------------------------------------------------------------
+-- 1) janela A:
+--    START TRANSACTION;
+--    SELECT estoque_atual FROM pecas WHERE id = 1 FOR UPDATE; -- A vê 1 bateria E TRANCA a linha
+--
+-- 2) janela B:
+--    START TRANSACTION;
+--    SELECT estoque_atual FROM pecas WHERE id = 1 FOR UPDATE; -- B tenta ver... e FICA ESPERANDO
+--    (a janela "trava"; se passar de uns 50 segundos, o MySQL desiste e avisa)
+--
+-- 3) janela A:
+--    UPDATE pecas SET estoque_atual = estoque_atual - 1 WHERE id = 1;   -- A vende e grava
+--    COMMIT;                                                  -- confirma e DESTRANCA a linha
+--
+-- 4) janela B (agora a resposta chega):
+--    -- B vê: 0 bateria. Decide não vender.
+--    COMMIT;                                                  -- encerra o pacote
+--
+-- Anote: o que apareceu na janela B no passo 2? E no passo 4? Qual valor ela viu?
+--
+-- Para sair, nas duas janelas:  EXIT;

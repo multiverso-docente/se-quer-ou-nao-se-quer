@@ -1,0 +1,39 @@
+CARREGAR A MASSA NO MONGODB (a testar)
+=====================================
+
+Há duas maneiras. Use UMA delas.
+
+--- Maneira 1: importar os arquivos .jsonl (amostra de 20 mil leituras) ---------------
+
+Precisa do programa "mongoimport", que faz parte das "MongoDB Database Tools"
+(instaladas junto com o servidor em alguns sistemas, e separadas em outros: confira
+a documentação oficial; se o comando abaixo disser "não reconhecido", use a Maneira 2).
+
+No terminal do sistema (NÃO dentro do mongosh), na pasta mongodb deste repositório:
+
+    mongoimport --db e_letrica_sensores --collection leituras --drop --file leituras_amostra_20k.jsonl
+    mongoimport --db e_letrica_sensores --collection clientes_baterias --drop --file clientes_baterias.jsonl
+
+As datas vêm no formato {"$date": "..."} e viram datas de verdade no MongoDB.
+
+Conferência, dentro do mongosh:
+
+    use e_letrica_sensores
+    db.leituras.countDocuments()            // esperado: 20000
+    db.clientes_baterias.countDocuments()   // esperado: 685
+
+--- Maneira 2: gerar as leituras com o mongosh (de 20 mil até milhões) -------------
+
+No terminal do sistema, na pasta mongodb:
+
+    mongosh --file gerar_leituras.js
+
+Edite a linha "const TOTAL = 1000000;" antes, se quiser outro tamanho
+(experimente 100000 primeiro). Este gerador cria a coleção "leituras" com a mesma
+estrutura do Capítulo 11. Ele NÃO cria a coleção clientes_baterias.
+
+--- Depois de carregar -----------------------------------------------------------
+
+Capítulo 11: repita as Partes 3, 5 e 6 do capítulo com esta massa: o COLLSCAN contra o
+IXSCAN (db.leituras.createIndex({ bateria: 1 })), e o aggregate por bateria.
+Capítulo 13: compare com a tabela leituras_sensores do MySQL (a mesma ideia, em tabela).

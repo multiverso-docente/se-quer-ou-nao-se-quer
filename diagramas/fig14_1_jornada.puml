@@ -1,0 +1,22 @@
+@startuml
+' Figura 14.1 - A jornada do livro
+skinparam monochrome true
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam rectangleRoundCorner 12
+left to right direction
+
+rectangle "Fundamentos\nCap. 1 a 4\n\ndado, SGBD,\nmodelo relacional, SQL" as f
+rectangle "Projeto\nCap. 5 e 6\n\nrequisitos, modelos,\nnormalização" as p
+rectangle "Garantias\nCap. 7 a 10\n\ntransações, índices,\nsegurança, backup" as g
+rectangle "O outro lado\nCap. 11 e 12\n\nNoSQL, MongoDB,\nCAP e BASE" as n
+rectangle "Decisão\nCap. 13 e 14\n\nescolher, usar os dois,\ndossiê completo" as d
+rectangle "Volume 2\n\nreplicação, alta\ndisponibilidade, nuvem,\nmonitoramento" as v
+
+f --> p
+p --> g
+g --> n
+n --> d
+d --> v
+@enduml

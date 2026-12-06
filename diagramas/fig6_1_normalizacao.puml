@@ -1,0 +1,44 @@
+@startuml
+' Figura 6.1 - Antes e depois da normalização das peças
+skinparam monochrome true
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Arial
+hide circle
+
+rectangle "Antes: a planilha do Nando" {
+  entity estoque_nando {
+    *id : INT <<PK>>
+    --
+    *peca : VARCHAR(80)
+    compatibilidade : VARCHAR(150)
+    *estoque : INT
+    *fornecedor : VARCHAR(80)
+    fornecedor_telefone : VARCHAR(20)
+    fornecedor_endereco : VARCHAR(120)
+  }
+}
+
+rectangle "Depois: três tabelas, cada coisa no seu lugar" {
+  entity fornecedores {
+    *id : INT <<PK>>
+    --
+    *nome : VARCHAR(80) <<UNIQUE>>
+    telefone : VARCHAR(20)
+    endereco : VARCHAR(120)
+  }
+  entity pecas {
+    *id : INT <<PK>>
+    --
+    *nome : VARCHAR(80)
+    *estoque_atual : INT
+    *fornecedor_id : INT <<FK>>
+  }
+  entity pecas_compativeis {
+    *peca_id : INT <<PK, FK>>
+    *modelo : VARCHAR(60) <<PK>>
+  }
+  fornecedores ||--o{ pecas
+  pecas ||--o{ pecas_compativeis
+}
+@enduml

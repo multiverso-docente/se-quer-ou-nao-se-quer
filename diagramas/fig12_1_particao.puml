@@ -1,0 +1,24 @@
+@startuml
+' Figura 12.1 - Particao de rede e janela de inconsistencia
+skinparam monochrome true
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Arial
+
+participant "Central\n(oficina)" as C
+participant "Painel\n(parede)" as P
+
+C -> C : 08h05 - B-0101 chega a 100%
+C -[#black]x P : envio da nova carga\n(rede fora do ar)
+note over C, P : PARTIÇÃO: as duas máquinas funcionam,\nmas não conversam
+P -> P : 08h10 - painel ainda mostra 12%
+note right of P
+  Escolha do sistema:
+  A) responder "12%" com aviso de dado velho
+  C) responder "não sei"
+end note
+...
+C -> P : 08h30 - rede volta: carga = 100%
+P -> P : painel mostra 100%
+note over C, P : Consistência eventual: as cópias voltaram a ser iguais
+@enduml

@@ -1,0 +1,201 @@
+id,nome,estoque_atual,fornecedor_id
+1,Bateria 36V 10Ah,18,2
+2,Bateria 48V 13Ah,52,10
+3,Bateria 48V 20Ah,33,28
+4,Bateria 60V 20Ah,50,29
+5,Bateria 72V 30Ah,11,8
+6,Controlador 36V,51,21
+7,Controlador 48V,38,15
+8,Controlador 60V,52,27
+9,Controlador 72V,0,28
+10,Carregador 36V,10,6
+11,Carregador 48V,30,13
+12,Carregador 60V,44,24
+13,Carregador 72V,10,20
+14,Motor 250W,43,20
+15,Motor 350W,18,21
+16,Motor 500W,39,29
+17,Motor 750W,50,11
+18,Motor 2000W,18,27
+19,Motor 3000W,56,18
+20,Pneu aro 14,46,17
+21,Pneu aro 16,0,18
+22,Pneu aro 18,36,21
+23,Pneu aro 20,6,18
+24,Pneu aro 26,21,12
+25,Pastilha de freio dianteira,44,12
+26,Pastilha de freio traseira,52,15
+27,Display LCD simples,55,22
+28,Display LCD colorido,30,17
+29,Cabo de acelerador,11,14
+30,Cabo de freio,28,30
+31,Cabo de bateria,27,4
+32,Sensor de velocidade,56,19
+33,Sensor de temperatura,47,25
+34,Sensor de pedal,22,30
+35,Câmara de ar aro 14,18,8
+36,Câmara de ar aro 16,16,30
+37,Câmara de ar aro 20,2,23
+38,Câmara de ar aro 26,32,13
+39,Bateria 36V 10Ah (lote 2),3,27
+40,Bateria 48V 13Ah (lote 2),12,16
+41,Bateria 48V 20Ah (lote 2),3,1
+42,Bateria 60V 20Ah (lote 2),36,3
+43,Bateria 72V 30Ah (lote 2),59,21
+44,Controlador 36V (lote 2),38,26
+45,Controlador 48V (lote 2),53,10
+46,Controlador 60V (lote 2),29,2
+47,Controlador 72V (lote 2),45,18
+48,Carregador 36V (lote 2),16,1
+49,Carregador 48V (lote 2),10,26
+50,Carregador 60V (lote 2),43,11
+51,Carregador 72V (lote 2),35,14
+52,Motor 250W (lote 2),19,22
+53,Motor 350W (lote 2),35,26
+54,Motor 500W (lote 2),27,22
+55,Motor 750W (lote 2),35,13
+56,Motor 2000W (lote 2),50,28
+57,Motor 3000W (lote 2),50,25
+58,Pneu aro 14 (lote 2),41,16
+59,Pneu aro 16 (lote 2),58,16
+60,Pneu aro 18 (lote 2),27,24
+61,Pneu aro 20 (lote 2),50,18
+62,Pneu aro 26 (lote 2),14,3
+63,Pastilha de freio dianteira (lote 2),12,18
+64,Pastilha de freio traseira (lote 2),39,16
+65,Display LCD simples (lote 2),16,20
+66,Display LCD colorido (lote 2),14,3
+67,Cabo de acelerador (lote 2),3,26
+68,Cabo de freio (lote 2),10,30
+69,Cabo de bateria (lote 2),1,30
+70,Sensor de velocidade (lote 2),25,15
+71,Sensor de temperatura (lote 2),24,18
+72,Sensor de pedal (lote 2),30,22
+73,Câmara de ar aro 14 (lote 2),49,21
+74,Câmara de ar aro 16 (lote 2),60,7
+75,Câmara de ar aro 20 (lote 2),0,2
+76,Câmara de ar aro 26 (lote 2),32,5
+77,Bateria 36V 10Ah (lote 3),21,8
+78,Bateria 48V 13Ah (lote 3),3,4
+79,Bateria 48V 20Ah (lote 3),52,18
+80,Bateria 60V 20Ah (lote 3),58,16
+81,Bateria 72V 30Ah (lote 3),10,30
+82,Controlador 36V (lote 3),30,13
+83,Controlador 48V (lote 3),19,30
+84,Controlador 60V (lote 3),57,18
+85,Controlador 72V (lote 3),11,4
+86,Carregador 36V (lote 3),17,27
+87,Carregador 48V (lote 3),16,1
+88,Carregador 60V (lote 3),29,27
+89,Carregador 72V (lote 3),26,22
+90,Motor 250W (lote 3),42,6
+91,Motor 350W (lote 3),39,7
+92,Motor 500W (lote 3),25,23
+93,Motor 750W (lote 3),49,7
+94,Motor 2000W (lote 3),9,15
+95,Motor 3000W (lote 3),25,14
+96,Pneu aro 14 (lote 3),40,10
+97,Pneu aro 16 (lote 3),24,24
+98,Pneu aro 18 (lote 3),30,2
+99,Pneu aro 20 (lote 3),31,10
+100,Pneu aro 26 (lote 3),2,6
+101,Pastilha de freio dianteira (lote 3),33,10
+102,Pastilha de freio traseira (lote 3),6,13
+103,Display LCD simples (lote 3),25,3
+104,Display LCD colorido (lote 3),40,25
+105,Cabo de acelerador (lote 3),32,19
+106,Cabo de freio (lote 3),41,21
+107,Cabo de bateria (lote 3),8,14
+108,Sensor de velocidade (lote 3),22,29
+109,Sensor de temperatura (lote 3),52,17
+110,Sensor de pedal (lote 3),15,8
+111,Câmara de ar aro 14 (lote 3),22,6
+112,Câmara de ar aro 16 (lote 3),28,26
+113,Câmara de ar aro 20 (lote 3),12,12
+114,Câmara de ar aro 26 (lote 3),35,9
+115,Bateria 36V 10Ah (lote 4),33,11
+116,Bateria 48V 13Ah (lote 4),36,1
+117,Bateria 48V 20Ah (lote 4),26,28
+118,Bateria 60V 20Ah (lote 4),19,11
+119,Bateria 72V 30Ah (lote 4),43,19
+120,Controlador 36V (lote 4),9,13
+121,Controlador 48V (lote 4),41,23
+122,Controlador 60V (lote 4),60,2
+123,Controlador 72V (lote 4),15,12
+124,Carregador 36V (lote 4),45,7
+125,Carregador 48V (lote 4),51,25
+126,Carregador 60V (lote 4),52,25
+127,Carregador 72V (lote 4),51,24
+128,Motor 250W (lote 4),15,19
+129,Motor 350W (lote 4),25,13
+130,Motor 500W (lote 4),9,11
+131,Motor 750W (lote 4),11,26
+132,Motor 2000W (lote 4),16,28
+133,Motor 3000W (lote 4),44,23
+134,Pneu aro 14 (lote 4),22,1
+135,Pneu aro 16 (lote 4),26,24
+136,Pneu aro 18 (lote 4),47,28
+137,Pneu aro 20 (lote 4),48,1
+138,Pneu aro 26 (lote 4),21,28
+139,Pastilha de freio dianteira (lote 4),11,5
+140,Pastilha de freio traseira (lote 4),0,3
+141,Display LCD simples (lote 4),1,28
+142,Display LCD colorido (lote 4),46,13
+143,Cabo de acelerador (lote 4),22,11
+144,Cabo de freio (lote 4),9,1
+145,Cabo de bateria (lote 4),6,25
+146,Sensor de velocidade (lote 4),30,23
+147,Sensor de temperatura (lote 4),17,8
+148,Sensor de pedal (lote 4),57,24
+149,Câmara de ar aro 14 (lote 4),54,4
+150,Câmara de ar aro 16 (lote 4),18,21
+151,Câmara de ar aro 20 (lote 4),16,2
+152,Câmara de ar aro 26 (lote 4),28,10
+153,Bateria 36V 10Ah (lote 5),42,1
+154,Bateria 48V 13Ah (lote 5),59,1
+155,Bateria 48V 20Ah (lote 5),1,4
+156,Bateria 60V 20Ah (lote 5),4,29
+157,Bateria 72V 30Ah (lote 5),14,7
+158,Controlador 36V (lote 5),4,9
+159,Controlador 48V (lote 5),35,21
+160,Controlador 60V (lote 5),13,14
+161,Controlador 72V (lote 5),50,4
+162,Carregador 36V (lote 5),39,12
+163,Carregador 48V (lote 5),44,21
+164,Carregador 60V (lote 5),54,18
+165,Carregador 72V (lote 5),36,15
+166,Motor 250W (lote 5),46,2
+167,Motor 350W (lote 5),19,18
+168,Motor 500W (lote 5),53,11
+169,Motor 750W (lote 5),2,7
+170,Motor 2000W (lote 5),0,30
+171,Motor 3000W (lote 5),4,29
+172,Pneu aro 14 (lote 5),59,20
+173,Pneu aro 16 (lote 5),52,3
+174,Pneu aro 18 (lote 5),40,15
+175,Pneu aro 20 (lote 5),44,22
+176,Pneu aro 26 (lote 5),17,26
+177,Pastilha de freio dianteira (lote 5),54,17
+178,Pastilha de freio traseira (lote 5),14,18
+179,Display LCD simples (lote 5),29,12
+180,Display LCD colorido (lote 5),21,22
+181,Cabo de acelerador (lote 5),29,4
+182,Cabo de freio (lote 5),27,25
+183,Cabo de bateria (lote 5),1,23
+184,Sensor de velocidade (lote 5),40,16
+185,Sensor de temperatura (lote 5),6,6
+186,Sensor de pedal (lote 5),3,9
+187,Câmara de ar aro 14 (lote 5),2,25
+188,Câmara de ar aro 16 (lote 5),8,2
+189,Câmara de ar aro 20 (lote 5),47,20
+190,Câmara de ar aro 26 (lote 5),13,28
+191,Bateria 36V 10Ah (lote 6),44,25
+192,Bateria 48V 13Ah (lote 6),5,26
+193,Bateria 48V 20Ah (lote 6),18,17
+194,Bateria 60V 20Ah (lote 6),23,26
+195,Bateria 72V 30Ah (lote 6),52,11
+196,Controlador 36V (lote 6),41,30
+197,Controlador 48V (lote 6),50,2
+198,Controlador 60V (lote 6),33,28
+199,Controlador 72V (lote 6),33,15
+200,Carregador 36V (lote 6),53,19

@@ -1,0 +1,20 @@
+@startuml
+' Figura 5.1 - Modelo conceitual da e-létrica (só o negócio: coisas e ligações)
+skinparam monochrome true
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Arial
+hide circle
+hide empty members
+
+entity "Cliente" as cliente
+entity "Veículo" as veiculo
+entity "Ordem de serviço" as ordem
+entity "Técnico" as tecnico
+entity "Peça" as peca
+
+cliente ||--o{ veiculo : possui
+veiculo ||--o{ ordem : recebe
+tecnico ||--o{ ordem : é responsável por
+ordem }o--o{ peca : usa
+@enduml

@@ -1,0 +1,16 @@
+{
+ "clientes": 2000,
+ "veiculos": 2824,
+ "tecnicos": 8,
+ "fornecedores": 30,
+ "pecas": 200,
+ "pecas_compativeis": 382,
+ "ordens_servico": 12000,
+ "itens_ordem": 17984,
+ "baterias_vendidas": 1000,
+ "leituras_sensores": 20000,
+ "soma_valor_ordens": 15101498.83,
+ "ordens_entregues": 11740,
+ "temperatura_maxima": 58,
+ "clientes_com_bateria": 685
+}

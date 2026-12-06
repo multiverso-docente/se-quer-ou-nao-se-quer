@@ -1,0 +1,26 @@
+@startuml
+' Figura 13.1 - A decisao da e-letrica: fonte da verdade e copias derivadas
+skinparam monochrome true
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam rectangleRoundCorner 12
+
+database "MySQL\n(fonte da verdade)\n\nclientes, ordens,\npecas, baterias vendidas,\nresumo diario" as sql
+database "MongoDB\n(leituras brutas,\n90 dias)" as mongo
+rectangle "Sensores\n(1000 baterias)" as sens
+rectangle "Painel da parede\n(copia derivada)" as painel
+rectangle "Backup\n(3-2-1, testado)" as bk
+
+sens --> mongo : leituras\nsegundo a segundo
+mongo --> sql : resumo diario\n(toda noite)
+sql --> painel : copia para exibir\n(pode atrasar)
+sql --> bk
+mongo --> bk
+
+note bottom of sql
+  Gatilho para rever:
+  se o MySQL nao aguentar as leituras,
+  o MongoDB entra; antes disso, nao.
+end note
+@enduml

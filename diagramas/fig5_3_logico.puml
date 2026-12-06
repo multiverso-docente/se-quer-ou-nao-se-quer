@@ -1,0 +1,62 @@
+@startuml
+' Figura 5.3 - Modelo lógico da e-létrica (tabelas, chaves e tipos)
+skinparam monochrome true
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Arial
+hide circle
+
+entity clientes {
+  *id : INT <<PK>>
+  --
+  *nome : VARCHAR(100)
+  telefone : VARCHAR(20)
+}
+
+entity veiculos {
+  *id : INT <<PK>>
+  --
+  *cliente_id : INT <<FK>>
+  *tipo : VARCHAR(20)
+  *modelo : VARCHAR(60)
+  placa : VARCHAR(10)
+}
+
+entity tecnicos {
+  *id : INT <<PK>>
+  --
+  *nome : VARCHAR(100)
+}
+
+entity ordens_servico {
+  *id : INT <<PK>>
+  --
+  *veiculo_id : INT <<FK>>
+  *tecnico_id : INT <<FK>>
+  *data_entrada : DATE
+  *descricao : VARCHAR(120)
+  data_saida : DATE
+  valor : DECIMAL(8,2)
+  *status : VARCHAR(20)
+}
+
+entity pecas {
+  *id : INT <<PK>>
+  --
+  *nome : VARCHAR(80)
+  *estoque_atual : INT
+}
+
+entity itens_ordem {
+  *ordem_id : INT <<PK, FK>>
+  *peca_id : INT <<PK, FK>>
+  --
+  *quantidade : INT
+}
+
+clientes ||--o{ veiculos
+veiculos ||--o{ ordens_servico
+tecnicos ||--o{ ordens_servico
+ordens_servico ||--o{ itens_ordem
+pecas ||--o{ itens_ordem
+@enduml

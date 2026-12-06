@@ -1,0 +1,685 @@
+{"cliente_id": 1, "nome": "Hugo Uchoa Guimarães", "baterias": [{"codigo": "B-0393", "modelo": "antigo", "vendida_em": {"$date": "2024-02-19T00:00:00Z"}}, {"codigo": "B-0680", "modelo": "novo", "vendida_em": {"$date": "2024-12-28T00:00:00Z"}}, {"codigo": "B-0996", "modelo": "novo", "vendida_em": {"$date": "2025-03-01T00:00:00Z"}}]}
+{"cliente_id": 3, "nome": "Kátia Junqueira Coelho", "baterias": [{"codigo": "B-0677", "modelo": "antigo", "vendida_em": {"$date": "2024-07-16T00:00:00Z"}}]}
+{"cliente_id": 10, "nome": "Tiago Barros Borges", "baterias": [{"codigo": "B-0177", "modelo": "antigo", "vendida_em": {"$date": "2026-06-16T00:00:00Z"}}]}
+{"cliente_id": 11, "nome": "Diego Batista Ferraz", "baterias": [{"codigo": "B-0689", "modelo": "antigo", "vendida_em": {"$date": "2026-02-17T00:00:00Z"}}, {"codigo": "B-0973", "modelo": "antigo", "vendida_em": {"$date": "2024-07-16T00:00:00Z"}}, {"codigo": "B-0983", "modelo": "antigo", "vendida_em": {"$date": "2024-11-18T00:00:00Z"}}]}
+{"cliente_id": 13, "nome": "Denise Nunes Fontes", "baterias": [{"codigo": "B-0230", "modelo": "novo", "vendida_em": {"$date": "2025-03-21T00:00:00Z"}}]}
+{"cliente_id": 14, "nome": "Quitéria Andrade Lacerda", "baterias": [{"codigo": "B-0123", "modelo": "antigo", "vendida_em": {"$date": "2024-01-08T00:00:00Z"}}, {"codigo": "B-0965", "modelo": "antigo", "vendida_em": {"$date": "2026-07-26T00:00:00Z"}}]}
+{"cliente_id": 19, "nome": "Quitéria Junqueira Zanetti", "baterias": [{"codigo": "B-0779", "modelo": "antigo", "vendida_em": {"$date": "2025-08-18T00:00:00Z"}}]}
+{"cliente_id": 21, "nome": "Breno Matos Santos", "baterias": [{"codigo": "B-0021", "modelo": "antigo", "vendida_em": {"$date": "2024-02-02T00:00:00Z"}}]}
+{"cliente_id": 23, "nome": "Heitor Fontes Xavier", "baterias": [{"codigo": "B-0755", "modelo": "antigo", "vendida_em": {"$date": "2025-11-12T00:00:00Z"}}]}
+{"cliente_id": 24, "nome": "Tânia Fontes Dantas", "baterias": [{"codigo": "B-0550", "modelo": "novo", "vendida_em": {"$date": "2025-05-05T00:00:00Z"}}]}
+{"cliente_id": 25, "nome": "Breno Junqueira Tavares", "baterias": [{"codigo": "B-0940", "modelo": "novo", "vendida_em": {"$date": "2024-11-29T00:00:00Z"}}]}
+{"cliente_id": 31, "nome": "Lucas Inácio Ferraz", "baterias": [{"codigo": "B-0296", "modelo": "novo", "vendida_em": {"$date": "2025-04-19T00:00:00Z"}}, {"codigo": "B-0924", "modelo": "novo", "vendida_em": {"$date": "2024-06-04T00:00:00Z"}}]}
+{"cliente_id": 33, "nome": "Rafael Tavares Farias", "baterias": [{"codigo": "B-0267", "modelo": "antigo", "vendida_em": {"$date": "2025-11-24T00:00:00Z"}}]}
+{"cliente_id": 36, "nome": "Olívia Esperança Moraes", "baterias": [{"codigo": "B-0133", "modelo": "antigo", "vendida_em": {"$date": "2025-03-08T00:00:00Z"}}, {"codigo": "B-0808", "modelo": "novo", "vendida_em": {"$date": "2024-01-19T00:00:00Z"}}]}
+{"cliente_id": 37, "nome": "Tânia Guimarães Santos", "baterias": [{"codigo": "B-0048", "modelo": "novo", "vendida_em": {"$date": "2025-10-04T00:00:00Z"}}, {"codigo": "B-0073", "modelo": "antigo", "vendida_em": {"$date": "2024-05-13T00:00:00Z"}}, {"codigo": "B-0742", "modelo": "novo", "vendida_em": {"$date": "2026-06-30T00:00:00Z"}}]}
+{"cliente_id": 38, "nome": "Renato Klein Ibrahim", "baterias": [{"codigo": "B-0707", "modelo": "antigo", "vendida_em": {"$date": "2025-02-02T00:00:00Z"}}]}
+{"cliente_id": 45, "nome": "Heitor Nogueira Batista", "baterias": [{"codigo": "B-0455", "modelo": "antigo", "vendida_em": {"$date": "2025-02-04T00:00:00Z"}}]}
+{"cliente_id": 46, "nome": "Marta Oliveira Valadares", "baterias": [{"codigo": "B-0330", "modelo": "novo", "vendida_em": {"$date": "2025-09-02T00:00:00Z"}}]}
+{"cliente_id": 49, "nome": "Elaine Borges Valadares", "baterias": [{"codigo": "B-0572", "modelo": "novo", "vendida_em": {"$date": "2024-04-28T00:00:00Z"}}, {"codigo": "B-0750", "modelo": "novo", "vendida_em": {"$date": "2024-11-21T00:00:00Z"}}]}
+{"cliente_id": 51, "nome": "Karina Tavares Lopes", "baterias": [{"codigo": "B-0218", "modelo": "novo", "vendida_em": {"$date": "2026-05-20T00:00:00Z"}}, {"codigo": "B-0340", "modelo": "novo", "vendida_em": {"$date": "2026-01-16T00:00:00Z"}}, {"codigo": "B-0538", "modelo": "novo", "vendida_em": {"$date": "2026-07-15T00:00:00Z"}}, {"codigo": "B-0657", "modelo": "antigo", "vendida_em": {"$date": "2024-07-14T00:00:00Z"}}]}
+{"cliente_id": 53, "nome": "Tiago Lopes Werneck", "baterias": [{"codigo": "B-0029", "modelo": "antigo", "vendida_em": {"$date": "2026-09-25T00:00:00Z"}}, {"codigo": "B-0539", "modelo": "antigo", "vendida_em": {"$date": "2025-12-15T00:00:00Z"}}]}
+{"cliente_id": 60, "nome": "Wagner Junqueira Valadares", "baterias": [{"codigo": "B-0866", "modelo": "novo", "vendida_em": {"$date": "2024-06-04T00:00:00Z"}}]}
+{"cliente_id": 61, "nome": "Nelson Henrique Paiva", "baterias": [{"codigo": "B-0143", "modelo": "antigo", "vendida_em": {"$date": "2024-07-01T00:00:00Z"}}]}
+{"cliente_id": 62, "nome": "Denise Lacerda Coelho", "baterias": [{"codigo": "B-0718", "modelo": "novo", "vendida_em": {"$date": "2026-08-16T00:00:00Z"}}, {"codigo": "B-0776", "modelo": "novo", "vendida_em": {"$date": "2025-01-29T00:00:00Z"}}]}
+{"cliente_id": 64, "nome": "Gabriela Queiroz Gomes", "baterias": [{"codigo": "B-0266", "modelo": "novo", "vendida_em": {"$date": "2026-09-06T00:00:00Z"}}]}
+{"cliente_id": 65, "nome": "Gabriela Valadares Duarte", "baterias": [{"codigo": "B-0076", "modelo": "novo", "vendida_em": {"$date": "2025-02-25T00:00:00Z"}}, {"codigo": "B-0156", "modelo": "novo", "vendida_em": {"$date": "2025-04-06T00:00:00Z"}}, {"codigo": "B-0637", "modelo": "antigo", "vendida_em": {"$date": "2025-10-08T00:00:00Z"}}]}
+{"cliente_id": 69, "nome": "Adriana Macedo Queiroz", "baterias": [{"codigo": "B-0879", "modelo": "antigo", "vendida_em": {"$date": "2026-09-30T00:00:00Z"}}]}
+{"cliente_id": 75, "nome": "Breno Valadares Henrique", "baterias": [{"codigo": "B-0254", "modelo": "novo", "vendida_em": {"$date": "2025-07-16T00:00:00Z"}}, {"codigo": "B-0453", "modelo": "antigo", "vendida_em": {"$date": "2024-11-11T00:00:00Z"}}]}
+{"cliente_id": 81, "nome": "Daniel Coelho Henrique", "baterias": [{"codigo": "B-0026", "modelo": "novo", "vendida_em": {"$date": "2026-08-05T00:00:00Z"}}, {"codigo": "B-0181", "modelo": "antigo", "vendida_em": {"$date": "2024-05-30T00:00:00Z"}}, {"codigo": "B-0269", "modelo": "antigo", "vendida_em": {"$date": "2026-10-04T00:00:00Z"}}]}
+{"cliente_id": 83, "nome": "Marta Salgado Salgado", "baterias": [{"codigo": "B-0471", "modelo": "antigo", "vendida_em": {"$date": "2025-10-22T00:00:00Z"}}, {"codigo": "B-0531", "modelo": "antigo", "vendida_em": {"$date": "2024-05-24T00:00:00Z"}}]}
+{"cliente_id": 84, "nome": "Breno Moraes Ibrahim", "baterias": [{"codigo": "B-0856", "modelo": "novo", "vendida_em": {"$date": "2024-12-13T00:00:00Z"}}]}
+{"cliente_id": 86, "nome": "Edson Ibrahim Lopes", "baterias": [{"codigo": "B-0059", "modelo": "antigo", "vendida_em": {"$date": "2024-12-09T00:00:00Z"}}, {"codigo": "B-0386", "modelo": "novo", "vendida_em": {"$date": "2026-06-05T00:00:00Z"}}]}
+{"cliente_id": 90, "nome": "Úrsula Ibrahim Rocha", "baterias": [{"codigo": "B-0112", "modelo": "novo", "vendida_em": {"$date": "2024-04-13T00:00:00Z"}}]}
+{"cliente_id": 91, "nome": "Leonardo Junqueira Cardoso", "baterias": [{"codigo": "B-0801", "modelo": "antigo", "vendida_em": {"$date": "2024-07-07T00:00:00Z"}}]}
+{"cliente_id": 92, "nome": "Vitor Rocha Holanda", "baterias": [{"codigo": "B-0569", "modelo": "antigo", "vendida_em": {"$date": "2026-04-25T00:00:00Z"}}, {"codigo": "B-0591", "modelo": "antigo", "vendida_em": {"$date": "2024-10-03T00:00:00Z"}}]}
+{"cliente_id": 97, "nome": "Wagner Dantas Rocha", "baterias": [{"codigo": "B-0665", "modelo": "antigo", "vendida_em": {"$date": "2026-10-05T00:00:00Z"}}, {"codigo": "B-0787", "modelo": "antigo", "vendida_em": {"$date": "2024-04-08T00:00:00Z"}}]}
+{"cliente_id": 102, "nome": "Irene Coelho Queiroz", "baterias": [{"codigo": "B-0408", "modelo": "novo", "vendida_em": {"$date": "2026-10-02T00:00:00Z"}}]}
+{"cliente_id": 108, "nome": "Renato Matos Klein", "baterias": [{"codigo": "B-0055", "modelo": "antigo", "vendida_em": {"$date": "2026-09-19T00:00:00Z"}}]}
+{"cliente_id": 109, "nome": "Irene Santos Werneck", "baterias": [{"codigo": "B-0115", "modelo": "antigo", "vendida_em": {"$date": "2026-01-25T00:00:00Z"}}, {"codigo": "B-0466", "modelo": "novo", "vendida_em": {"$date": "2024-09-30T00:00:00Z"}}]}
+{"cliente_id": 115, "nome": "Eduarda Xavier Teixeira", "baterias": [{"codigo": "B-0404", "modelo": "novo", "vendida_em": {"$date": "2026-04-25T00:00:00Z"}}, {"codigo": "B-0814", "modelo": "novo", "vendida_em": {"$date": "2026-03-16T00:00:00Z"}}]}
+{"cliente_id": 116, "nome": "João Nunes Paiva", "baterias": [{"codigo": "B-0018", "modelo": "novo", "vendida_em": {"$date": "2026-10-09T00:00:00Z"}}]}
+{"cliente_id": 117, "nome": "Gabriela Uchoa Fontes", "baterias": [{"codigo": "B-0797", "modelo": "antigo", "vendida_em": {"$date": "2025-12-16T00:00:00Z"}}]}
+{"cliente_id": 120, "nome": "Heitor Pereira Werneck", "baterias": [{"codigo": "B-0668", "modelo": "novo", "vendida_em": {"$date": "2024-01-07T00:00:00Z"}}]}
+{"cliente_id": 124, "nome": "Úrsula Coelho Tavares", "baterias": [{"codigo": "B-0684", "modelo": "novo", "vendida_em": {"$date": "2026-08-18T00:00:00Z"}}]}
+{"cliente_id": 131, "nome": "Olívia Vasconcelos Jardim", "baterias": [{"codigo": "B-0530", "modelo": "novo", "vendida_em": {"$date": "2025-07-29T00:00:00Z"}}, {"codigo": "B-0571", "modelo": "antigo", "vendida_em": {"$date": "2026-05-07T00:00:00Z"}}]}
+{"cliente_id": 134, "nome": "Vitor Gomes Valadares", "baterias": [{"codigo": "B-0285", "modelo": "antigo", "vendida_em": {"$date": "2025-11-07T00:00:00Z"}}]}
+{"cliente_id": 135, "nome": "Heitor Nogueira Batista", "baterias": [{"codigo": "B-0079", "modelo": "antigo", "vendida_em": {"$date": "2024-05-04T00:00:00Z"}}]}
+{"cliente_id": 137, "nome": "Rafael Junqueira Amaral", "baterias": [{"codigo": "B-0556", "modelo": "novo", "vendida_em": {"$date": "2024-12-10T00:00:00Z"}}]}
+{"cliente_id": 141, "nome": "Bruno Macedo Nogueira", "baterias": [{"codigo": "B-0162", "modelo": "novo", "vendida_em": {"$date": "2026-02-26T00:00:00Z"}}, {"codigo": "B-0373", "modelo": "antigo", "vendida_em": {"$date": "2025-04-02T00:00:00Z"}}, {"codigo": "B-0489", "modelo": "antigo", "vendida_em": {"$date": "2024-10-12T00:00:00Z"}}]}
+{"cliente_id": 145, "nome": "Nelson Nunes Valadares", "baterias": [{"codigo": "B-0893", "modelo": "antigo", "vendida_em": {"$date": "2025-12-07T00:00:00Z"}}]}
+{"cliente_id": 146, "nome": "Felipe Lacerda Andrade", "baterias": [{"codigo": "B-0587", "modelo": "antigo", "vendida_em": {"$date": "2024-10-17T00:00:00Z"}}]}
+{"cliente_id": 151, "nome": "Fábio Uchoa Queiroz", "baterias": [{"codigo": "B-0391", "modelo": "antigo", "vendida_em": {"$date": "2025-02-27T00:00:00Z"}}]}
+{"cliente_id": 158, "nome": "Úrsula Fontes Uchoa", "baterias": [{"codigo": "B-0063", "modelo": "antigo", "vendida_em": {"$date": "2024-07-27T00:00:00Z"}}]}
+{"cliente_id": 159, "nome": "Leonardo Esteves Junqueira", "baterias": [{"codigo": "B-0526", "modelo": "novo", "vendida_em": {"$date": "2024-10-04T00:00:00Z"}}]}
+{"cliente_id": 160, "nome": "Heitor Holanda Yamada", "baterias": [{"codigo": "B-0336", "modelo": "novo", "vendida_em": {"$date": "2025-08-16T00:00:00Z"}}, {"codigo": "B-0520", "modelo": "novo", "vendida_em": {"$date": "2025-02-10T00:00:00Z"}}]}
+{"cliente_id": 164, "nome": "Jorge Valadares Uchoa", "baterias": [{"codigo": "B-0056", "modelo": "novo", "vendida_em": {"$date": "2026-08-10T00:00:00Z"}}]}
+{"cliente_id": 167, "nome": "Isabela Tavares Lacerda", "baterias": [{"codigo": "B-0095", "modelo": "antigo", "vendida_em": {"$date": "2025-08-30T00:00:00Z"}}, {"codigo": "B-0251", "modelo": "antigo", "vendida_em": {"$date": "2025-03-22T00:00:00Z"}}, {"codigo": "B-0521", "modelo": "antigo", "vendida_em": {"$date": "2024-03-28T00:00:00Z"}}]}
+{"cliente_id": 168, "nome": "Rafael Teixeira Lopes", "baterias": [{"codigo": "B-0352", "modelo": "novo", "vendida_em": {"$date": "2024-01-10T00:00:00Z"}}, {"codigo": "B-0945", "modelo": "antigo", "vendida_em": {"$date": "2024-10-11T00:00:00Z"}}]}
+{"cliente_id": 173, "nome": "Irene Ferraz Dantas", "baterias": [{"codigo": "B-0262", "modelo": "novo", "vendida_em": {"$date": "2024-12-17T00:00:00Z"}}]}
+{"cliente_id": 174, "nome": "Úrsula Jardim Borges", "baterias": [{"codigo": "B-0179", "modelo": "antigo", "vendida_em": {"$date": "2024-10-24T00:00:00Z"}}]}
+{"cliente_id": 175, "nome": "Elaine Almeida Duarte", "baterias": [{"codigo": "B-0937", "modelo": "antigo", "vendida_em": {"$date": "2025-06-05T00:00:00Z"}}]}
+{"cliente_id": 177, "nome": "Denise Barros Klein", "baterias": [{"codigo": "B-0004", "modelo": "novo", "vendida_em": {"$date": "2026-10-01T00:00:00Z"}}]}
+{"cliente_id": 180, "nome": "Ximena Klein Inácio", "baterias": [{"codigo": "B-0839", "modelo": "antigo", "vendida_em": {"$date": "2025-10-01T00:00:00Z"}}]}
+{"cliente_id": 185, "nome": "Leonardo Nogueira Salgado", "baterias": [{"codigo": "B-0415", "modelo": "antigo", "vendida_em": {"$date": "2024-09-06T00:00:00Z"}}, {"codigo": "B-0962", "modelo": "novo", "vendida_em": {"$date": "2024-04-14T00:00:00Z"}}]}
+{"cliente_id": 189, "nome": "Fábio Ibrahim Gomes", "baterias": [{"codigo": "B-0553", "modelo": "antigo", "vendida_em": {"$date": "2025-02-24T00:00:00Z"}}]}
+{"cliente_id": 193, "nome": "Diego Werneck Inácio", "baterias": [{"codigo": "B-0320", "modelo": "novo", "vendida_em": {"$date": "2024-08-11T00:00:00Z"}}]}
+{"cliente_id": 194, "nome": "Gabriela Ribeiro Santos", "baterias": [{"codigo": "B-0994", "modelo": "novo", "vendida_em": {"$date": "2026-05-27T00:00:00Z"}}]}
+{"cliente_id": 196, "nome": "Kátia Gomes Yamada", "baterias": [{"codigo": "B-0624", "modelo": "novo", "vendida_em": {"$date": "2024-04-29T00:00:00Z"}}]}
+{"cliente_id": 198, "nome": "Úrsula Ibrahim Barros", "baterias": [{"codigo": "B-0119", "modelo": "antigo", "vendida_em": {"$date": "2026-08-09T00:00:00Z"}}, {"codigo": "B-0575", "modelo": "antigo", "vendida_em": {"$date": "2024-01-24T00:00:00Z"}}]}
+{"cliente_id": 200, "nome": "Carla Domingues Esteves", "baterias": [{"codigo": "B-0682", "modelo": "novo", "vendida_em": {"$date": "2025-09-08T00:00:00Z"}}]}
+{"cliente_id": 201, "nome": "Hugo Coelho Vasconcelos", "baterias": [{"codigo": "B-0667", "modelo": "antigo", "vendida_em": {"$date": "2024-11-16T00:00:00Z"}}]}
+{"cliente_id": 203, "nome": "Zélia Pereira Guimarães", "baterias": [{"codigo": "B-0586", "modelo": "novo", "vendida_em": {"$date": "2025-05-03T00:00:00Z"}}]}
+{"cliente_id": 206, "nome": "Elaine Moraes Yamada", "baterias": [{"codigo": "B-0989", "modelo": "antigo", "vendida_em": {"$date": "2025-03-18T00:00:00Z"}}]}
+{"cliente_id": 207, "nome": "Bruno Fontes Nogueira", "baterias": [{"codigo": "B-0515", "modelo": "antigo", "vendida_em": {"$date": "2024-09-15T00:00:00Z"}}]}
+{"cliente_id": 211, "nome": "Heitor Henrique Lacerda", "baterias": [{"codigo": "B-0584", "modelo": "novo", "vendida_em": {"$date": "2025-09-22T00:00:00Z"}}]}
+{"cliente_id": 212, "nome": "Lucas Esteves Junqueira", "baterias": [{"codigo": "B-0042", "modelo": "novo", "vendida_em": {"$date": "2026-09-22T00:00:00Z"}}]}
+{"cliente_id": 214, "nome": "Ana Pereira Matos", "baterias": [{"codigo": "B-0248", "modelo": "novo", "vendida_em": {"$date": "2025-07-13T00:00:00Z"}}]}
+{"cliente_id": 219, "nome": "Tânia Dantas Guimarães", "baterias": [{"codigo": "B-0185", "modelo": "antigo", "vendida_em": {"$date": "2024-07-02T00:00:00Z"}}, {"codigo": "B-0414", "modelo": "novo", "vendida_em": {"$date": "2024-08-10T00:00:00Z"}}]}
+{"cliente_id": 221, "nome": "Felipe Klein Salgado", "baterias": [{"codigo": "B-0301", "modelo": "antigo", "vendida_em": {"$date": "2026-07-06T00:00:00Z"}}]}
+{"cliente_id": 222, "nome": "Nelson Almeida Santos", "baterias": [{"codigo": "B-0219", "modelo": "antigo", "vendida_em": {"$date": "2026-05-21T00:00:00Z"}}]}
+{"cliente_id": 227, "nome": "Paulo Cardoso Almeida", "baterias": [{"codigo": "B-0623", "modelo": "antigo", "vendida_em": {"$date": "2024-03-16T00:00:00Z"}}]}
+{"cliente_id": 233, "nome": "Edson Pereira Esperança", "baterias": [{"codigo": "B-0877", "modelo": "antigo", "vendida_em": {"$date": "2025-02-01T00:00:00Z"}}, {"codigo": "B-0917", "modelo": "antigo", "vendida_em": {"$date": "2024-01-12T00:00:00Z"}}]}
+{"cliente_id": 235, "nome": "Ana Yamada Ferraz", "baterias": [{"codigo": "B-0369", "modelo": "antigo", "vendida_em": {"$date": "2025-12-14T00:00:00Z"}}]}
+{"cliente_id": 239, "nome": "Paulo Teixeira Nunes", "baterias": [{"codigo": "B-0191", "modelo": "antigo", "vendida_em": {"$date": "2025-01-17T00:00:00Z"}}, {"codigo": "B-0447", "modelo": "antigo", "vendida_em": {"$date": "2025-01-12T00:00:00Z"}}]}
+{"cliente_id": 247, "nome": "Cíntia Moraes Henrique", "baterias": [{"codigo": "B-0098", "modelo": "novo", "vendida_em": {"$date": "2025-04-21T00:00:00Z"}}]}
+{"cliente_id": 252, "nome": "Bruno Nogueira Nogueira", "baterias": [{"codigo": "B-0281", "modelo": "antigo", "vendida_em": {"$date": "2024-08-29T00:00:00Z"}}]}
+{"cliente_id": 254, "nome": "Gabriela Oliveira Yamada", "baterias": [{"codigo": "B-0187", "modelo": "antigo", "vendida_em": {"$date": "2026-02-13T00:00:00Z"}}, {"codigo": "B-0363", "modelo": "antigo", "vendida_em": {"$date": "2024-06-29T00:00:00Z"}}]}
+{"cliente_id": 257, "nome": "Yara Amaral Queiroz", "baterias": [{"codigo": "B-0426", "modelo": "novo", "vendida_em": {"$date": "2025-01-05T00:00:00Z"}}]}
+{"cliente_id": 262, "nome": "Caio Cardoso Nunes", "baterias": [{"codigo": "B-0086", "modelo": "novo", "vendida_em": {"$date": "2025-12-16T00:00:00Z"}}, {"codigo": "B-0321", "modelo": "antigo", "vendida_em": {"$date": "2025-11-17T00:00:00Z"}}]}
+{"cliente_id": 264, "nome": "Giovana Santos Tavares", "baterias": [{"codigo": "B-0775", "modelo": "antigo", "vendida_em": {"$date": "2024-08-15T00:00:00Z"}}]}
+{"cliente_id": 269, "nome": "Paulo Nogueira Lopes", "baterias": [{"codigo": "B-0709", "modelo": "antigo", "vendida_em": {"$date": "2026-07-28T00:00:00Z"}}]}
+{"cliente_id": 271, "nome": "Ximena Barros Inácio", "baterias": [{"codigo": "B-0436", "modelo": "novo", "vendida_em": {"$date": "2024-11-08T00:00:00Z"}}]}
+{"cliente_id": 274, "nome": "Adriana Pereira Uchoa", "baterias": [{"codigo": "B-0397", "modelo": "antigo", "vendida_em": {"$date": "2026-10-04T00:00:00Z"}}]}
+{"cliente_id": 279, "nome": "João Campos Dantas", "baterias": [{"codigo": "B-0446", "modelo": "novo", "vendida_em": {"$date": "2026-07-13T00:00:00Z"}}]}
+{"cliente_id": 282, "nome": "Fábio Duarte Campos", "baterias": [{"codigo": "B-0486", "modelo": "novo", "vendida_em": {"$date": "2024-11-30T00:00:00Z"}}]}
+{"cliente_id": 284, "nome": "Breno Rocha Esteves", "baterias": [{"codigo": "B-0710", "modelo": "novo", "vendida_em": {"$date": "2025-04-27T00:00:00Z"}}]}
+{"cliente_id": 285, "nome": "Heitor Pereira Batista", "baterias": [{"codigo": "B-0560", "modelo": "novo", "vendida_em": {"$date": "2026-04-05T00:00:00Z"}}, {"codigo": "B-0688", "modelo": "novo", "vendida_em": {"$date": "2026-10-12T00:00:00Z"}}]}
+{"cliente_id": 288, "nome": "Tânia Oliveira Xavier", "baterias": [{"codigo": "B-0122", "modelo": "novo", "vendida_em": {"$date": "2026-07-27T00:00:00Z"}}, {"codigo": "B-0600", "modelo": "novo", "vendida_em": {"$date": "2025-02-15T00:00:00Z"}}, {"codigo": "B-0782", "modelo": "novo", "vendida_em": {"$date": "2025-12-04T00:00:00Z"}}]}
+{"cliente_id": 290, "nome": "Breno Paiva Moraes", "baterias": [{"codigo": "B-0802", "modelo": "novo", "vendida_em": {"$date": "2025-06-22T00:00:00Z"}}]}
+{"cliente_id": 292, "nome": "Adriana Queiroz Cardoso", "baterias": [{"codigo": "B-0795", "modelo": "antigo", "vendida_em": {"$date": "2024-01-11T00:00:00Z"}}, {"codigo": "B-0978", "modelo": "novo", "vendida_em": {"$date": "2025-02-14T00:00:00Z"}}]}
+{"cliente_id": 293, "nome": "Quitéria Holanda Dantas", "baterias": [{"codigo": "B-0002", "modelo": "novo", "vendida_em": {"$date": "2025-10-17T00:00:00Z"}}, {"codigo": "B-0476", "modelo": "novo", "vendida_em": {"$date": "2026-01-23T00:00:00Z"}}, {"codigo": "B-0908", "modelo": "novo", "vendida_em": {"$date": "2026-02-03T00:00:00Z"}}]}
+{"cliente_id": 294, "nome": "Caio Queiroz Nogueira", "baterias": [{"codigo": "B-0986", "modelo": "novo", "vendida_em": {"$date": "2026-02-17T00:00:00Z"}}]}
+{"cliente_id": 297, "nome": "Mariana Nunes Nunes", "baterias": [{"codigo": "B-0290", "modelo": "novo", "vendida_em": {"$date": "2026-07-24T00:00:00Z"}}]}
+{"cliente_id": 302, "nome": "Kátia Yamada Werneck", "baterias": [{"codigo": "B-0517", "modelo": "antigo", "vendida_em": {"$date": "2025-08-28T00:00:00Z"}}]}
+{"cliente_id": 303, "nome": "Yara Domingues Werneck", "baterias": [{"codigo": "B-0723", "modelo": "antigo", "vendida_em": {"$date": "2024-09-09T00:00:00Z"}}]}
+{"cliente_id": 304, "nome": "Ana Xavier Andrade", "baterias": [{"codigo": "B-0259", "modelo": "antigo", "vendida_em": {"$date": "2024-01-09T00:00:00Z"}}, {"codigo": "B-0664", "modelo": "novo", "vendida_em": {"$date": "2024-04-22T00:00:00Z"}}]}
+{"cliente_id": 308, "nome": "Nelson Nogueira Duarte", "baterias": [{"codigo": "B-0481", "modelo": "antigo", "vendida_em": {"$date": "2026-08-09T00:00:00Z"}}]}
+{"cliente_id": 313, "nome": "Gabriela Esteves Moraes", "baterias": [{"codigo": "B-0735", "modelo": "antigo", "vendida_em": {"$date": "2024-11-27T00:00:00Z"}}]}
+{"cliente_id": 314, "nome": "Isabela Campos Junqueira", "baterias": [{"codigo": "B-0693", "modelo": "antigo", "vendida_em": {"$date": "2025-06-21T00:00:00Z"}}]}
+{"cliente_id": 315, "nome": "Adriana Xavier Junqueira", "baterias": [{"codigo": "B-0395", "modelo": "antigo", "vendida_em": {"$date": "2024-03-18T00:00:00Z"}}]}
+{"cliente_id": 324, "nome": "Mariana Dantas Yamada", "baterias": [{"codigo": "B-0838", "modelo": "novo", "vendida_em": {"$date": "2025-04-07T00:00:00Z"}}]}
+{"cliente_id": 327, "nome": "Mariana Vasconcelos Queiroz", "baterias": [{"codigo": "B-0227", "modelo": "antigo", "vendida_em": {"$date": "2026-07-26T00:00:00Z"}}]}
+{"cliente_id": 329, "nome": "Tânia Oliveira Dantas", "baterias": [{"codigo": "B-0268", "modelo": "novo", "vendida_em": {"$date": "2025-07-03T00:00:00Z"}}, {"codigo": "B-0423", "modelo": "antigo", "vendida_em": {"$date": "2025-08-25T00:00:00Z"}}, {"codigo": "B-0780", "modelo": "novo", "vendida_em": {"$date": "2025-10-29T00:00:00Z"}}]}
+{"cliente_id": 332, "nome": "Lucas Salgado Esperança", "baterias": [{"codigo": "B-0274", "modelo": "novo", "vendida_em": {"$date": "2026-05-21T00:00:00Z"}}, {"codigo": "B-0695", "modelo": "antigo", "vendida_em": {"$date": "2026-07-16T00:00:00Z"}}]}
+{"cliente_id": 337, "nome": "João Ribeiro Dantas", "baterias": [{"codigo": "B-0345", "modelo": "antigo", "vendida_em": {"$date": "2024-04-09T00:00:00Z"}}, {"codigo": "B-0366", "modelo": "novo", "vendida_em": {"$date": "2025-04-04T00:00:00Z"}}]}
+{"cliente_id": 342, "nome": "Irene Almeida Barros", "baterias": [{"codigo": "B-0334", "modelo": "novo", "vendida_em": {"$date": "2024-03-07T00:00:00Z"}}, {"codigo": "B-0628", "modelo": "novo", "vendida_em": {"$date": "2026-09-28T00:00:00Z"}}, {"codigo": "B-0773", "modelo": "antigo", "vendida_em": {"$date": "2025-05-15T00:00:00Z"}}]}
+{"cliente_id": 343, "nome": "Bruno Rocha Uchoa", "baterias": [{"codigo": "B-0585", "modelo": "antigo", "vendida_em": {"$date": "2025-03-01T00:00:00Z"}}]}
+{"cliente_id": 346, "nome": "Sílvia Lacerda Borges", "baterias": [{"codigo": "B-0328", "modelo": "novo", "vendida_em": {"$date": "2024-01-21T00:00:00Z"}}]}
+{"cliente_id": 350, "nome": "Breno Dantas Valadares", "baterias": [{"codigo": "B-0981", "modelo": "antigo", "vendida_em": {"$date": "2024-06-27T00:00:00Z"}}]}
+{"cliente_id": 352, "nome": "Hugo Borges Salgado", "baterias": [{"codigo": "B-0096", "modelo": "novo", "vendida_em": {"$date": "2025-01-14T00:00:00Z"}}, {"codigo": "B-0168", "modelo": "novo", "vendida_em": {"$date": "2025-04-30T00:00:00Z"}}, {"codigo": "B-0311", "modelo": "antigo", "vendida_em": {"$date": "2024-03-04T00:00:00Z"}}, {"codigo": "B-0318", "modelo": "novo", "vendida_em": {"$date": "2026-09-06T00:00:00Z"}}]}
+{"cliente_id": 355, "nome": "Sílvia Almeida Henrique", "baterias": [{"codigo": "B-0746", "modelo": "novo", "vendida_em": {"$date": "2026-07-26T00:00:00Z"}}]}
+{"cliente_id": 356, "nome": "Elaine Werneck Lopes", "baterias": [{"codigo": "B-0474", "modelo": "novo", "vendida_em": {"$date": "2024-07-17T00:00:00Z"}}]}
+{"cliente_id": 366, "nome": "Carla Ribeiro Coelho", "baterias": [{"codigo": "B-0566", "modelo": "novo", "vendida_em": {"$date": "2024-02-12T00:00:00Z"}}, {"codigo": "B-0674", "modelo": "novo", "vendida_em": {"$date": "2026-05-05T00:00:00Z"}}, {"codigo": "B-0932", "modelo": "novo", "vendida_em": {"$date": "2026-06-15T00:00:00Z"}}]}
+{"cliente_id": 369, "nome": "Giovana Batista Domingues", "baterias": [{"codigo": "B-0233", "modelo": "antigo", "vendida_em": {"$date": "2025-06-20T00:00:00Z"}}, {"codigo": "B-0411", "modelo": "antigo", "vendida_em": {"$date": "2024-01-01T00:00:00Z"}}, {"codigo": "B-0461", "modelo": "antigo", "vendida_em": {"$date": "2025-10-18T00:00:00Z"}}]}
+{"cliente_id": 378, "nome": "Denise Junqueira Amaral", "baterias": [{"codigo": "B-0479", "modelo": "antigo", "vendida_em": {"$date": "2026-01-29T00:00:00Z"}}, {"codigo": "B-0722", "modelo": "novo", "vendida_em": {"$date": "2026-02-26T00:00:00Z"}}, {"codigo": "B-0809", "modelo": "antigo", "vendida_em": {"$date": "2025-01-26T00:00:00Z"}}]}
+{"cliente_id": 381, "nome": "Bruno Fontes Duarte", "baterias": [{"codigo": "B-0236", "modelo": "novo", "vendida_em": {"$date": "2024-12-22T00:00:00Z"}}, {"codigo": "B-0370", "modelo": "novo", "vendida_em": {"$date": "2026-01-28T00:00:00Z"}}, {"codigo": "B-0854", "modelo": "novo", "vendida_em": {"$date": "2024-11-19T00:00:00Z"}}]}
+{"cliente_id": 385, "nome": "Mariana Cardoso Teixeira", "baterias": [{"codigo": "B-0488", "modelo": "novo", "vendida_em": {"$date": "2024-11-05T00:00:00Z"}}, {"codigo": "B-0784", "modelo": "novo", "vendida_em": {"$date": "2024-04-29T00:00:00Z"}}]}
+{"cliente_id": 387, "nome": "Adriana Borges Zanetti", "baterias": [{"codigo": "B-0097", "modelo": "antigo", "vendida_em": {"$date": "2025-03-27T00:00:00Z"}}, {"codigo": "B-0579", "modelo": "antigo", "vendida_em": {"$date": "2024-05-20T00:00:00Z"}}]}
+{"cliente_id": 394, "nome": "Wagner Lopes Moraes", "baterias": [{"codigo": "B-0490", "modelo": "novo", "vendida_em": {"$date": "2025-02-22T00:00:00Z"}}, {"codigo": "B-0649", "modelo": "antigo", "vendida_em": {"$date": "2026-01-12T00:00:00Z"}}]}
+{"cliente_id": 398, "nome": "Marta Coelho Lopes", "baterias": [{"codigo": "B-0146", "modelo": "novo", "vendida_em": {"$date": "2024-06-27T00:00:00Z"}}]}
+{"cliente_id": 399, "nome": "Nelson Nunes Guimarães", "baterias": [{"codigo": "B-0472", "modelo": "novo", "vendida_em": {"$date": "2026-06-04T00:00:00Z"}}]}
+{"cliente_id": 403, "nome": "Marta Nunes Gomes", "baterias": [{"codigo": "B-0463", "modelo": "antigo", "vendida_em": {"$date": "2026-09-17T00:00:00Z"}}]}
+{"cliente_id": 411, "nome": "Quitéria Oliveira Domingues", "baterias": [{"codigo": "B-0428", "modelo": "novo", "vendida_em": {"$date": "2025-08-02T00:00:00Z"}}, {"codigo": "B-0789", "modelo": "antigo", "vendida_em": {"$date": "2025-10-05T00:00:00Z"}}]}
+{"cliente_id": 412, "nome": "João Holanda Klein", "baterias": [{"codigo": "B-1000", "modelo": "novo", "vendida_em": {"$date": "2026-04-24T00:00:00Z"}}]}
+{"cliente_id": 416, "nome": "Zélia Klein Holanda", "baterias": [{"codigo": "B-0904", "modelo": "novo", "vendida_em": {"$date": "2024-01-31T00:00:00Z"}}]}
+{"cliente_id": 420, "nome": "Ana Teixeira Henrique", "baterias": [{"codigo": "B-0812", "modelo": "novo", "vendida_em": {"$date": "2025-03-10T00:00:00Z"}}]}
+{"cliente_id": 423, "nome": "Leonardo Yamada Moraes", "baterias": [{"codigo": "B-0228", "modelo": "novo", "vendida_em": {"$date": "2025-04-22T00:00:00Z"}}, {"codigo": "B-0915", "modelo": "antigo", "vendida_em": {"$date": "2024-12-06T00:00:00Z"}}]}
+{"cliente_id": 426, "nome": "Isabela Gomes Amaral", "baterias": [{"codigo": "B-0263", "modelo": "antigo", "vendida_em": {"$date": "2025-04-30T00:00:00Z"}}, {"codigo": "B-0532", "modelo": "novo", "vendida_em": {"$date": "2024-08-18T00:00:00Z"}}]}
+{"cliente_id": 428, "nome": "Heitor Werneck Zanetti", "baterias": [{"codigo": "B-0283", "modelo": "antigo", "vendida_em": {"$date": "2025-08-12T00:00:00Z"}}, {"codigo": "B-0473", "modelo": "antigo", "vendida_em": {"$date": "2024-01-12T00:00:00Z"}}]}
+{"cliente_id": 429, "nome": "Carla Barros Klein", "baterias": [{"codigo": "B-0084", "modelo": "novo", "vendida_em": {"$date": "2024-05-19T00:00:00Z"}}]}
+{"cliente_id": 432, "nome": "Isabela Fontes Santos", "baterias": [{"codigo": "B-0882", "modelo": "novo", "vendida_em": {"$date": "2024-06-13T00:00:00Z"}}]}
+{"cliente_id": 434, "nome": "Hugo Duarte Coelho", "baterias": [{"codigo": "B-0519", "modelo": "antigo", "vendida_em": {"$date": "2026-07-27T00:00:00Z"}}]}
+{"cliente_id": 437, "nome": "Olívia Pereira Rocha", "baterias": [{"codigo": "B-0131", "modelo": "antigo", "vendida_em": {"$date": "2025-03-15T00:00:00Z"}}, {"codigo": "B-0246", "modelo": "novo", "vendida_em": {"$date": "2026-08-08T00:00:00Z"}}, {"codigo": "B-0524", "modelo": "novo", "vendida_em": {"$date": "2024-10-18T00:00:00Z"}}]}
+{"cliente_id": 451, "nome": "Nelson Fontes Inácio", "baterias": [{"codigo": "B-0022", "modelo": "novo", "vendida_em": {"$date": "2025-05-23T00:00:00Z"}}, {"codigo": "B-0068", "modelo": "novo", "vendida_em": {"$date": "2025-01-10T00:00:00Z"}}]}
+{"cliente_id": 454, "nome": "Tânia Uchoa Santos", "baterias": [{"codigo": "B-0669", "modelo": "antigo", "vendida_em": {"$date": "2025-10-15T00:00:00Z"}}]}
+{"cliente_id": 455, "nome": "Isabela Farias Campos", "baterias": [{"codigo": "B-0487", "modelo": "antigo", "vendida_em": {"$date": "2026-03-15T00:00:00Z"}}]}
+{"cliente_id": 457, "nome": "Tiago Queiroz Coelho", "baterias": [{"codigo": "B-0201", "modelo": "antigo", "vendida_em": {"$date": "2025-12-30T00:00:00Z"}}, {"codigo": "B-0382", "modelo": "novo", "vendida_em": {"$date": "2024-12-18T00:00:00Z"}}, {"codigo": "B-0516", "modelo": "novo", "vendida_em": {"$date": "2026-05-26T00:00:00Z"}}, {"codigo": "B-0705", "modelo": "antigo", "vendida_em": {"$date": "2024-05-20T00:00:00Z"}}]}
+{"cliente_id": 460, "nome": "Renato Xavier Vasconcelos", "baterias": [{"codigo": "B-0769", "modelo": "antigo", "vendida_em": {"$date": "2025-08-31T00:00:00Z"}}]}
+{"cliente_id": 461, "nome": "Kátia Zanetti Xavier", "baterias": [{"codigo": "B-0869", "modelo": "antigo", "vendida_em": {"$date": "2025-12-26T00:00:00Z"}}]}
+{"cliente_id": 462, "nome": "Kátia Andrade Duarte", "baterias": [{"codigo": "B-0291", "modelo": "antigo", "vendida_em": {"$date": "2025-12-24T00:00:00Z"}}, {"codigo": "B-0332", "modelo": "novo", "vendida_em": {"$date": "2025-05-07T00:00:00Z"}}, {"codigo": "B-0670", "modelo": "novo", "vendida_em": {"$date": "2026-01-16T00:00:00Z"}}]}
+{"cliente_id": 463, "nome": "Quitéria Amaral Oliveira", "baterias": [{"codigo": "B-0672", "modelo": "novo", "vendida_em": {"$date": "2025-07-28T00:00:00Z"}}, {"codigo": "B-0825", "modelo": "antigo", "vendida_em": {"$date": "2024-01-24T00:00:00Z"}}, {"codigo": "B-0864", "modelo": "novo", "vendida_em": {"$date": "2025-07-23T00:00:00Z"}}]}
+{"cliente_id": 466, "nome": "Ana Paiva Farias", "baterias": [{"codigo": "B-0016", "modelo": "novo", "vendida_em": {"$date": "2024-01-29T00:00:00Z"}}]}
+{"cliente_id": 469, "nome": "Bruno Uchoa Andrade", "baterias": [{"codigo": "B-0142", "modelo": "novo", "vendida_em": {"$date": "2025-12-22T00:00:00Z"}}]}
+{"cliente_id": 471, "nome": "Vitor Yamada Guimarães", "baterias": [{"codigo": "B-0613", "modelo": "antigo", "vendida_em": {"$date": "2026-07-14T00:00:00Z"}}, {"codigo": "B-0651", "modelo": "antigo", "vendida_em": {"$date": "2025-06-11T00:00:00Z"}}, {"codigo": "B-0873", "modelo": "antigo", "vendida_em": {"$date": "2025-11-25T00:00:00Z"}}]}
+{"cliente_id": 477, "nome": "Alice Borges Paiva", "baterias": [{"codigo": "B-0277", "modelo": "antigo", "vendida_em": {"$date": "2025-09-06T00:00:00Z"}}, {"codigo": "B-0703", "modelo": "antigo", "vendida_em": {"$date": "2024-04-29T00:00:00Z"}}]}
+{"cliente_id": 480, "nome": "Leonardo Farias Guimarães", "baterias": [{"codigo": "B-0310", "modelo": "novo", "vendida_em": {"$date": "2025-08-16T00:00:00Z"}}]}
+{"cliente_id": 485, "nome": "Rafael Nogueira Esteves", "baterias": [{"codigo": "B-0155", "modelo": "antigo", "vendida_em": {"$date": "2026-08-05T00:00:00Z"}}]}
+{"cliente_id": 486, "nome": "Rafael Batista Yamada", "baterias": [{"codigo": "B-0939", "modelo": "antigo", "vendida_em": {"$date": "2025-01-16T00:00:00Z"}}, {"codigo": "B-0961", "modelo": "antigo", "vendida_em": {"$date": "2024-07-16T00:00:00Z"}}]}
+{"cliente_id": 493, "nome": "Irene Moraes Lacerda", "baterias": [{"codigo": "B-0508", "modelo": "novo", "vendida_em": {"$date": "2026-08-27T00:00:00Z"}}]}
+{"cliente_id": 497, "nome": "Heitor Matos Macedo", "baterias": [{"codigo": "B-0832", "modelo": "novo", "vendida_em": {"$date": "2024-08-25T00:00:00Z"}}]}
+{"cliente_id": 500, "nome": "João Paiva Lopes", "baterias": [{"codigo": "B-0203", "modelo": "antigo", "vendida_em": {"$date": "2025-01-31T00:00:00Z"}}]}
+{"cliente_id": 501, "nome": "Sônia Klein Vasconcelos", "baterias": [{"codigo": "B-0619", "modelo": "antigo", "vendida_em": {"$date": "2025-01-23T00:00:00Z"}}]}
+{"cliente_id": 503, "nome": "Gabriela Fontes Amaral", "baterias": [{"codigo": "B-0144", "modelo": "novo", "vendida_em": {"$date": "2026-03-23T00:00:00Z"}}, {"codigo": "B-0242", "modelo": "novo", "vendida_em": {"$date": "2025-05-08T00:00:00Z"}}, {"codigo": "B-0350", "modelo": "novo", "vendida_em": {"$date": "2026-01-06T00:00:00Z"}}, {"codigo": "B-0418", "modelo": "novo", "vendida_em": {"$date": "2025-11-10T00:00:00Z"}}, {"codigo": "B-0437", "modelo": "antigo", "vendida_em": {"$date": "2024-03-31T00:00:00Z"}}, {"codigo": "B-0459", "modelo": "antigo", "vendida_em": {"$date": "2025-03-16T00:00:00Z"}}, {"codigo": "B-0644", "modelo": "novo", "vendida_em": {"$date": "2024-03-12T00:00:00Z"}}, {"codigo": "B-0660", "modelo": "novo", "vendida_em": {"$date": "2025-06-11T00:00:00Z"}}, {"codigo": "B-0886", "modelo": "novo", "vendida_em": {"$date": "2025-09-15T00:00:00Z"}}]}
+{"cliente_id": 504, "nome": "Sônia Uchoa Jardim", "baterias": [{"codigo": "B-0947", "modelo": "antigo", "vendida_em": {"$date": "2024-04-12T00:00:00Z"}}]}
+{"cliente_id": 507, "nome": "Natália Farias Santos", "baterias": [{"codigo": "B-0113", "modelo": "antigo", "vendida_em": {"$date": "2024-10-28T00:00:00Z"}}]}
+{"cliente_id": 512, "nome": "Hugo Nogueira Pereira", "baterias": [{"codigo": "B-0763", "modelo": "antigo", "vendida_em": {"$date": "2024-12-04T00:00:00Z"}}]}
+{"cliente_id": 513, "nome": "Breno Cardoso Queiroz", "baterias": [{"codigo": "B-0060", "modelo": "novo", "vendida_em": {"$date": "2024-07-02T00:00:00Z"}}]}
+{"cliente_id": 514, "nome": "Valter Matos Dantas", "baterias": [{"codigo": "B-0588", "modelo": "novo", "vendida_em": {"$date": "2024-06-23T00:00:00Z"}}]}
+{"cliente_id": 515, "nome": "Marta Vasconcelos Salgado", "baterias": [{"codigo": "B-0457", "modelo": "antigo", "vendida_em": {"$date": "2026-09-30T00:00:00Z"}}, {"codigo": "B-0610", "modelo": "novo", "vendida_em": {"$date": "2025-09-10T00:00:00Z"}}]}
+{"cliente_id": 517, "nome": "Valter Vasconcelos Borges", "baterias": [{"codigo": "B-0919", "modelo": "antigo", "vendida_em": {"$date": "2024-07-16T00:00:00Z"}}]}
+{"cliente_id": 523, "nome": "Natália Domingues Duarte", "baterias": [{"codigo": "B-0132", "modelo": "novo", "vendida_em": {"$date": "2025-10-17T00:00:00Z"}}, {"codigo": "B-0991", "modelo": "antigo", "vendida_em": {"$date": "2024-11-11T00:00:00Z"}}]}
+{"cliente_id": 529, "nome": "Tiago Queiroz Coelho", "baterias": [{"codigo": "B-0786", "modelo": "novo", "vendida_em": {"$date": "2025-07-20T00:00:00Z"}}]}
+{"cliente_id": 533, "nome": "Leonardo Inácio Ribeiro", "baterias": [{"codigo": "B-0421", "modelo": "antigo", "vendida_em": {"$date": "2024-07-18T00:00:00Z"}}]}
+{"cliente_id": 535, "nome": "Bruno Salgado Werneck", "baterias": [{"codigo": "B-0136", "modelo": "novo", "vendida_em": {"$date": "2026-09-15T00:00:00Z"}}]}
+{"cliente_id": 539, "nome": "Patrícia Teixeira Tavares", "baterias": [{"codigo": "B-0001", "modelo": "antigo", "vendida_em": {"$date": "2026-03-23T00:00:00Z"}}]}
+{"cliente_id": 542, "nome": "Diego Campos Campos", "baterias": [{"codigo": "B-0678", "modelo": "novo", "vendida_em": {"$date": "2024-09-24T00:00:00Z"}}]}
+{"cliente_id": 544, "nome": "Eduarda Inácio Almeida", "baterias": [{"codigo": "B-0094", "modelo": "novo", "vendida_em": {"$date": "2026-04-29T00:00:00Z"}}, {"codigo": "B-0502", "modelo": "novo", "vendida_em": {"$date": "2024-04-29T00:00:00Z"}}, {"codigo": "B-0636", "modelo": "novo", "vendida_em": {"$date": "2025-11-28T00:00:00Z"}}]}
+{"cliente_id": 546, "nome": "Patrícia Salgado Queiroz", "baterias": [{"codigo": "B-0111", "modelo": "antigo", "vendida_em": {"$date": "2026-09-02T00:00:00Z"}}, {"codigo": "B-0326", "modelo": "novo", "vendida_em": {"$date": "2024-06-16T00:00:00Z"}}]}
+{"cliente_id": 547, "nome": "Natália Rocha Uchoa", "baterias": [{"codigo": "B-0220", "modelo": "novo", "vendida_em": {"$date": "2025-03-02T00:00:00Z"}}]}
+{"cliente_id": 550, "nome": "Daniel Coelho Campos", "baterias": [{"codigo": "B-0702", "modelo": "novo", "vendida_em": {"$date": "2025-04-30T00:00:00Z"}}]}
+{"cliente_id": 555, "nome": "Isabela Tavares Vasconcelos", "baterias": [{"codigo": "B-0117", "modelo": "antigo", "vendida_em": {"$date": "2025-08-03T00:00:00Z"}}]}
+{"cliente_id": 557, "nome": "Irene Esteves Fontes", "baterias": [{"codigo": "B-0327", "modelo": "antigo", "vendida_em": {"$date": "2026-04-08T00:00:00Z"}}]}
+{"cliente_id": 559, "nome": "Kátia Moraes Zanetti", "baterias": [{"codigo": "B-0578", "modelo": "novo", "vendida_em": {"$date": "2026-08-09T00:00:00Z"}}]}
+{"cliente_id": 560, "nome": "Marta Dantas Inácio", "baterias": [{"codigo": "B-0492", "modelo": "novo", "vendida_em": {"$date": "2024-12-03T00:00:00Z"}}]}
+{"cliente_id": 562, "nome": "Caio Xavier Xavier", "baterias": [{"codigo": "B-0339", "modelo": "antigo", "vendida_em": {"$date": "2025-11-03T00:00:00Z"}}, {"codigo": "B-0896", "modelo": "novo", "vendida_em": {"$date": "2026-06-22T00:00:00Z"}}]}
+{"cliente_id": 564, "nome": "Daniel Inácio Inácio", "baterias": [{"codigo": "B-0007", "modelo": "antigo", "vendida_em": {"$date": "2025-11-23T00:00:00Z"}}]}
+{"cliente_id": 572, "nome": "Carla Uchoa Holanda", "baterias": [{"codigo": "B-0729", "modelo": "antigo", "vendida_em": {"$date": "2024-06-28T00:00:00Z"}}]}
+{"cliente_id": 574, "nome": "Wagner Esperança Moraes", "baterias": [{"codigo": "B-0884", "modelo": "novo", "vendida_em": {"$date": "2024-02-19T00:00:00Z"}}]}
+{"cliente_id": 576, "nome": "Natália Nogueira Domingues", "baterias": [{"codigo": "B-0275", "modelo": "antigo", "vendida_em": {"$date": "2026-09-05T00:00:00Z"}}, {"codigo": "B-0470", "modelo": "novo", "vendida_em": {"$date": "2026-09-23T00:00:00Z"}}, {"codigo": "B-0611", "modelo": "antigo", "vendida_em": {"$date": "2026-09-14T00:00:00Z"}}]}
+{"cliente_id": 582, "nome": "Elaine Esteves Teixeira", "baterias": [{"codigo": "B-0764", "modelo": "novo", "vendida_em": {"$date": "2024-05-06T00:00:00Z"}}]}
+{"cliente_id": 584, "nome": "Ximena Ibrahim Macedo", "baterias": [{"codigo": "B-0229", "modelo": "antigo", "vendida_em": {"$date": "2026-08-12T00:00:00Z"}}, {"codigo": "B-0629", "modelo": "antigo", "vendida_em": {"$date": "2025-12-23T00:00:00Z"}}]}
+{"cliente_id": 587, "nome": "Carla Lacerda Macedo", "baterias": [{"codigo": "B-0075", "modelo": "antigo", "vendida_em": {"$date": "2026-07-25T00:00:00Z"}}]}
+{"cliente_id": 589, "nome": "Hugo Teixeira Nogueira", "baterias": [{"codigo": "B-0510", "modelo": "novo", "vendida_em": {"$date": "2025-05-03T00:00:00Z"}}, {"codigo": "B-0692", "modelo": "novo", "vendida_em": {"$date": "2024-02-19T00:00:00Z"}}]}
+{"cliente_id": 591, "nome": "Gabriela Rocha Santos", "baterias": [{"codigo": "B-0821", "modelo": "antigo", "vendida_em": {"$date": "2024-07-01T00:00:00Z"}}]}
+{"cliente_id": 601, "nome": "Tiago Batista Barros", "baterias": [{"codigo": "B-0225", "modelo": "antigo", "vendida_em": {"$date": "2024-12-02T00:00:00Z"}}, {"codigo": "B-0378", "modelo": "novo", "vendida_em": {"$date": "2024-12-22T00:00:00Z"}}]}
+{"cliente_id": 604, "nome": "Tiago Yamada Uchoa", "baterias": [{"codigo": "B-0028", "modelo": "novo", "vendida_em": {"$date": "2024-01-18T00:00:00Z"}}, {"codigo": "B-0222", "modelo": "novo", "vendida_em": {"$date": "2024-11-09T00:00:00Z"}}]}
+{"cliente_id": 614, "nome": "Paulo Queiroz Santos", "baterias": [{"codigo": "B-0425", "modelo": "antigo", "vendida_em": {"$date": "2025-03-11T00:00:00Z"}}, {"codigo": "B-0794", "modelo": "novo", "vendida_em": {"$date": "2025-04-11T00:00:00Z"}}]}
+{"cliente_id": 617, "nome": "Caio Nunes Klein", "baterias": [{"codigo": "B-0165", "modelo": "antigo", "vendida_em": {"$date": "2026-05-16T00:00:00Z"}}]}
+{"cliente_id": 618, "nome": "Felipe Dantas Cardoso", "baterias": [{"codigo": "B-0380", "modelo": "novo", "vendida_em": {"$date": "2026-02-15T00:00:00Z"}}]}
+{"cliente_id": 625, "nome": "Hugo Jardim Vasconcelos", "baterias": [{"codigo": "B-0889", "modelo": "antigo", "vendida_em": {"$date": "2026-09-08T00:00:00Z"}}]}
+{"cliente_id": 626, "nome": "Jorge Borges Lopes", "baterias": [{"codigo": "B-0343", "modelo": "antigo", "vendida_em": {"$date": "2024-10-31T00:00:00Z"}}]}
+{"cliente_id": 628, "nome": "Alice Domingues Esperança", "baterias": [{"codigo": "B-0953", "modelo": "antigo", "vendida_em": {"$date": "2024-02-08T00:00:00Z"}}]}
+{"cliente_id": 632, "nome": "Karina Fontes Santos", "baterias": [{"codigo": "B-0109", "modelo": "antigo", "vendida_em": {"$date": "2025-01-29T00:00:00Z"}}]}
+{"cliente_id": 635, "nome": "Fábio Klein Zanetti", "baterias": [{"codigo": "B-0954", "modelo": "novo", "vendida_em": {"$date": "2024-01-08T00:00:00Z"}}]}
+{"cliente_id": 638, "nome": "Patrícia Vasconcelos Esperança", "baterias": [{"codigo": "B-0638", "modelo": "novo", "vendida_em": {"$date": "2024-04-26T00:00:00Z"}}]}
+{"cliente_id": 644, "nome": "Elaine Cardoso Nunes", "baterias": [{"codigo": "B-0551", "modelo": "antigo", "vendida_em": {"$date": "2025-05-22T00:00:00Z"}}]}
+{"cliente_id": 647, "nome": "Yara Esperança Yamada", "baterias": [{"codigo": "B-0367", "modelo": "antigo", "vendida_em": {"$date": "2026-01-13T00:00:00Z"}}]}
+{"cliente_id": 648, "nome": "Cíntia Nunes Campos", "baterias": [{"codigo": "B-0788", "modelo": "novo", "vendida_em": {"$date": "2024-12-03T00:00:00Z"}}]}
+{"cliente_id": 649, "nome": "Fábio Batista Guimarães", "baterias": [{"codigo": "B-0118", "modelo": "novo", "vendida_em": {"$date": "2026-03-18T00:00:00Z"}}]}
+{"cliente_id": 650, "nome": "Diego Domingues Dantas", "baterias": [{"codigo": "B-0384", "modelo": "novo", "vendida_em": {"$date": "2025-12-06T00:00:00Z"}}]}
+{"cliente_id": 653, "nome": "Carla Lopes Batista", "baterias": [{"codigo": "B-0070", "modelo": "novo", "vendida_em": {"$date": "2024-01-18T00:00:00Z"}}, {"codigo": "B-0823", "modelo": "antigo", "vendida_em": {"$date": "2026-05-20T00:00:00Z"}}]}
+{"cliente_id": 659, "nome": "Tiago Queiroz Zanetti", "baterias": [{"codigo": "B-0020", "modelo": "novo", "vendida_em": {"$date": "2025-04-04T00:00:00Z"}}, {"codigo": "B-0276", "modelo": "novo", "vendida_em": {"$date": "2024-01-08T00:00:00Z"}}, {"codigo": "B-0354", "modelo": "novo", "vendida_em": {"$date": "2024-12-12T00:00:00Z"}}, {"codigo": "B-0844", "modelo": "novo", "vendida_em": {"$date": "2024-02-14T00:00:00Z"}}]}
+{"cliente_id": 666, "nome": "Tânia Tavares Matos", "baterias": [{"codigo": "B-0252", "modelo": "novo", "vendida_em": {"$date": "2026-01-14T00:00:00Z"}}, {"codigo": "B-0506", "modelo": "novo", "vendida_em": {"$date": "2026-10-05T00:00:00Z"}}]}
+{"cliente_id": 668, "nome": "Felipe Lopes Farias", "baterias": [{"codigo": "B-0103", "modelo": "antigo", "vendida_em": {"$date": "2026-04-15T00:00:00Z"}}]}
+{"cliente_id": 669, "nome": "Ximena Werneck Rocha", "baterias": [{"codigo": "B-0134", "modelo": "novo", "vendida_em": {"$date": "2024-11-09T00:00:00Z"}}]}
+{"cliente_id": 672, "nome": "Felipe Ibrahim Duarte", "baterias": [{"codigo": "B-0013", "modelo": "antigo", "vendida_em": {"$date": "2024-09-17T00:00:00Z"}}, {"codigo": "B-0074", "modelo": "novo", "vendida_em": {"$date": "2025-11-21T00:00:00Z"}}]}
+{"cliente_id": 673, "nome": "Yara Lopes Campos", "baterias": [{"codigo": "B-0596", "modelo": "novo", "vendida_em": {"$date": "2024-01-16T00:00:00Z"}}]}
+{"cliente_id": 674, "nome": "Nelson Andrade Campos", "baterias": [{"codigo": "B-0891", "modelo": "antigo", "vendida_em": {"$date": "2026-07-07T00:00:00Z"}}]}
+{"cliente_id": 676, "nome": "Lucas Tavares Esperança", "baterias": [{"codigo": "B-0419", "modelo": "antigo", "vendida_em": {"$date": "2025-07-29T00:00:00Z"}}]}
+{"cliente_id": 678, "nome": "Kátia Guimarães Valadares", "baterias": [{"codigo": "B-0427", "modelo": "antigo", "vendida_em": {"$date": "2026-06-04T00:00:00Z"}}]}
+{"cliente_id": 682, "nome": "Quitéria Campos Henrique", "baterias": [{"codigo": "B-0726", "modelo": "novo", "vendida_em": {"$date": "2024-02-04T00:00:00Z"}}]}
+{"cliente_id": 686, "nome": "Edson Fontes Queiroz", "baterias": [{"codigo": "B-0030", "modelo": "novo", "vendida_em": {"$date": "2026-02-10T00:00:00Z"}}, {"codigo": "B-0716", "modelo": "novo", "vendida_em": {"$date": "2025-04-20T00:00:00Z"}}]}
+{"cliente_id": 694, "nome": "Fábio Amaral Moraes", "baterias": [{"codigo": "B-0159", "modelo": "antigo", "vendida_em": {"$date": "2026-07-01T00:00:00Z"}}, {"codigo": "B-0647", "modelo": "antigo", "vendida_em": {"$date": "2026-05-12T00:00:00Z"}}]}
+{"cliente_id": 697, "nome": "Patrícia Barros Campos", "baterias": [{"codigo": "B-0359", "modelo": "antigo", "vendida_em": {"$date": "2025-01-24T00:00:00Z"}}, {"codigo": "B-0431", "modelo": "antigo", "vendida_em": {"$date": "2024-12-26T00:00:00Z"}}, {"codigo": "B-0833", "modelo": "antigo", "vendida_em": {"$date": "2024-04-03T00:00:00Z"}}]}
+{"cliente_id": 701, "nome": "Patrícia Vasconcelos Barros", "baterias": [{"codigo": "B-0728", "modelo": "novo", "vendida_em": {"$date": "2025-08-12T00:00:00Z"}}, {"codigo": "B-0872", "modelo": "novo", "vendida_em": {"$date": "2026-09-24T00:00:00Z"}}]}
+{"cliente_id": 702, "nome": "Denise Uchoa Ferraz", "baterias": [{"codigo": "B-0357", "modelo": "antigo", "vendida_em": {"$date": "2025-04-14T00:00:00Z"}}]}
+{"cliente_id": 705, "nome": "Felipe Zanetti Inácio", "baterias": [{"codigo": "B-0239", "modelo": "antigo", "vendida_em": {"$date": "2026-06-17T00:00:00Z"}}, {"codigo": "B-0645", "modelo": "antigo", "vendida_em": {"$date": "2024-09-12T00:00:00Z"}}]}
+{"cliente_id": 708, "nome": "Bruno Queiroz Guimarães", "baterias": [{"codigo": "B-0130", "modelo": "novo", "vendida_em": {"$date": "2025-11-20T00:00:00Z"}}]}
+{"cliente_id": 709, "nome": "Paulo Uchoa Lopes", "baterias": [{"codigo": "B-0278", "modelo": "novo", "vendida_em": {"$date": "2025-04-30T00:00:00Z"}}]}
+{"cliente_id": 710, "nome": "Giovana Campos Xavier", "baterias": [{"codigo": "B-0480", "modelo": "novo", "vendida_em": {"$date": "2025-10-10T00:00:00Z"}}]}
+{"cliente_id": 711, "nome": "Carla Werneck Cardoso", "baterias": [{"codigo": "B-0294", "modelo": "novo", "vendida_em": {"$date": "2025-08-25T00:00:00Z"}}]}
+{"cliente_id": 714, "nome": "Felipe Cardoso Amaral", "baterias": [{"codigo": "B-0496", "modelo": "novo", "vendida_em": {"$date": "2025-01-26T00:00:00Z"}}]}
+{"cliente_id": 717, "nome": "Breno Xavier Ribeiro", "baterias": [{"codigo": "B-0659", "modelo": "antigo", "vendida_em": {"$date": "2026-05-04T00:00:00Z"}}]}
+{"cliente_id": 719, "nome": "Karina Inácio Borges", "baterias": [{"codigo": "B-0793", "modelo": "antigo", "vendida_em": {"$date": "2026-05-12T00:00:00Z"}}, {"codigo": "B-0926", "modelo": "novo", "vendida_em": {"$date": "2024-06-27T00:00:00Z"}}]}
+{"cliente_id": 720, "nome": "Carla Amaral Ribeiro", "baterias": [{"codigo": "B-0666", "modelo": "novo", "vendida_em": {"$date": "2025-07-16T00:00:00Z"}}, {"codigo": "B-0868", "modelo": "novo", "vendida_em": {"$date": "2025-05-29T00:00:00Z"}}]}
+{"cliente_id": 722, "nome": "Jorge Gomes Queiroz", "baterias": [{"codigo": "B-0731", "modelo": "antigo", "vendida_em": {"$date": "2025-07-27T00:00:00Z"}}]}
+{"cliente_id": 724, "nome": "Felipe Klein Ferraz", "baterias": [{"codigo": "B-0527", "modelo": "antigo", "vendida_em": {"$date": "2026-07-12T00:00:00Z"}}, {"codigo": "B-0559", "modelo": "antigo", "vendida_em": {"$date": "2024-01-16T00:00:00Z"}}, {"codigo": "B-0988", "modelo": "novo", "vendida_em": {"$date": "2025-08-22T00:00:00Z"}}]}
+{"cliente_id": 728, "nome": "Jorge Ibrahim Vasconcelos", "baterias": [{"codigo": "B-0997", "modelo": "antigo", "vendida_em": {"$date": "2025-03-22T00:00:00Z"}}]}
+{"cliente_id": 730, "nome": "Adriana Xavier Campos", "baterias": [{"codigo": "B-0316", "modelo": "novo", "vendida_em": {"$date": "2024-06-12T00:00:00Z"}}, {"codigo": "B-0441", "modelo": "antigo", "vendida_em": {"$date": "2024-05-23T00:00:00Z"}}]}
+{"cliente_id": 735, "nome": "Denise Inácio Pereira", "baterias": [{"codigo": "B-0767", "modelo": "antigo", "vendida_em": {"$date": "2024-01-26T00:00:00Z"}}]}
+{"cliente_id": 736, "nome": "Gabriela Yamada Domingues", "baterias": [{"codigo": "B-0643", "modelo": "antigo", "vendida_em": {"$date": "2024-09-04T00:00:00Z"}}]}
+{"cliente_id": 739, "nome": "Caio Paiva Lopes", "baterias": [{"codigo": "B-0552", "modelo": "novo", "vendida_em": {"$date": "2024-11-29T00:00:00Z"}}, {"codigo": "B-0712", "modelo": "novo", "vendida_em": {"$date": "2025-10-31T00:00:00Z"}}]}
+{"cliente_id": 742, "nome": "Gabriela Almeida Junqueira", "baterias": [{"codigo": "B-0601", "modelo": "antigo", "vendida_em": {"$date": "2026-04-11T00:00:00Z"}}, {"codigo": "B-0958", "modelo": "novo", "vendida_em": {"$date": "2024-07-04T00:00:00Z"}}]}
+{"cliente_id": 746, "nome": "Hugo Salgado Gomes", "baterias": [{"codigo": "B-0037", "modelo": "antigo", "vendida_em": {"$date": "2024-03-10T00:00:00Z"}}, {"codigo": "B-0836", "modelo": "novo", "vendida_em": {"$date": "2024-02-05T00:00:00Z"}}]}
+{"cliente_id": 757, "nome": "Otto Moraes Teixeira", "baterias": [{"codigo": "B-0948", "modelo": "novo", "vendida_em": {"$date": "2025-11-08T00:00:00Z"}}]}
+{"cliente_id": 758, "nome": "Lucas Almeida Fontes", "baterias": [{"codigo": "B-0195", "modelo": "antigo", "vendida_em": {"$date": "2024-12-26T00:00:00Z"}}]}
+{"cliente_id": 759, "nome": "Quitéria Esperança Inácio", "baterias": [{"codigo": "B-0897", "modelo": "antigo", "vendida_em": {"$date": "2025-06-16T00:00:00Z"}}]}
+{"cliente_id": 761, "nome": "Bruno Macedo Santos", "baterias": [{"codigo": "B-0851", "modelo": "antigo", "vendida_em": {"$date": "2026-01-25T00:00:00Z"}}, {"codigo": "B-0857", "modelo": "antigo", "vendida_em": {"$date": "2024-08-21T00:00:00Z"}}, {"codigo": "B-0979", "modelo": "antigo", "vendida_em": {"$date": "2025-10-20T00:00:00Z"}}]}
+{"cliente_id": 764, "nome": "Lucas Yamada Uchoa", "baterias": [{"codigo": "B-0870", "modelo": "novo", "vendida_em": {"$date": "2024-11-09T00:00:00Z"}}]}
+{"cliente_id": 766, "nome": "Heitor Ribeiro Jardim", "baterias": [{"codigo": "B-0295", "modelo": "antigo", "vendida_em": {"$date": "2025-12-03T00:00:00Z"}}, {"codigo": "B-0907", "modelo": "antigo", "vendida_em": {"$date": "2026-03-22T00:00:00Z"}}]}
+{"cliente_id": 770, "nome": "Olívia Oliveira Yamada", "baterias": [{"codigo": "B-0949", "modelo": "antigo", "vendida_em": {"$date": "2024-10-08T00:00:00Z"}}]}
+{"cliente_id": 772, "nome": "Hugo Gomes Barros", "baterias": [{"codigo": "B-0121", "modelo": "antigo", "vendida_em": {"$date": "2024-06-11T00:00:00Z"}}, {"codigo": "B-0439", "modelo": "antigo", "vendida_em": {"$date": "2024-10-03T00:00:00Z"}}]}
+{"cliente_id": 774, "nome": "Denise Amaral Almeida", "baterias": [{"codigo": "B-0139", "modelo": "antigo", "vendida_em": {"$date": "2024-06-05T00:00:00Z"}}]}
+{"cliente_id": 778, "nome": "Tiago Domingues Uchoa", "baterias": [{"codigo": "B-0820", "modelo": "novo", "vendida_em": {"$date": "2026-06-20T00:00:00Z"}}]}
+{"cliente_id": 780, "nome": "Ximena Jardim Lacerda", "baterias": [{"codigo": "B-0088", "modelo": "novo", "vendida_em": {"$date": "2026-02-07T00:00:00Z"}}]}
+{"cliente_id": 784, "nome": "Hugo Holanda Batista", "baterias": [{"codigo": "B-0987", "modelo": "antigo", "vendida_em": {"$date": "2024-10-13T00:00:00Z"}}]}
+{"cliente_id": 785, "nome": "Otto Nogueira Zanetti", "baterias": [{"codigo": "B-0390", "modelo": "novo", "vendida_em": {"$date": "2024-05-30T00:00:00Z"}}, {"codigo": "B-0681", "modelo": "antigo", "vendida_em": {"$date": "2026-08-05T00:00:00Z"}}]}
+{"cliente_id": 789, "nome": "Lucas Xavier Rocha", "baterias": [{"codigo": "B-0920", "modelo": "novo", "vendida_em": {"$date": "2026-08-23T00:00:00Z"}}]}
+{"cliente_id": 791, "nome": "Isabela Henrique Coelho", "baterias": [{"codigo": "B-0433", "modelo": "antigo", "vendida_em": {"$date": "2025-12-19T00:00:00Z"}}]}
+{"cliente_id": 792, "nome": "Diego Ibrahim Amaral", "baterias": [{"codigo": "B-0308", "modelo": "novo", "vendida_em": {"$date": "2026-05-31T00:00:00Z"}}]}
+{"cliente_id": 793, "nome": "Úrsula Xavier Valadares", "baterias": [{"codigo": "B-0444", "modelo": "novo", "vendida_em": {"$date": "2025-08-02T00:00:00Z"}}]}
+{"cliente_id": 794, "nome": "Daniel Cardoso Farias", "baterias": [{"codigo": "B-0358", "modelo": "novo", "vendida_em": {"$date": "2026-04-06T00:00:00Z"}}, {"codigo": "B-0612", "modelo": "novo", "vendida_em": {"$date": "2024-05-08T00:00:00Z"}}, {"codigo": "B-0727", "modelo": "antigo", "vendida_em": {"$date": "2025-03-14T00:00:00Z"}}]}
+{"cliente_id": 799, "nome": "Ximena Henrique Teixeira", "baterias": [{"codigo": "B-0842", "modelo": "novo", "vendida_em": {"$date": "2024-09-02T00:00:00Z"}}]}
+{"cliente_id": 803, "nome": "Vitor Gomes Klein", "baterias": [{"codigo": "B-0293", "modelo": "antigo", "vendida_em": {"$date": "2026-05-24T00:00:00Z"}}, {"codigo": "B-0840", "modelo": "novo", "vendida_em": {"$date": "2024-07-28T00:00:00Z"}}]}
+{"cliente_id": 808, "nome": "Vitor Coelho Tavares", "baterias": [{"codigo": "B-0609", "modelo": "antigo", "vendida_em": {"$date": "2026-04-23T00:00:00Z"}}]}
+{"cliente_id": 810, "nome": "Breno Salgado Farias", "baterias": [{"codigo": "B-0819", "modelo": "antigo", "vendida_em": {"$date": "2026-09-30T00:00:00Z"}}]}
+{"cliente_id": 812, "nome": "Valter Jardim Andrade", "baterias": [{"codigo": "B-0413", "modelo": "antigo", "vendida_em": {"$date": "2025-09-05T00:00:00Z"}}]}
+{"cliente_id": 813, "nome": "Caio Campos Duarte", "baterias": [{"codigo": "B-0871", "modelo": "antigo", "vendida_em": {"$date": "2026-09-04T00:00:00Z"}}]}
+{"cliente_id": 816, "nome": "Zélia Teixeira Junqueira", "baterias": [{"codigo": "B-0407", "modelo": "antigo", "vendida_em": {"$date": "2024-04-23T00:00:00Z"}}]}
+{"cliente_id": 821, "nome": "Karina Nogueira Fontes", "baterias": [{"codigo": "B-0799", "modelo": "antigo", "vendida_em": {"$date": "2025-04-21T00:00:00Z"}}, {"codigo": "B-0824", "modelo": "novo", "vendida_em": {"$date": "2026-08-24T00:00:00Z"}}]}
+{"cliente_id": 823, "nome": "Elaine Inácio Uchoa", "baterias": [{"codigo": "B-0846", "modelo": "novo", "vendida_em": {"$date": "2025-06-09T00:00:00Z"}}]}
+{"cliente_id": 826, "nome": "Ximena Vasconcelos Salgado", "baterias": [{"codigo": "B-0102", "modelo": "novo", "vendida_em": {"$date": "2024-11-22T00:00:00Z"}}]}
+{"cliente_id": 828, "nome": "Vitor Moraes Guimarães", "baterias": [{"codigo": "B-0818", "modelo": "novo", "vendida_em": {"$date": "2026-01-21T00:00:00Z"}}]}
+{"cliente_id": 834, "nome": "Gabriela Oliveira Ribeiro", "baterias": [{"codigo": "B-0337", "modelo": "antigo", "vendida_em": {"$date": "2026-10-06T00:00:00Z"}}]}
+{"cliente_id": 839, "nome": "Rafael Rocha Jardim", "baterias": [{"codigo": "B-0216", "modelo": "novo", "vendida_em": {"$date": "2024-06-07T00:00:00Z"}}]}
+{"cliente_id": 842, "nome": "Kátia Yamada Coelho", "baterias": [{"codigo": "B-0226", "modelo": "novo", "vendida_em": {"$date": "2025-07-08T00:00:00Z"}}]}
+{"cliente_id": 843, "nome": "Alice Moraes Borges", "baterias": [{"codigo": "B-0652", "modelo": "novo", "vendida_em": {"$date": "2026-09-19T00:00:00Z"}}]}
+{"cliente_id": 845, "nome": "Paulo Coelho Teixeira", "baterias": [{"codigo": "B-0057", "modelo": "antigo", "vendida_em": {"$date": "2025-02-03T00:00:00Z"}}]}
+{"cliente_id": 846, "nome": "Yara Inácio Zanetti", "baterias": [{"codigo": "B-0898", "modelo": "novo", "vendida_em": {"$date": "2024-10-07T00:00:00Z"}}]}
+{"cliente_id": 847, "nome": "Caio Domingues Dantas", "baterias": [{"codigo": "B-0342", "modelo": "novo", "vendida_em": {"$date": "2024-11-06T00:00:00Z"}}]}
+{"cliente_id": 848, "nome": "Daniel Batista Teixeira", "baterias": [{"codigo": "B-0346", "modelo": "novo", "vendida_em": {"$date": "2024-06-05T00:00:00Z"}}]}
+{"cliente_id": 849, "nome": "Paulo Salgado Werneck", "baterias": [{"codigo": "B-0245", "modelo": "antigo", "vendida_em": {"$date": "2026-04-16T00:00:00Z"}}]}
+{"cliente_id": 856, "nome": "Carla Dantas Uchoa", "baterias": [{"codigo": "B-0050", "modelo": "novo", "vendida_em": {"$date": "2025-10-23T00:00:00Z"}}]}
+{"cliente_id": 857, "nome": "Alice Jardim Nunes", "baterias": [{"codigo": "B-0450", "modelo": "novo", "vendida_em": {"$date": "2026-02-04T00:00:00Z"}}, {"codigo": "B-0921", "modelo": "antigo", "vendida_em": {"$date": "2024-05-14T00:00:00Z"}}]}
+{"cliente_id": 858, "nome": "Patrícia Lacerda Lopes", "baterias": [{"codigo": "B-0456", "modelo": "novo", "vendida_em": {"$date": "2024-01-24T00:00:00Z"}}]}
+{"cliente_id": 867, "nome": "Tiago Teixeira Ferraz", "baterias": [{"codigo": "B-0829", "modelo": "antigo", "vendida_em": {"$date": "2024-04-06T00:00:00Z"}}]}
+{"cliente_id": 873, "nome": "Caio Henrique Ibrahim", "baterias": [{"codigo": "B-0751", "modelo": "antigo", "vendida_em": {"$date": "2024-12-13T00:00:00Z"}}]}
+{"cliente_id": 877, "nome": "Zélia Esperança Henrique", "baterias": [{"codigo": "B-0207", "modelo": "antigo", "vendida_em": {"$date": "2024-10-15T00:00:00Z"}}, {"codigo": "B-0847", "modelo": "antigo", "vendida_em": {"$date": "2024-10-15T00:00:00Z"}}]}
+{"cliente_id": 879, "nome": "Ximena Nunes Batista", "baterias": [{"codigo": "B-0234", "modelo": "novo", "vendida_em": {"$date": "2024-01-24T00:00:00Z"}}]}
+{"cliente_id": 884, "nome": "Marta Junqueira Zanetti", "baterias": [{"codigo": "B-0196", "modelo": "novo", "vendida_em": {"$date": "2026-06-02T00:00:00Z"}}]}
+{"cliente_id": 890, "nome": "Diego Zanetti Salgado", "baterias": [{"codigo": "B-0822", "modelo": "novo", "vendida_em": {"$date": "2026-09-13T00:00:00Z"}}, {"codigo": "B-0931", "modelo": "antigo", "vendida_em": {"$date": "2024-06-13T00:00:00Z"}}]}
+{"cliente_id": 892, "nome": "Giovana Andrade Domingues", "baterias": [{"codigo": "B-0314", "modelo": "novo", "vendida_em": {"$date": "2025-12-05T00:00:00Z"}}, {"codigo": "B-0409", "modelo": "antigo", "vendida_em": {"$date": "2024-02-12T00:00:00Z"}}]}
+{"cliente_id": 893, "nome": "Rafael Farias Farias", "baterias": [{"codigo": "B-0830", "modelo": "novo", "vendida_em": {"$date": "2026-06-12T00:00:00Z"}}]}
+{"cliente_id": 904, "nome": "Fábio Uchoa Uchoa", "baterias": [{"codigo": "B-0598", "modelo": "novo", "vendida_em": {"$date": "2025-09-13T00:00:00Z"}}, {"codigo": "B-0683", "modelo": "antigo", "vendida_em": {"$date": "2024-03-30T00:00:00Z"}}]}
+{"cliente_id": 906, "nome": "Fábio Oliveira Paiva", "baterias": [{"codigo": "B-0019", "modelo": "antigo", "vendida_em": {"$date": "2024-03-21T00:00:00Z"}}]}
+{"cliente_id": 909, "nome": "Daniel Coelho Werneck", "baterias": [{"codigo": "B-0009", "modelo": "antigo", "vendida_em": {"$date": "2025-06-06T00:00:00Z"}}, {"codigo": "B-0215", "modelo": "antigo", "vendida_em": {"$date": "2025-05-26T00:00:00Z"}}, {"codigo": "B-0691", "modelo": "antigo", "vendida_em": {"$date": "2026-09-22T00:00:00Z"}}]}
+{"cliente_id": 915, "nome": "Tiago Esteves Holanda", "baterias": [{"codigo": "B-0565", "modelo": "antigo", "vendida_em": {"$date": "2024-02-09T00:00:00Z"}}]}
+{"cliente_id": 922, "nome": "Karina Amaral Lopes", "baterias": [{"codigo": "B-0164", "modelo": "novo", "vendida_em": {"$date": "2025-11-22T00:00:00Z"}}, {"codigo": "B-0654", "modelo": "novo", "vendida_em": {"$date": "2026-07-24T00:00:00Z"}}]}
+{"cliente_id": 924, "nome": "Felipe Dantas Oliveira", "baterias": [{"codigo": "B-0796", "modelo": "novo", "vendida_em": {"$date": "2026-05-08T00:00:00Z"}}, {"codigo": "B-0934", "modelo": "novo", "vendida_em": {"$date": "2025-04-02T00:00:00Z"}}]}
+{"cliente_id": 926, "nome": "Úrsula Queiroz Guimarães", "baterias": [{"codigo": "B-0361", "modelo": "antigo", "vendida_em": {"$date": "2024-04-01T00:00:00Z"}}]}
+{"cliente_id": 929, "nome": "Tânia Ribeiro Uchoa", "baterias": [{"codigo": "B-0333", "modelo": "antigo", "vendida_em": {"$date": "2026-07-03T00:00:00Z"}}, {"codigo": "B-0858", "modelo": "novo", "vendida_em": {"$date": "2024-10-09T00:00:00Z"}}]}
+{"cliente_id": 934, "nome": "Nelson Klein Amaral", "baterias": [{"codigo": "B-0217", "modelo": "antigo", "vendida_em": {"$date": "2025-02-27T00:00:00Z"}}]}
+{"cliente_id": 938, "nome": "Olívia Fontes Esperança", "baterias": [{"codigo": "B-0410", "modelo": "novo", "vendida_em": {"$date": "2024-12-12T00:00:00Z"}}]}
+{"cliente_id": 939, "nome": "Ximena Duarte Ferraz", "baterias": [{"codigo": "B-0161", "modelo": "antigo", "vendida_em": {"$date": "2025-03-28T00:00:00Z"}}, {"codigo": "B-0356", "modelo": "novo", "vendida_em": {"$date": "2026-02-17T00:00:00Z"}}]}
+{"cliente_id": 941, "nome": "Sônia Moraes Junqueira", "baterias": [{"codigo": "B-0240", "modelo": "novo", "vendida_em": {"$date": "2025-04-08T00:00:00Z"}}, {"codigo": "B-0725", "modelo": "antigo", "vendida_em": {"$date": "2024-05-02T00:00:00Z"}}]}
+{"cliente_id": 942, "nome": "Renato Nogueira Barros", "baterias": [{"codigo": "B-0985", "modelo": "antigo", "vendida_em": {"$date": "2025-01-06T00:00:00Z"}}]}
+{"cliente_id": 944, "nome": "Lucas Cardoso Farias", "baterias": [{"codigo": "B-0542", "modelo": "novo", "vendida_em": {"$date": "2025-12-11T00:00:00Z"}}]}
+{"cliente_id": 946, "nome": "Úrsula Valadares Ribeiro", "baterias": [{"codigo": "B-0451", "modelo": "antigo", "vendida_em": {"$date": "2024-06-26T00:00:00Z"}}]}
+{"cliente_id": 950, "nome": "Gabriela Batista Teixeira", "baterias": [{"codigo": "B-0011", "modelo": "antigo", "vendida_em": {"$date": "2026-05-01T00:00:00Z"}}, {"codigo": "B-0069", "modelo": "antigo", "vendida_em": {"$date": "2025-09-30T00:00:00Z"}}, {"codigo": "B-0676", "modelo": "novo", "vendida_em": {"$date": "2025-10-25T00:00:00Z"}}]}
+{"cliente_id": 954, "nome": "Heitor Lacerda Amaral", "baterias": [{"codigo": "B-0768", "modelo": "novo", "vendida_em": {"$date": "2026-05-15T00:00:00Z"}}]}
+{"cliente_id": 959, "nome": "Wagner Pereira Gomes", "baterias": [{"codigo": "B-0394", "modelo": "novo", "vendida_em": {"$date": "2026-02-12T00:00:00Z"}}]}
+{"cliente_id": 960, "nome": "Denise Campos Uchoa", "baterias": [{"codigo": "B-0574", "modelo": "novo", "vendida_em": {"$date": "2024-06-03T00:00:00Z"}}]}
+{"cliente_id": 961, "nome": "Hugo Farias Vasconcelos", "baterias": [{"codigo": "B-0576", "modelo": "novo", "vendida_em": {"$date": "2024-02-09T00:00:00Z"}}]}
+{"cliente_id": 964, "nome": "Quitéria Paiva Teixeira", "baterias": [{"codigo": "B-0174", "modelo": "novo", "vendida_em": {"$date": "2024-04-07T00:00:00Z"}}]}
+{"cliente_id": 971, "nome": "Ana Vasconcelos Almeida", "baterias": [{"codigo": "B-0966", "modelo": "novo", "vendida_em": {"$date": "2025-01-02T00:00:00Z"}}]}
+{"cliente_id": 972, "nome": "João Almeida Gomes", "baterias": [{"codigo": "B-0178", "modelo": "novo", "vendida_em": {"$date": "2026-03-14T00:00:00Z"}}, {"codigo": "B-0641", "modelo": "antigo", "vendida_em": {"$date": "2024-08-09T00:00:00Z"}}]}
+{"cliente_id": 974, "nome": "Paulo Jardim Rocha", "baterias": [{"codigo": "B-0484", "modelo": "novo", "vendida_em": {"$date": "2026-06-18T00:00:00Z"}}]}
+{"cliente_id": 978, "nome": "Otto Zanetti Domingues", "baterias": [{"codigo": "B-0023", "modelo": "antigo", "vendida_em": {"$date": "2026-04-12T00:00:00Z"}}]}
+{"cliente_id": 981, "nome": "Cíntia Tavares Lacerda", "baterias": [{"codigo": "B-0993", "modelo": "antigo", "vendida_em": {"$date": "2024-06-18T00:00:00Z"}}]}
+{"cliente_id": 982, "nome": "Renato Yamada Werneck", "baterias": [{"codigo": "B-0360", "modelo": "novo", "vendida_em": {"$date": "2025-06-28T00:00:00Z"}}]}
+{"cliente_id": 984, "nome": "Zélia Valadares Batista", "baterias": [{"codigo": "B-0392", "modelo": "novo", "vendida_em": {"$date": "2024-10-07T00:00:00Z"}}, {"codigo": "B-0853", "modelo": "antigo", "vendida_em": {"$date": "2025-06-04T00:00:00Z"}}]}
+{"cliente_id": 986, "nome": "Giovana Junqueira Henrique", "baterias": [{"codigo": "B-0567", "modelo": "antigo", "vendida_em": {"$date": "2026-08-18T00:00:00Z"}}]}
+{"cliente_id": 988, "nome": "Edson Tavares Coelho", "baterias": [{"codigo": "B-0482", "modelo": "novo", "vendida_em": {"$date": "2025-09-27T00:00:00Z"}}]}
+{"cliente_id": 990, "nome": "Sônia Batista Queiroz", "baterias": [{"codigo": "B-0401", "modelo": "antigo", "vendida_em": {"$date": "2024-05-21T00:00:00Z"}}, {"codigo": "B-0545", "modelo": "antigo", "vendida_em": {"$date": "2026-06-03T00:00:00Z"}}]}
+{"cliente_id": 996, "nome": "Yara Klein Fontes", "baterias": [{"codigo": "B-0608", "modelo": "novo", "vendida_em": {"$date": "2026-05-02T00:00:00Z"}}]}
+{"cliente_id": 998, "nome": "Denise Esteves Domingues", "baterias": [{"codigo": "B-0930", "modelo": "novo", "vendida_em": {"$date": "2024-03-28T00:00:00Z"}}]}
+{"cliente_id": 1003, "nome": "Irene Zanetti Klein", "baterias": [{"codigo": "B-0511", "modelo": "antigo", "vendida_em": {"$date": "2025-01-24T00:00:00Z"}}, {"codigo": "B-0888", "modelo": "novo", "vendida_em": {"$date": "2024-09-04T00:00:00Z"}}]}
+{"cliente_id": 1008, "nome": "Irene Inácio Holanda", "baterias": [{"codigo": "B-0748", "modelo": "novo", "vendida_em": {"$date": "2025-03-08T00:00:00Z"}}, {"codigo": "B-0970", "modelo": "novo", "vendida_em": {"$date": "2025-07-15T00:00:00Z"}}]}
+{"cliente_id": 1009, "nome": "Felipe Barros Holanda", "baterias": [{"codigo": "B-0698", "modelo": "novo", "vendida_em": {"$date": "2024-06-20T00:00:00Z"}}, {"codigo": "B-0771", "modelo": "antigo", "vendida_em": {"$date": "2024-05-07T00:00:00Z"}}, {"codigo": "B-0774", "modelo": "novo", "vendida_em": {"$date": "2026-04-14T00:00:00Z"}}]}
+{"cliente_id": 1010, "nome": "Jorge Pereira Jardim", "baterias": [{"codigo": "B-0690", "modelo": "novo", "vendida_em": {"$date": "2024-12-30T00:00:00Z"}}]}
+{"cliente_id": 1012, "nome": "Sônia Lacerda Henrique", "baterias": [{"codigo": "B-0329", "modelo": "antigo", "vendida_em": {"$date": "2026-05-22T00:00:00Z"}}]}
+{"cliente_id": 1017, "nome": "Karina Ribeiro Moraes", "baterias": [{"codigo": "B-0025", "modelo": "antigo", "vendida_em": {"$date": "2026-10-05T00:00:00Z"}}, {"codigo": "B-0313", "modelo": "antigo", "vendida_em": {"$date": "2024-12-09T00:00:00Z"}}]}
+{"cliente_id": 1022, "nome": "Ximena Yamada Queiroz", "baterias": [{"codigo": "B-0287", "modelo": "antigo", "vendida_em": {"$date": "2026-10-06T00:00:00Z"}}]}
+{"cliente_id": 1023, "nome": "Mariana Xavier Queiroz", "baterias": [{"codigo": "B-0091", "modelo": "antigo", "vendida_em": {"$date": "2024-10-05T00:00:00Z"}}, {"codigo": "B-0389", "modelo": "antigo", "vendida_em": {"$date": "2024-10-01T00:00:00Z"}}, {"codigo": "B-0739", "modelo": "antigo", "vendida_em": {"$date": "2026-02-04T00:00:00Z"}}, {"codigo": "B-0765", "modelo": "antigo", "vendida_em": {"$date": "2026-10-13T00:00:00Z"}}]}
+{"cliente_id": 1028, "nome": "Mariana Inácio Vasconcelos", "baterias": [{"codigo": "B-0180", "modelo": "novo", "vendida_em": {"$date": "2026-09-15T00:00:00Z"}}, {"codigo": "B-0876", "modelo": "novo", "vendida_em": {"$date": "2025-01-03T00:00:00Z"}}, {"codigo": "B-0982", "modelo": "novo", "vendida_em": {"$date": "2025-01-27T00:00:00Z"}}]}
+{"cliente_id": 1034, "nome": "Karina Salgado Almeida", "baterias": [{"codigo": "B-0790", "modelo": "novo", "vendida_em": {"$date": "2024-04-17T00:00:00Z"}}]}
+{"cliente_id": 1036, "nome": "Sílvia Jardim Nunes", "baterias": [{"codigo": "B-0078", "modelo": "novo", "vendida_em": {"$date": "2024-11-25T00:00:00Z"}}, {"codigo": "B-0331", "modelo": "antigo", "vendida_em": {"$date": "2026-02-04T00:00:00Z"}}, {"codigo": "B-0928", "modelo": "novo", "vendida_em": {"$date": "2024-10-04T00:00:00Z"}}]}
+{"cliente_id": 1037, "nome": "Felipe Uchoa Teixeira", "baterias": [{"codigo": "B-0505", "modelo": "antigo", "vendida_em": {"$date": "2025-01-21T00:00:00Z"}}]}
+{"cliente_id": 1039, "nome": "Felipe Almeida Farias", "baterias": [{"codigo": "B-0272", "modelo": "novo", "vendida_em": {"$date": "2025-12-17T00:00:00Z"}}]}
+{"cliente_id": 1041, "nome": "Paulo Moraes Amaral", "baterias": [{"codigo": "B-0697", "modelo": "antigo", "vendida_em": {"$date": "2026-02-09T00:00:00Z"}}, {"codigo": "B-0719", "modelo": "antigo", "vendida_em": {"$date": "2024-06-29T00:00:00Z"}}]}
+{"cliente_id": 1042, "nome": "Eduarda Barros Cardoso", "baterias": [{"codigo": "B-0594", "modelo": "novo", "vendida_em": {"$date": "2024-01-17T00:00:00Z"}}, {"codigo": "B-0713", "modelo": "antigo", "vendida_em": {"$date": "2025-03-13T00:00:00Z"}}, {"codigo": "B-0935", "modelo": "antigo", "vendida_em": {"$date": "2026-01-08T00:00:00Z"}}]}
+{"cliente_id": 1045, "nome": "Tiago Almeida Valadares", "baterias": [{"codigo": "B-0279", "modelo": "antigo", "vendida_em": {"$date": "2024-02-25T00:00:00Z"}}, {"codigo": "B-0365", "modelo": "antigo", "vendida_em": {"$date": "2024-07-05T00:00:00Z"}}]}
+{"cliente_id": 1046, "nome": "Heitor Dantas Jardim", "baterias": [{"codigo": "B-0341", "modelo": "antigo", "vendida_em": {"$date": "2024-08-30T00:00:00Z"}}, {"codigo": "B-0848", "modelo": "novo", "vendida_em": {"$date": "2024-03-02T00:00:00Z"}}]}
+{"cliente_id": 1048, "nome": "Paulo Coelho Almeida", "baterias": [{"codigo": "B-0053", "modelo": "antigo", "vendida_em": {"$date": "2026-06-19T00:00:00Z"}}]}
+{"cliente_id": 1053, "nome": "Eduarda Nogueira Andrade", "baterias": [{"codigo": "B-0209", "modelo": "antigo", "vendida_em": {"$date": "2024-01-24T00:00:00Z"}}, {"codigo": "B-0626", "modelo": "novo", "vendida_em": {"$date": "2025-06-25T00:00:00Z"}}]}
+{"cliente_id": 1057, "nome": "Zélia Oliveira Matos", "baterias": [{"codigo": "B-0044", "modelo": "novo", "vendida_em": {"$date": "2026-05-02T00:00:00Z"}}, {"codigo": "B-0082", "modelo": "novo", "vendida_em": {"$date": "2025-04-09T00:00:00Z"}}, {"codigo": "B-0467", "modelo": "antigo", "vendida_em": {"$date": "2026-01-26T00:00:00Z"}}, {"codigo": "B-0694", "modelo": "novo", "vendida_em": {"$date": "2026-07-28T00:00:00Z"}}]}
+{"cliente_id": 1058, "nome": "Ximena Fontes Inácio", "baterias": [{"codigo": "B-0284", "modelo": "novo", "vendida_em": {"$date": "2024-05-19T00:00:00Z"}}]}
+{"cliente_id": 1059, "nome": "Ana Jardim Inácio", "baterias": [{"codigo": "B-0929", "modelo": "antigo", "vendida_em": {"$date": "2024-05-25T00:00:00Z"}}]}
+{"cliente_id": 1063, "nome": "Sônia Ibrahim Teixeira", "baterias": [{"codigo": "B-0398", "modelo": "novo", "vendida_em": {"$date": "2024-11-09T00:00:00Z"}}]}
+{"cliente_id": 1065, "nome": "Cíntia Guimarães Valadares", "baterias": [{"codigo": "B-0206", "modelo": "novo", "vendida_em": {"$date": "2026-03-29T00:00:00Z"}}]}
+{"cliente_id": 1068, "nome": "Renato Almeida Ibrahim", "baterias": [{"codigo": "B-0010", "modelo": "novo", "vendida_em": {"$date": "2026-04-25T00:00:00Z"}}]}
+{"cliente_id": 1071, "nome": "Gabriela Ferraz Matos", "baterias": [{"codigo": "B-0494", "modelo": "novo", "vendida_em": {"$date": "2024-02-23T00:00:00Z"}}, {"codigo": "B-0616", "modelo": "novo", "vendida_em": {"$date": "2025-09-16T00:00:00Z"}}]}
+{"cliente_id": 1072, "nome": "Sônia Esteves Uchoa", "baterias": [{"codigo": "B-0914", "modelo": "novo", "vendida_em": {"$date": "2025-01-23T00:00:00Z"}}]}
+{"cliente_id": 1074, "nome": "Gabriela Coelho Dantas", "baterias": [{"codigo": "B-0309", "modelo": "antigo", "vendida_em": {"$date": "2026-01-10T00:00:00Z"}}]}
+{"cliente_id": 1075, "nome": "Valter Tavares Lacerda", "baterias": [{"codigo": "B-0758", "modelo": "novo", "vendida_em": {"$date": "2026-07-14T00:00:00Z"}}, {"codigo": "B-0942", "modelo": "novo", "vendida_em": {"$date": "2024-03-30T00:00:00Z"}}]}
+{"cliente_id": 1077, "nome": "Vitor Werneck Jardim", "baterias": [{"codigo": "B-0625", "modelo": "antigo", "vendida_em": {"$date": "2026-04-04T00:00:00Z"}}]}
+{"cliente_id": 1080, "nome": "Lucas Farias Batista", "baterias": [{"codigo": "B-0039", "modelo": "antigo", "vendida_em": {"$date": "2025-10-14T00:00:00Z"}}, {"codigo": "B-0071", "modelo": "antigo", "vendida_em": {"$date": "2026-07-02T00:00:00Z"}}, {"codigo": "B-0817", "modelo": "antigo", "vendida_em": {"$date": "2024-11-02T00:00:00Z"}}]}
+{"cliente_id": 1081, "nome": "Otto Domingues Inácio", "baterias": [{"codigo": "B-0260", "modelo": "novo", "vendida_em": {"$date": "2024-04-24T00:00:00Z"}}]}
+{"cliente_id": 1082, "nome": "Úrsula Amaral Rocha", "baterias": [{"codigo": "B-0235", "modelo": "antigo", "vendida_em": {"$date": "2025-01-13T00:00:00Z"}}]}
+{"cliente_id": 1083, "nome": "Otto Paiva Moraes", "baterias": [{"codigo": "B-0491", "modelo": "antigo", "vendida_em": {"$date": "2025-08-04T00:00:00Z"}}, {"codigo": "B-0607", "modelo": "antigo", "vendida_em": {"$date": "2024-12-28T00:00:00Z"}}]}
+{"cliente_id": 1084, "nome": "Sônia Fontes Valadares", "baterias": [{"codigo": "B-0503", "modelo": "antigo", "vendida_em": {"$date": "2026-09-23T00:00:00Z"}}, {"codigo": "B-0548", "modelo": "novo", "vendida_em": {"$date": "2025-06-12T00:00:00Z"}}]}
+{"cliente_id": 1085, "nome": "Breno Vasconcelos Teixeira", "baterias": [{"codigo": "B-0741", "modelo": "antigo", "vendida_em": {"$date": "2024-03-26T00:00:00Z"}}]}
+{"cliente_id": 1089, "nome": "Denise Valadares Fontes", "baterias": [{"codigo": "B-0592", "modelo": "novo", "vendida_em": {"$date": "2024-03-08T00:00:00Z"}}, {"codigo": "B-0855", "modelo": "antigo", "vendida_em": {"$date": "2024-01-27T00:00:00Z"}}]}
+{"cliente_id": 1091, "nome": "Tânia Ribeiro Esperança", "baterias": [{"codigo": "B-0420", "modelo": "novo", "vendida_em": {"$date": "2025-07-01T00:00:00Z"}}]}
+{"cliente_id": 1093, "nome": "João Jardim Domingues", "baterias": [{"codigo": "B-0061", "modelo": "antigo", "vendida_em": {"$date": "2025-04-18T00:00:00Z"}}]}
+{"cliente_id": 1094, "nome": "Wagner Henrique Tavares", "baterias": [{"codigo": "B-0232", "modelo": "novo", "vendida_em": {"$date": "2024-04-18T00:00:00Z"}}]}
+{"cliente_id": 1099, "nome": "Valter Werneck Vasconcelos", "baterias": [{"codigo": "B-0573", "modelo": "antigo", "vendida_em": {"$date": "2024-12-19T00:00:00Z"}}, {"codigo": "B-0757", "modelo": "antigo", "vendida_em": {"$date": "2024-05-29T00:00:00Z"}}]}
+{"cliente_id": 1100, "nome": "Denise Ibrahim Ibrahim", "baterias": [{"codigo": "B-0734", "modelo": "novo", "vendida_em": {"$date": "2025-11-10T00:00:00Z"}}]}
+{"cliente_id": 1104, "nome": "Sílvia Macedo Werneck", "baterias": [{"codigo": "B-0605", "modelo": "antigo", "vendida_em": {"$date": "2024-09-07T00:00:00Z"}}]}
+{"cliente_id": 1106, "nome": "Patrícia Fontes Barros", "baterias": [{"codigo": "B-0568", "modelo": "novo", "vendida_em": {"$date": "2026-01-23T00:00:00Z"}}, {"codigo": "B-0622", "modelo": "novo", "vendida_em": {"$date": "2025-10-14T00:00:00Z"}}]}
+{"cliente_id": 1108, "nome": "Mariana Domingues Coelho", "baterias": [{"codigo": "B-0577", "modelo": "antigo", "vendida_em": {"$date": "2026-04-03T00:00:00Z"}}]}
+{"cliente_id": 1112, "nome": "Heitor Werneck Matos", "baterias": [{"codigo": "B-0170", "modelo": "novo", "vendida_em": {"$date": "2024-03-10T00:00:00Z"}}]}
+{"cliente_id": 1113, "nome": "Yara Nunes Domingues", "baterias": [{"codigo": "B-0448", "modelo": "novo", "vendida_em": {"$date": "2025-08-13T00:00:00Z"}}]}
+{"cliente_id": 1119, "nome": "Irene Andrade Xavier", "baterias": [{"codigo": "B-0041", "modelo": "antigo", "vendida_em": {"$date": "2025-03-21T00:00:00Z"}}]}
+{"cliente_id": 1126, "nome": "Quitéria Barros Campos", "baterias": [{"codigo": "B-0317", "modelo": "antigo", "vendida_em": {"$date": "2024-07-28T00:00:00Z"}}]}
+{"cliente_id": 1129, "nome": "Nelson Pereira Ferraz", "baterias": [{"codigo": "B-0430", "modelo": "novo", "vendida_em": {"$date": "2024-01-18T00:00:00Z"}}, {"codigo": "B-0504", "modelo": "novo", "vendida_em": {"$date": "2025-12-31T00:00:00Z"}}, {"codigo": "B-0557", "modelo": "antigo", "vendida_em": {"$date": "2024-01-16T00:00:00Z"}}]}
+{"cliente_id": 1131, "nome": "Rafael Almeida Santos", "baterias": [{"codigo": "B-0512", "modelo": "novo", "vendida_em": {"$date": "2024-08-16T00:00:00Z"}}]}
+{"cliente_id": 1132, "nome": "Zélia Xavier Batista", "baterias": [{"codigo": "B-0090", "modelo": "novo", "vendida_em": {"$date": "2026-09-16T00:00:00Z"}}]}
+{"cliente_id": 1136, "nome": "Hugo Inácio Cardoso", "baterias": [{"codigo": "B-0200", "modelo": "novo", "vendida_em": {"$date": "2026-09-17T00:00:00Z"}}]}
+{"cliente_id": 1138, "nome": "Denise Valadares Ibrahim", "baterias": [{"codigo": "B-0208", "modelo": "novo", "vendida_em": {"$date": "2024-04-05T00:00:00Z"}}]}
+{"cliente_id": 1140, "nome": "Elaine Uchoa Barros", "baterias": [{"codigo": "B-0906", "modelo": "novo", "vendida_em": {"$date": "2026-08-14T00:00:00Z"}}]}
+{"cliente_id": 1141, "nome": "Cíntia Lopes Henrique", "baterias": [{"codigo": "B-0282", "modelo": "novo", "vendida_em": {"$date": "2024-05-02T00:00:00Z"}}, {"codigo": "B-0777", "modelo": "antigo", "vendida_em": {"$date": "2026-01-29T00:00:00Z"}}]}
+{"cliente_id": 1143, "nome": "Diego Queiroz Vasconcelos", "baterias": [{"codigo": "B-0535", "modelo": "antigo", "vendida_em": {"$date": "2025-10-09T00:00:00Z"}}]}
+{"cliente_id": 1147, "nome": "Fábio Andrade Amaral", "baterias": [{"codigo": "B-0231", "modelo": "antigo", "vendida_em": {"$date": "2025-06-01T00:00:00Z"}}]}
+{"cliente_id": 1149, "nome": "Quitéria Rocha Yamada", "baterias": [{"codigo": "B-0706", "modelo": "novo", "vendida_em": {"$date": "2025-06-23T00:00:00Z"}}]}
+{"cliente_id": 1151, "nome": "Otto Farias Uchoa", "baterias": [{"codigo": "B-0627", "modelo": "antigo", "vendida_em": {"$date": "2026-07-28T00:00:00Z"}}]}
+{"cliente_id": 1152, "nome": "Quitéria Klein Esperança", "baterias": [{"codigo": "B-0250", "modelo": "novo", "vendida_em": {"$date": "2024-03-02T00:00:00Z"}}, {"codigo": "B-0500", "modelo": "novo", "vendida_em": {"$date": "2026-08-19T00:00:00Z"}}, {"codigo": "B-0792", "modelo": "novo", "vendida_em": {"$date": "2026-09-27T00:00:00Z"}}]}
+{"cliente_id": 1155, "nome": "Mariana Valadares Vasconcelos", "baterias": [{"codigo": "B-0831", "modelo": "antigo", "vendida_em": {"$date": "2024-08-17T00:00:00Z"}}]}
+{"cliente_id": 1156, "nome": "Renato Duarte Teixeira", "baterias": [{"codigo": "B-0862", "modelo": "novo", "vendida_em": {"$date": "2024-10-22T00:00:00Z"}}]}
+{"cliente_id": 1157, "nome": "Wagner Yamada Guimarães", "baterias": [{"codigo": "B-0673", "modelo": "antigo", "vendida_em": {"$date": "2024-01-09T00:00:00Z"}}, {"codigo": "B-0913", "modelo": "antigo", "vendida_em": {"$date": "2024-10-11T00:00:00Z"}}]}
+{"cliente_id": 1161, "nome": "Sílvia Barros Junqueira", "baterias": [{"codigo": "B-0302", "modelo": "novo", "vendida_em": {"$date": "2025-03-18T00:00:00Z"}}]}
+{"cliente_id": 1166, "nome": "Zélia Moraes Inácio", "baterias": [{"codigo": "B-0687", "modelo": "antigo", "vendida_em": {"$date": "2025-09-29T00:00:00Z"}}]}
+{"cliente_id": 1172, "nome": "Caio Esteves Ferraz", "baterias": [{"codigo": "B-0813", "modelo": "antigo", "vendida_em": {"$date": "2024-07-14T00:00:00Z"}}]}
+{"cliente_id": 1176, "nome": "Adriana Vasconcelos Farias", "baterias": [{"codigo": "B-0032", "modelo": "novo", "vendida_em": {"$date": "2025-04-07T00:00:00Z"}}, {"codigo": "B-0753", "modelo": "antigo", "vendida_em": {"$date": "2024-02-09T00:00:00Z"}}, {"codigo": "B-0885", "modelo": "antigo", "vendida_em": {"$date": "2025-06-15T00:00:00Z"}}]}
+{"cliente_id": 1177, "nome": "Irene Rocha Fontes", "baterias": [{"codigo": "B-0099", "modelo": "antigo", "vendida_em": {"$date": "2024-11-19T00:00:00Z"}}]}
+{"cliente_id": 1184, "nome": "Wagner Coelho Campos", "baterias": [{"codigo": "B-0640", "modelo": "novo", "vendida_em": {"$date": "2024-03-26T00:00:00Z"}}]}
+{"cliente_id": 1190, "nome": "Carla Esperança Salgado", "baterias": [{"codigo": "B-0671", "modelo": "antigo", "vendida_em": {"$date": "2024-10-15T00:00:00Z"}}]}
+{"cliente_id": 1193, "nome": "Tânia Nunes Tavares", "baterias": [{"codigo": "B-0582", "modelo": "novo", "vendida_em": {"$date": "2026-06-20T00:00:00Z"}}, {"codigo": "B-0583", "modelo": "antigo", "vendida_em": {"$date": "2026-05-19T00:00:00Z"}}]}
+{"cliente_id": 1194, "nome": "Bruno Salgado Paiva", "baterias": [{"codigo": "B-0509", "modelo": "antigo", "vendida_em": {"$date": "2026-01-30T00:00:00Z"}}]}
+{"cliente_id": 1197, "nome": "Breno Oliveira Santos", "baterias": [{"codigo": "B-0172", "modelo": "novo", "vendida_em": {"$date": "2024-07-23T00:00:00Z"}}]}
+{"cliente_id": 1204, "nome": "Valter Borges Vasconcelos", "baterias": [{"codigo": "B-0312", "modelo": "novo", "vendida_em": {"$date": "2025-03-02T00:00:00Z"}}]}
+{"cliente_id": 1211, "nome": "Bruno Inácio Almeida", "baterias": [{"codigo": "B-0661", "modelo": "antigo", "vendida_em": {"$date": "2024-09-30T00:00:00Z"}}]}
+{"cliente_id": 1213, "nome": "Caio Farias Holanda", "baterias": [{"codigo": "B-0499", "modelo": "antigo", "vendida_em": {"$date": "2024-06-25T00:00:00Z"}}, {"codigo": "B-0899", "modelo": "antigo", "vendida_em": {"$date": "2026-08-12T00:00:00Z"}}]}
+{"cliente_id": 1214, "nome": "Úrsula Farias Holanda", "baterias": [{"codigo": "B-0052", "modelo": "novo", "vendida_em": {"$date": "2025-05-29T00:00:00Z"}}]}
+{"cliente_id": 1220, "nome": "Alice Rocha Guimarães", "baterias": [{"codigo": "B-0495", "modelo": "antigo", "vendida_em": {"$date": "2026-08-03T00:00:00Z"}}, {"codigo": "B-0632", "modelo": "novo", "vendida_em": {"$date": "2025-10-10T00:00:00Z"}}]}
+{"cliente_id": 1222, "nome": "Gabriela Vasconcelos Holanda", "baterias": [{"codigo": "B-0615", "modelo": "antigo", "vendida_em": {"$date": "2024-11-19T00:00:00Z"}}]}
+{"cliente_id": 1224, "nome": "Isabela Dantas Rocha", "baterias": [{"codigo": "B-0241", "modelo": "antigo", "vendida_em": {"$date": "2026-04-17T00:00:00Z"}}, {"codigo": "B-0977", "modelo": "antigo", "vendida_em": {"$date": "2025-11-12T00:00:00Z"}}]}
+{"cliente_id": 1225, "nome": "Denise Cardoso Jardim", "baterias": [{"codigo": "B-0599", "modelo": "antigo", "vendida_em": {"$date": "2026-01-14T00:00:00Z"}}]}
+{"cliente_id": 1226, "nome": "Quitéria Nunes Vasconcelos", "baterias": [{"codigo": "B-0383", "modelo": "antigo", "vendida_em": {"$date": "2024-03-29T00:00:00Z"}}]}
+{"cliente_id": 1227, "nome": "Tiago Amaral Moraes", "baterias": [{"codigo": "B-0752", "modelo": "novo", "vendida_em": {"$date": "2025-02-11T00:00:00Z"}}]}
+{"cliente_id": 1230, "nome": "Giovana Nogueira Lopes", "baterias": [{"codigo": "B-0198", "modelo": "novo", "vendida_em": {"$date": "2024-12-14T00:00:00Z"}}, {"codigo": "B-0704", "modelo": "novo", "vendida_em": {"$date": "2025-12-16T00:00:00Z"}}, {"codigo": "B-0900", "modelo": "novo", "vendida_em": {"$date": "2026-08-14T00:00:00Z"}}]}
+{"cliente_id": 1233, "nome": "Marta Amaral Henrique", "baterias": [{"codigo": "B-0036", "modelo": "novo", "vendida_em": {"$date": "2025-06-02T00:00:00Z"}}, {"codigo": "B-0860", "modelo": "novo", "vendida_em": {"$date": "2026-03-23T00:00:00Z"}}]}
+{"cliente_id": 1234, "nome": "Nelson Coelho Werneck", "baterias": [{"codigo": "B-0005", "modelo": "antigo", "vendida_em": {"$date": "2024-11-08T00:00:00Z"}}, {"codigo": "B-0923", "modelo": "antigo", "vendida_em": {"$date": "2024-11-09T00:00:00Z"}}]}
+{"cliente_id": 1235, "nome": "Fábio Cardoso Batista", "baterias": [{"codigo": "B-0663", "modelo": "antigo", "vendida_em": {"$date": "2024-10-15T00:00:00Z"}}]}
+{"cliente_id": 1236, "nome": "Otto Queiroz Teixeira", "baterias": [{"codigo": "B-0732", "modelo": "novo", "vendida_em": {"$date": "2024-12-07T00:00:00Z"}}]}
+{"cliente_id": 1239, "nome": "Fábio Vasconcelos Batista", "baterias": [{"codigo": "B-0558", "modelo": "novo", "vendida_em": {"$date": "2024-04-30T00:00:00Z"}}, {"codigo": "B-0570", "modelo": "novo", "vendida_em": {"$date": "2026-04-21T00:00:00Z"}}]}
+{"cliente_id": 1240, "nome": "Leonardo Borges Ibrahim", "baterias": [{"codigo": "B-0798", "modelo": "novo", "vendida_em": {"$date": "2024-05-11T00:00:00Z"}}]}
+{"cliente_id": 1242, "nome": "Carla Ferraz Henrique", "baterias": [{"codigo": "B-0158", "modelo": "novo", "vendida_em": {"$date": "2025-01-28T00:00:00Z"}}, {"codigo": "B-0243", "modelo": "antigo", "vendida_em": {"$date": "2025-04-11T00:00:00Z"}}]}
+{"cliente_id": 1246, "nome": "Patrícia Zanetti Amaral", "baterias": [{"codigo": "B-0307", "modelo": "antigo", "vendida_em": {"$date": "2026-07-29T00:00:00Z"}}]}
+{"cliente_id": 1248, "nome": "Nelson Lopes Pereira", "baterias": [{"codigo": "B-0081", "modelo": "antigo", "vendida_em": {"$date": "2024-02-28T00:00:00Z"}}]}
+{"cliente_id": 1251, "nome": "Patrícia Moraes Queiroz", "baterias": [{"codigo": "B-0054", "modelo": "novo", "vendida_em": {"$date": "2024-06-17T00:00:00Z"}}, {"codigo": "B-0736", "modelo": "novo", "vendida_em": {"$date": "2024-11-10T00:00:00Z"}}]}
+{"cliente_id": 1254, "nome": "Adriana Esteves Xavier", "baterias": [{"codigo": "B-0348", "modelo": "novo", "vendida_em": {"$date": "2025-08-06T00:00:00Z"}}, {"codigo": "B-0959", "modelo": "antigo", "vendida_em": {"$date": "2025-04-22T00:00:00Z"}}]}
+{"cliente_id": 1255, "nome": "Adriana Gomes Campos", "baterias": [{"codigo": "B-0008", "modelo": "novo", "vendida_em": {"$date": "2024-06-17T00:00:00Z"}}]}
+{"cliente_id": 1258, "nome": "Leonardo Gomes Salgado", "baterias": [{"codigo": "B-0416", "modelo": "novo", "vendida_em": {"$date": "2025-05-08T00:00:00Z"}}, {"codigo": "B-0642", "modelo": "novo", "vendida_em": {"$date": "2024-10-26T00:00:00Z"}}, {"codigo": "B-0892", "modelo": "novo", "vendida_em": {"$date": "2024-10-03T00:00:00Z"}}]}
+{"cliente_id": 1261, "nome": "Karina Vasconcelos Inácio", "baterias": [{"codigo": "B-0998", "modelo": "novo", "vendida_em": {"$date": "2025-08-17T00:00:00Z"}}]}
+{"cliente_id": 1263, "nome": "Giovana Vasconcelos Zanetti", "baterias": [{"codigo": "B-0497", "modelo": "antigo", "vendida_em": {"$date": "2024-05-26T00:00:00Z"}}]}
+{"cliente_id": 1265, "nome": "Alice Lopes Henrique", "baterias": [{"codigo": "B-0405", "modelo": "antigo", "vendida_em": {"$date": "2026-10-07T00:00:00Z"}}, {"codigo": "B-0785", "modelo": "antigo", "vendida_em": {"$date": "2024-12-14T00:00:00Z"}}]}
+{"cliente_id": 1269, "nome": "Yara Teixeira Salgado", "baterias": [{"codigo": "B-0381", "modelo": "antigo", "vendida_em": {"$date": "2024-03-19T00:00:00Z"}}]}
+{"cliente_id": 1270, "nome": "Vitor Uchoa Ribeiro", "baterias": [{"codigo": "B-0325", "modelo": "antigo", "vendida_em": {"$date": "2025-08-04T00:00:00Z"}}]}
+{"cliente_id": 1271, "nome": "Kátia Ibrahim Amaral", "baterias": [{"codigo": "B-0454", "modelo": "novo", "vendida_em": {"$date": "2025-10-01T00:00:00Z"}}, {"codigo": "B-0460", "modelo": "novo", "vendida_em": {"$date": "2024-11-08T00:00:00Z"}}, {"codigo": "B-0593", "modelo": "antigo", "vendida_em": {"$date": "2024-06-20T00:00:00Z"}}]}
+{"cliente_id": 1273, "nome": "Hugo Queiroz Fontes", "baterias": [{"codigo": "B-0323", "modelo": "antigo", "vendida_em": {"$date": "2026-04-24T00:00:00Z"}}]}
+{"cliente_id": 1274, "nome": "Paulo Gomes Oliveira", "baterias": [{"codigo": "B-0376", "modelo": "novo", "vendida_em": {"$date": "2026-02-18T00:00:00Z"}}]}
+{"cliente_id": 1275, "nome": "Lucas Coelho Nunes", "baterias": [{"codigo": "B-0214", "modelo": "novo", "vendida_em": {"$date": "2026-04-02T00:00:00Z"}}, {"codigo": "B-0514", "modelo": "novo", "vendida_em": {"$date": "2026-09-22T00:00:00Z"}}, {"codigo": "B-0662", "modelo": "novo", "vendida_em": {"$date": "2024-06-29T00:00:00Z"}}]}
+{"cliente_id": 1281, "nome": "Mariana Santos Cardoso", "baterias": [{"codigo": "B-0149", "modelo": "antigo", "vendida_em": {"$date": "2024-07-14T00:00:00Z"}}, {"codigo": "B-0182", "modelo": "novo", "vendida_em": {"$date": "2024-06-12T00:00:00Z"}}, {"codigo": "B-0606", "modelo": "novo", "vendida_em": {"$date": "2024-01-07T00:00:00Z"}}, {"codigo": "B-0733", "modelo": "antigo", "vendida_em": {"$date": "2026-08-03T00:00:00Z"}}]}
+{"cliente_id": 1282, "nome": "Otto Santos Almeida", "baterias": [{"codigo": "B-0805", "modelo": "antigo", "vendida_em": {"$date": "2026-05-22T00:00:00Z"}}]}
+{"cliente_id": 1284, "nome": "Jorge Pereira Vasconcelos", "baterias": [{"codigo": "B-0874", "modelo": "novo", "vendida_em": {"$date": "2026-01-07T00:00:00Z"}}]}
+{"cliente_id": 1286, "nome": "Úrsula Lacerda Domingues", "baterias": [{"codigo": "B-0507", "modelo": "antigo", "vendida_em": {"$date": "2026-05-23T00:00:00Z"}}]}
+{"cliente_id": 1290, "nome": "Wagner Werneck Inácio", "baterias": [{"codigo": "B-0324", "modelo": "novo", "vendida_em": {"$date": "2024-12-01T00:00:00Z"}}, {"codigo": "B-0835", "modelo": "antigo", "vendida_em": {"$date": "2024-06-23T00:00:00Z"}}]}
+{"cliente_id": 1293, "nome": "Caio Oliveira Amaral", "baterias": [{"codigo": "B-0371", "modelo": "antigo", "vendida_em": {"$date": "2025-09-09T00:00:00Z"}}, {"codigo": "B-0936", "modelo": "novo", "vendida_em": {"$date": "2026-03-17T00:00:00Z"}}]}
+{"cliente_id": 1296, "nome": "Bruno Werneck Lopes", "baterias": [{"codigo": "B-0975", "modelo": "antigo", "vendida_em": {"$date": "2026-01-27T00:00:00Z"}}]}
+{"cliente_id": 1298, "nome": "Quitéria Holanda Campos", "baterias": [{"codigo": "B-0125", "modelo": "antigo", "vendida_em": {"$date": "2025-04-20T00:00:00Z"}}]}
+{"cliente_id": 1311, "nome": "Alice Ibrahim Klein", "baterias": [{"codigo": "B-0417", "modelo": "antigo", "vendida_em": {"$date": "2025-03-01T00:00:00Z"}}, {"codigo": "B-0464", "modelo": "novo", "vendida_em": {"$date": "2025-10-12T00:00:00Z"}}]}
+{"cliente_id": 1312, "nome": "Quitéria Salgado Rocha", "baterias": [{"codigo": "B-0563", "modelo": "antigo", "vendida_em": {"$date": "2024-01-15T00:00:00Z"}}, {"codigo": "B-0650", "modelo": "novo", "vendida_em": {"$date": "2024-04-07T00:00:00Z"}}]}
+{"cliente_id": 1314, "nome": "Bruno Werneck Campos", "baterias": [{"codigo": "B-0971", "modelo": "antigo", "vendida_em": {"$date": "2024-03-24T00:00:00Z"}}]}
+{"cliente_id": 1319, "nome": "Otto Barros Domingues", "baterias": [{"codigo": "B-0015", "modelo": "antigo", "vendida_em": {"$date": "2025-04-20T00:00:00Z"}}]}
+{"cliente_id": 1324, "nome": "Elaine Esteves Junqueira", "baterias": [{"codigo": "B-0304", "modelo": "novo", "vendida_em": {"$date": "2026-01-07T00:00:00Z"}}]}
+{"cliente_id": 1326, "nome": "Sônia Nunes Rocha", "baterias": [{"codigo": "B-0072", "modelo": "novo", "vendida_em": {"$date": "2025-10-11T00:00:00Z"}}]}
+{"cliente_id": 1328, "nome": "Eduarda Cardoso Inácio", "baterias": [{"codigo": "B-0140", "modelo": "novo", "vendida_em": {"$date": "2026-09-15T00:00:00Z"}}, {"codigo": "B-0541", "modelo": "antigo", "vendida_em": {"$date": "2024-06-28T00:00:00Z"}}]}
+{"cliente_id": 1330, "nome": "João Jardim Zanetti", "baterias": [{"codigo": "B-0604", "modelo": "novo", "vendida_em": {"$date": "2025-12-14T00:00:00Z"}}, {"codigo": "B-0762", "modelo": "novo", "vendida_em": {"$date": "2025-08-29T00:00:00Z"}}]}
+{"cliente_id": 1333, "nome": "Wagner Xavier Batista", "baterias": [{"codigo": "B-0024", "modelo": "novo", "vendida_em": {"$date": "2025-01-19T00:00:00Z"}}, {"codigo": "B-0270", "modelo": "novo", "vendida_em": {"$date": "2026-06-02T00:00:00Z"}}, {"codigo": "B-0438", "modelo": "novo", "vendida_em": {"$date": "2025-06-07T00:00:00Z"}}, {"codigo": "B-0943", "modelo": "antigo", "vendida_em": {"$date": "2026-05-30T00:00:00Z"}}]}
+{"cliente_id": 1335, "nome": "Quitéria Oliveira Santos", "baterias": [{"codigo": "B-0549", "modelo": "antigo", "vendida_em": {"$date": "2024-07-02T00:00:00Z"}}]}
+{"cliente_id": 1336, "nome": "Sílvia Matos Almeida", "baterias": [{"codigo": "B-0150", "modelo": "novo", "vendida_em": {"$date": "2024-02-15T00:00:00Z"}}, {"codigo": "B-0351", "modelo": "antigo", "vendida_em": {"$date": "2026-02-21T00:00:00Z"}}]}
+{"cliente_id": 1339, "nome": "Cíntia Lopes Moraes", "baterias": [{"codigo": "B-0547", "modelo": "antigo", "vendida_em": {"$date": "2024-05-04T00:00:00Z"}}, {"codigo": "B-0747", "modelo": "antigo", "vendida_em": {"$date": "2026-10-08T00:00:00Z"}}]}
+{"cliente_id": 1344, "nome": "Sílvia Nunes Inácio", "baterias": [{"codigo": "B-0038", "modelo": "novo", "vendida_em": {"$date": "2024-02-22T00:00:00Z"}}, {"codigo": "B-0634", "modelo": "novo", "vendida_em": {"$date": "2024-09-05T00:00:00Z"}}]}
+{"cliente_id": 1346, "nome": "Leonardo Borges Valadares", "baterias": [{"codigo": "B-0297", "modelo": "antigo", "vendida_em": {"$date": "2026-06-12T00:00:00Z"}}]}
+{"cliente_id": 1347, "nome": "Nelson Batista Paiva", "baterias": [{"codigo": "B-0655", "modelo": "antigo", "vendida_em": {"$date": "2025-10-18T00:00:00Z"}}]}
+{"cliente_id": 1354, "nome": "Nelson Paiva Dantas", "baterias": [{"codigo": "B-0237", "modelo": "antigo", "vendida_em": {"$date": "2025-12-26T00:00:00Z"}}]}
+{"cliente_id": 1359, "nome": "Denise Oliveira Guimarães", "baterias": [{"codigo": "B-0298", "modelo": "novo", "vendida_em": {"$date": "2026-01-27T00:00:00Z"}}, {"codigo": "B-0806", "modelo": "novo", "vendida_em": {"$date": "2025-12-27T00:00:00Z"}}]}
+{"cliente_id": 1361, "nome": "Sônia Barros Gomes", "baterias": [{"codigo": "B-0602", "modelo": "novo", "vendida_em": {"$date": "2024-11-19T00:00:00Z"}}, {"codigo": "B-0603", "modelo": "antigo", "vendida_em": {"$date": "2025-02-03T00:00:00Z"}}, {"codigo": "B-0760", "modelo": "novo", "vendida_em": {"$date": "2025-10-03T00:00:00Z"}}]}
+{"cliente_id": 1364, "nome": "Felipe Inácio Macedo", "baterias": [{"codigo": "B-0035", "modelo": "antigo", "vendida_em": {"$date": "2026-09-06T00:00:00Z"}}, {"codigo": "B-0067", "modelo": "antigo", "vendida_em": {"$date": "2024-05-06T00:00:00Z"}}]}
+{"cliente_id": 1367, "nome": "Irene Uchoa Guimarães", "baterias": [{"codigo": "B-0406", "modelo": "novo", "vendida_em": {"$date": "2024-03-02T00:00:00Z"}}]}
+{"cliente_id": 1373, "nome": "Paulo Santos Macedo", "baterias": [{"codigo": "B-0033", "modelo": "antigo", "vendida_em": {"$date": "2024-04-17T00:00:00Z"}}, {"codigo": "B-0614", "modelo": "novo", "vendida_em": {"$date": "2026-02-16T00:00:00Z"}}]}
+{"cliente_id": 1375, "nome": "Tânia Ferraz Barros", "baterias": [{"codigo": "B-0106", "modelo": "novo", "vendida_em": {"$date": "2025-01-27T00:00:00Z"}}, {"codigo": "B-0522", "modelo": "novo", "vendida_em": {"$date": "2025-10-01T00:00:00Z"}}]}
+{"cliente_id": 1377, "nome": "Úrsula Coelho Lopes", "baterias": [{"codigo": "B-0124", "modelo": "novo", "vendida_em": {"$date": "2025-01-15T00:00:00Z"}}]}
+{"cliente_id": 1378, "nome": "Elaine Ferraz Fontes", "baterias": [{"codigo": "B-0964", "modelo": "novo", "vendida_em": {"$date": "2026-09-06T00:00:00Z"}}]}
+{"cliente_id": 1383, "nome": "Breno Duarte Ferraz", "baterias": [{"codigo": "B-0107", "modelo": "antigo", "vendida_em": {"$date": "2024-07-01T00:00:00Z"}}, {"codigo": "B-0175", "modelo": "antigo", "vendida_em": {"$date": "2025-01-29T00:00:00Z"}}, {"codigo": "B-0837", "modelo": "antigo", "vendida_em": {"$date": "2025-05-03T00:00:00Z"}}]}
+{"cliente_id": 1388, "nome": "Quitéria Inácio Yamada", "baterias": [{"codigo": "B-0184", "modelo": "novo", "vendida_em": {"$date": "2024-05-27T00:00:00Z"}}]}
+{"cliente_id": 1394, "nome": "Edson Paiva Andrade", "baterias": [{"codigo": "B-0045", "modelo": "antigo", "vendida_em": {"$date": "2024-10-14T00:00:00Z"}}, {"codigo": "B-0167", "modelo": "antigo", "vendida_em": {"$date": "2024-03-31T00:00:00Z"}}]}
+{"cliente_id": 1395, "nome": "Yara Farias Tavares", "baterias": [{"codigo": "B-0887", "modelo": "antigo", "vendida_em": {"$date": "2025-04-29T00:00:00Z"}}, {"codigo": "B-0927", "modelo": "antigo", "vendida_em": {"$date": "2024-03-18T00:00:00Z"}}]}
+{"cliente_id": 1403, "nome": "Nelson Queiroz Batista", "baterias": [{"codigo": "B-0912", "modelo": "novo", "vendida_em": {"$date": "2026-06-19T00:00:00Z"}}]}
+{"cliente_id": 1405, "nome": "Elaine Duarte Esteves", "baterias": [{"codigo": "B-0087", "modelo": "antigo", "vendida_em": {"$date": "2025-09-26T00:00:00Z"}}]}
+{"cliente_id": 1408, "nome": "Vitor Campos Uchoa", "baterias": [{"codigo": "B-0815", "modelo": "antigo", "vendida_em": {"$date": "2024-12-10T00:00:00Z"}}]}
+{"cliente_id": 1413, "nome": "Olívia Henrique Cardoso", "baterias": [{"codigo": "B-0127", "modelo": "antigo", "vendida_em": {"$date": "2025-08-22T00:00:00Z"}}]}
+{"cliente_id": 1416, "nome": "Heitor Werneck Ibrahim", "baterias": [{"codigo": "B-0292", "modelo": "novo", "vendida_em": {"$date": "2025-05-05T00:00:00Z"}}]}
+{"cliente_id": 1417, "nome": "Gabriela Paiva Matos", "baterias": [{"codigo": "B-0256", "modelo": "novo", "vendida_em": {"$date": "2025-09-13T00:00:00Z"}}, {"codigo": "B-0635", "modelo": "antigo", "vendida_em": {"$date": "2024-09-16T00:00:00Z"}}]}
+{"cliente_id": 1419, "nome": "Elaine Esteves Jardim", "baterias": [{"codigo": "B-0347", "modelo": "antigo", "vendida_em": {"$date": "2026-04-14T00:00:00Z"}}, {"codigo": "B-0675", "modelo": "antigo", "vendida_em": {"$date": "2026-01-27T00:00:00Z"}}]}
+{"cliente_id": 1420, "nome": "Bruno Dantas Tavares", "baterias": [{"codigo": "B-0562", "modelo": "novo", "vendida_em": {"$date": "2024-08-21T00:00:00Z"}}, {"codigo": "B-0745", "modelo": "antigo", "vendida_em": {"$date": "2024-07-07T00:00:00Z"}}]}
+{"cliente_id": 1424, "nome": "Paulo Domingues Valadares", "baterias": [{"codigo": "B-0743", "modelo": "antigo", "vendida_em": {"$date": "2025-08-07T00:00:00Z"}}]}
+{"cliente_id": 1427, "nome": "Bruno Moraes Farias", "baterias": [{"codigo": "B-0319", "modelo": "antigo", "vendida_em": {"$date": "2024-04-05T00:00:00Z"}}]}
+{"cliente_id": 1428, "nome": "Heitor Uchoa Esperança", "baterias": [{"codigo": "B-0065", "modelo": "antigo", "vendida_em": {"$date": "2026-06-13T00:00:00Z"}}, {"codigo": "B-0483", "modelo": "antigo", "vendida_em": {"$date": "2024-03-21T00:00:00Z"}}, {"codigo": "B-0617", "modelo": "antigo", "vendida_em": {"$date": "2024-03-20T00:00:00Z"}}, {"codigo": "B-0925", "modelo": "antigo", "vendida_em": {"$date": "2025-04-18T00:00:00Z"}}]}
+{"cliente_id": 1433, "nome": "Rafael Uchoa Campos", "baterias": [{"codigo": "B-0708", "modelo": "novo", "vendida_em": {"$date": "2026-09-25T00:00:00Z"}}]}
+{"cliente_id": 1435, "nome": "Rafael Gomes Guimarães", "baterias": [{"codigo": "B-0126", "modelo": "novo", "vendida_em": {"$date": "2026-10-13T00:00:00Z"}}]}
+{"cliente_id": 1436, "nome": "Eduarda Jardim Campos", "baterias": [{"codigo": "B-0875", "modelo": "antigo", "vendida_em": {"$date": "2026-07-31T00:00:00Z"}}, {"codigo": "B-0901", "modelo": "antigo", "vendida_em": {"$date": "2025-11-09T00:00:00Z"}}]}
+{"cliente_id": 1438, "nome": "Zélia Pereira Domingues", "baterias": [{"codigo": "B-0737", "modelo": "antigo", "vendida_em": {"$date": "2026-09-17T00:00:00Z"}}]}
+{"cliente_id": 1440, "nome": "Úrsula Henrique Esteves", "baterias": [{"codigo": "B-0533", "modelo": "antigo", "vendida_em": {"$date": "2026-06-09T00:00:00Z"}}]}
+{"cliente_id": 1443, "nome": "Alice Lacerda Oliveira", "baterias": [{"codigo": "B-0434", "modelo": "novo", "vendida_em": {"$date": "2025-06-22T00:00:00Z"}}]}
+{"cliente_id": 1444, "nome": "Vitor Coelho Cardoso", "baterias": [{"codigo": "B-0442", "modelo": "novo", "vendida_em": {"$date": "2026-03-19T00:00:00Z"}}]}
+{"cliente_id": 1445, "nome": "Olívia Lopes Duarte", "baterias": [{"codigo": "B-0157", "modelo": "antigo", "vendida_em": {"$date": "2024-06-12T00:00:00Z"}}]}
+{"cliente_id": 1446, "nome": "Sônia Gomes Campos", "baterias": [{"codigo": "B-0714", "modelo": "novo", "vendida_em": {"$date": "2024-10-02T00:00:00Z"}}]}
+{"cliente_id": 1448, "nome": "Adriana Ibrahim Domingues", "baterias": [{"codigo": "B-0120", "modelo": "novo", "vendida_em": {"$date": "2026-03-21T00:00:00Z"}}]}
+{"cliente_id": 1451, "nome": "Sílvia Farias Nogueira", "baterias": [{"codigo": "B-0630", "modelo": "novo", "vendida_em": {"$date": "2025-11-12T00:00:00Z"}}]}
+{"cliente_id": 1457, "nome": "Tiago Inácio Esperança", "baterias": [{"codigo": "B-0865", "modelo": "antigo", "vendida_em": {"$date": "2024-09-19T00:00:00Z"}}]}
+{"cliente_id": 1458, "nome": "Heitor Oliveira Xavier", "baterias": [{"codigo": "B-0715", "modelo": "antigo", "vendida_em": {"$date": "2025-05-07T00:00:00Z"}}]}
+{"cliente_id": 1459, "nome": "Hugo Tavares Lacerda", "baterias": [{"codigo": "B-0781", "modelo": "antigo", "vendida_em": {"$date": "2026-07-22T00:00:00Z"}}]}
+{"cliente_id": 1471, "nome": "Karina Barros Santos", "baterias": [{"codigo": "B-0911", "modelo": "antigo", "vendida_em": {"$date": "2024-12-03T00:00:00Z"}}]}
+{"cliente_id": 1478, "nome": "Olívia Valadares Valadares", "baterias": [{"codigo": "B-0537", "modelo": "antigo", "vendida_em": {"$date": "2026-09-24T00:00:00Z"}}]}
+{"cliente_id": 1479, "nome": "Isabela Almeida Guimarães", "baterias": [{"codigo": "B-0152", "modelo": "novo", "vendida_em": {"$date": "2025-10-21T00:00:00Z"}}, {"codigo": "B-0804", "modelo": "novo", "vendida_em": {"$date": "2024-05-13T00:00:00Z"}}]}
+{"cliente_id": 1484, "nome": "Renato Vasconcelos Almeida", "baterias": [{"codigo": "B-0910", "modelo": "novo", "vendida_em": {"$date": "2026-07-10T00:00:00Z"}}]}
+{"cliente_id": 1491, "nome": "Ximena Cardoso Ferraz", "baterias": [{"codigo": "B-0435", "modelo": "antigo", "vendida_em": {"$date": "2026-01-10T00:00:00Z"}}, {"codigo": "B-0883", "modelo": "antigo", "vendida_em": {"$date": "2025-10-11T00:00:00Z"}}]}
+{"cliente_id": 1492, "nome": "Valter Xavier Esperança", "baterias": [{"codigo": "B-0085", "modelo": "antigo", "vendida_em": {"$date": "2025-12-15T00:00:00Z"}}]}
+{"cliente_id": 1497, "nome": "Leonardo Oliveira Macedo", "baterias": [{"codigo": "B-0160", "modelo": "novo", "vendida_em": {"$date": "2025-08-21T00:00:00Z"}}]}
+{"cliente_id": 1498, "nome": "Lucas Tavares Campos", "baterias": [{"codigo": "B-0299", "modelo": "antigo", "vendida_em": {"$date": "2024-04-06T00:00:00Z"}}]}
+{"cliente_id": 1501, "nome": "Tiago Cardoso Campos", "baterias": [{"codigo": "B-0372", "modelo": "novo", "vendida_em": {"$date": "2025-07-27T00:00:00Z"}}]}
+{"cliente_id": 1508, "nome": "Bruno Salgado Oliveira", "baterias": [{"codigo": "B-0046", "modelo": "novo", "vendida_em": {"$date": "2024-06-29T00:00:00Z"}}, {"codigo": "B-0322", "modelo": "novo", "vendida_em": {"$date": "2024-05-09T00:00:00Z"}}, {"codigo": "B-0827", "modelo": "antigo", "vendida_em": {"$date": "2024-12-15T00:00:00Z"}}]}
+{"cliente_id": 1514, "nome": "Ana Fontes Teixeira", "baterias": [{"codigo": "B-0972", "modelo": "novo", "vendida_em": {"$date": "2026-03-24T00:00:00Z"}}]}
+{"cliente_id": 1521, "nome": "Mariana Jardim Dantas", "baterias": [{"codigo": "B-0679", "modelo": "antigo", "vendida_em": {"$date": "2024-03-19T00:00:00Z"}}]}
+{"cliente_id": 1525, "nome": "Otto Ribeiro Guimarães", "baterias": [{"codigo": "B-0186", "modelo": "novo", "vendida_em": {"$date": "2024-11-25T00:00:00Z"}}, {"codigo": "B-0816", "modelo": "novo", "vendida_em": {"$date": "2025-02-28T00:00:00Z"}}]}
+{"cliente_id": 1529, "nome": "Sílvia Santos Barros", "baterias": [{"codigo": "B-0355", "modelo": "antigo", "vendida_em": {"$date": "2025-07-28T00:00:00Z"}}]}
+{"cliente_id": 1530, "nome": "Leonardo Lopes Klein", "baterias": [{"codigo": "B-0772", "modelo": "novo", "vendida_em": {"$date": "2025-11-19T00:00:00Z"}}]}
+{"cliente_id": 1533, "nome": "Isabela Junqueira Barros", "baterias": [{"codigo": "B-0043", "modelo": "antigo", "vendida_em": {"$date": "2024-12-10T00:00:00Z"}}, {"codigo": "B-0173", "modelo": "antigo", "vendida_em": {"$date": "2025-02-18T00:00:00Z"}}]}
+{"cliente_id": 1534, "nome": "Diego Matos Coelho", "baterias": [{"codigo": "B-0543", "modelo": "antigo", "vendida_em": {"$date": "2026-05-19T00:00:00Z"}}]}
+{"cliente_id": 1536, "nome": "Natália Campos Jardim", "baterias": [{"codigo": "B-0485", "modelo": "antigo", "vendida_em": {"$date": "2026-07-13T00:00:00Z"}}]}
+{"cliente_id": 1542, "nome": "Nelson Dantas Paiva", "baterias": [{"codigo": "B-0271", "modelo": "antigo", "vendida_em": {"$date": "2025-05-19T00:00:00Z"}}]}
+{"cliente_id": 1546, "nome": "Isabela Macedo Junqueira", "baterias": [{"codigo": "B-0163", "modelo": "antigo", "vendida_em": {"$date": "2026-01-01T00:00:00Z"}}, {"codigo": "B-0300", "modelo": "novo", "vendida_em": {"$date": "2024-07-10T00:00:00Z"}}]}
+{"cliente_id": 1547, "nome": "Marta Guimarães Fontes", "baterias": [{"codigo": "B-0190", "modelo": "novo", "vendida_em": {"$date": "2026-07-26T00:00:00Z"}}, {"codigo": "B-0192", "modelo": "novo", "vendida_em": {"$date": "2026-08-05T00:00:00Z"}}, {"codigo": "B-0513", "modelo": "antigo", "vendida_em": {"$date": "2024-10-28T00:00:00Z"}}, {"codigo": "B-0916", "modelo": "novo", "vendida_em": {"$date": "2024-10-02T00:00:00Z"}}]}
+{"cliente_id": 1550, "nome": "Marta Santos Cardoso", "baterias": [{"codigo": "B-0561", "modelo": "antigo", "vendida_em": {"$date": "2025-07-12T00:00:00Z"}}]}
+{"cliente_id": 1556, "nome": "Breno Coelho Xavier", "baterias": [{"codigo": "B-0429", "modelo": "antigo", "vendida_em": {"$date": "2025-12-11T00:00:00Z"}}]}
+{"cliente_id": 1557, "nome": "Ximena Uchoa Coelho", "baterias": [{"codigo": "B-0528", "modelo": "novo", "vendida_em": {"$date": "2026-01-27T00:00:00Z"}}, {"codigo": "B-0963", "modelo": "antigo", "vendida_em": {"$date": "2024-09-03T00:00:00Z"}}]}
+{"cliente_id": 1561, "nome": "Alice Paiva Nogueira", "baterias": [{"codigo": "B-0211", "modelo": "antigo", "vendida_em": {"$date": "2025-03-21T00:00:00Z"}}, {"codigo": "B-0957", "modelo": "antigo", "vendida_em": {"$date": "2026-09-22T00:00:00Z"}}]}
+{"cliente_id": 1564, "nome": "Kátia Yamada Ferraz", "baterias": [{"codigo": "B-0658", "modelo": "novo", "vendida_em": {"$date": "2026-07-01T00:00:00Z"}}]}
+{"cliente_id": 1566, "nome": "Diego Henrique Valadares", "baterias": [{"codigo": "B-0955", "modelo": "antigo", "vendida_em": {"$date": "2024-04-26T00:00:00Z"}}]}
+{"cliente_id": 1567, "nome": "Sônia Pereira Macedo", "baterias": [{"codigo": "B-0807", "modelo": "antigo", "vendida_em": {"$date": "2024-11-22T00:00:00Z"}}]}
+{"cliente_id": 1568, "nome": "Karina Macedo Ferraz", "baterias": [{"codigo": "B-0093", "modelo": "antigo", "vendida_em": {"$date": "2026-04-23T00:00:00Z"}}]}
+{"cliente_id": 1570, "nome": "Denise Xavier Amaral", "baterias": [{"codigo": "B-0618", "modelo": "novo", "vendida_em": {"$date": "2024-01-09T00:00:00Z"}}]}
+{"cliente_id": 1573, "nome": "Breno Fontes Fontes", "baterias": [{"codigo": "B-0445", "modelo": "antigo", "vendida_em": {"$date": "2026-06-08T00:00:00Z"}}]}
+{"cliente_id": 1574, "nome": "Ximena Farias Barros", "baterias": [{"codigo": "B-0740", "modelo": "novo", "vendida_em": {"$date": "2025-07-01T00:00:00Z"}}]}
+{"cliente_id": 1576, "nome": "Irene Esteves Salgado", "baterias": [{"codigo": "B-0213", "modelo": "antigo", "vendida_em": {"$date": "2026-05-02T00:00:00Z"}}]}
+{"cliente_id": 1577, "nome": "Nelson Xavier Zanetti", "baterias": [{"codigo": "B-0199", "modelo": "antigo", "vendida_em": {"$date": "2024-07-31T00:00:00Z"}}]}
+{"cliente_id": 1584, "nome": "Breno Junqueira Inácio", "baterias": [{"codigo": "B-0951", "modelo": "antigo", "vendida_em": {"$date": "2026-05-01T00:00:00Z"}}]}
+{"cliente_id": 1588, "nome": "Kátia Esperança Dantas", "baterias": [{"codigo": "B-0014", "modelo": "novo", "vendida_em": {"$date": "2024-12-30T00:00:00Z"}}]}
+{"cliente_id": 1590, "nome": "Daniel Henrique Santos", "baterias": [{"codigo": "B-0469", "modelo": "antigo", "vendida_em": {"$date": "2026-03-08T00:00:00Z"}}, {"codigo": "B-0721", "modelo": "antigo", "vendida_em": {"$date": "2025-02-03T00:00:00Z"}}, {"codigo": "B-0905", "modelo": "antigo", "vendida_em": {"$date": "2024-02-07T00:00:00Z"}}]}
+{"cliente_id": 1592, "nome": "João Werneck Lopes", "baterias": [{"codigo": "B-0375", "modelo": "antigo", "vendida_em": {"$date": "2025-05-28T00:00:00Z"}}, {"codigo": "B-0783", "modelo": "antigo", "vendida_em": {"$date": "2026-01-21T00:00:00Z"}}]}
+{"cliente_id": 1594, "nome": "Cíntia Gomes Dantas", "baterias": [{"codigo": "B-0116", "modelo": "novo", "vendida_em": {"$date": "2025-06-30T00:00:00Z"}}]}
+{"cliente_id": 1595, "nome": "Wagner Nogueira Vasconcelos", "baterias": [{"codigo": "B-0114", "modelo": "novo", "vendida_em": {"$date": "2024-11-12T00:00:00Z"}}]}
+{"cliente_id": 1597, "nome": "Valter Farias Borges", "baterias": [{"codigo": "B-0621", "modelo": "antigo", "vendida_em": {"$date": "2025-05-17T00:00:00Z"}}]}
+{"cliente_id": 1607, "nome": "Breno Gomes Rocha", "baterias": [{"codigo": "B-0493", "modelo": "antigo", "vendida_em": {"$date": "2026-10-12T00:00:00Z"}}]}
+{"cliente_id": 1612, "nome": "Breno Pereira Valadares", "baterias": [{"codigo": "B-0631", "modelo": "antigo", "vendida_em": {"$date": "2025-10-12T00:00:00Z"}}]}
+{"cliente_id": 1613, "nome": "Irene Pereira Ferraz", "baterias": [{"codigo": "B-0101", "modelo": "antigo", "vendida_em": {"$date": "2026-06-01T00:00:00Z"}}]}
+{"cliente_id": 1614, "nome": "Paulo Esteves Paiva", "baterias": [{"codigo": "B-0597", "modelo": "antigo", "vendida_em": {"$date": "2024-09-08T00:00:00Z"}}]}
+{"cliente_id": 1617, "nome": "Isabela Xavier Paiva", "baterias": [{"codigo": "B-0221", "modelo": "antigo", "vendida_em": {"$date": "2025-03-05T00:00:00Z"}}]}
+{"cliente_id": 1618, "nome": "Elaine Nunes Salgado", "baterias": [{"codigo": "B-0255", "modelo": "antigo", "vendida_em": {"$date": "2026-06-17T00:00:00Z"}}, {"codigo": "B-0261", "modelo": "antigo", "vendida_em": {"$date": "2024-06-28T00:00:00Z"}}, {"codigo": "B-0759", "modelo": "antigo", "vendida_em": {"$date": "2025-02-12T00:00:00Z"}}]}
+{"cliente_id": 1621, "nome": "Zélia Rocha Esteves", "baterias": [{"codigo": "B-0194", "modelo": "novo", "vendida_em": {"$date": "2024-05-26T00:00:00Z"}}, {"codigo": "B-0289", "modelo": "antigo", "vendida_em": {"$date": "2026-07-27T00:00:00Z"}}, {"codigo": "B-0477", "modelo": "antigo", "vendida_em": {"$date": "2024-07-22T00:00:00Z"}}]}
+{"cliente_id": 1624, "nome": "Wagner Henrique Gomes", "baterias": [{"codigo": "B-0193", "modelo": "antigo", "vendida_em": {"$date": "2025-07-27T00:00:00Z"}}, {"codigo": "B-0881", "modelo": "antigo", "vendida_em": {"$date": "2024-08-18T00:00:00Z"}}]}
+{"cliente_id": 1626, "nome": "Daniel Coelho Valadares", "baterias": [{"codigo": "B-0353", "modelo": "antigo", "vendida_em": {"$date": "2024-02-14T00:00:00Z"}}]}
+{"cliente_id": 1627, "nome": "Vitor Fontes Borges", "baterias": [{"codigo": "B-0338", "modelo": "novo", "vendida_em": {"$date": "2025-12-10T00:00:00Z"}}]}
+{"cliente_id": 1630, "nome": "Cíntia Oliveira Klein", "baterias": [{"codigo": "B-0589", "modelo": "antigo", "vendida_em": {"$date": "2025-09-28T00:00:00Z"}}]}
+{"cliente_id": 1631, "nome": "Edson Klein Jardim", "baterias": [{"codigo": "B-0620", "modelo": "novo", "vendida_em": {"$date": "2024-04-26T00:00:00Z"}}, {"codigo": "B-0944", "modelo": "novo", "vendida_em": {"$date": "2025-12-02T00:00:00Z"}}]}
+{"cliente_id": 1634, "nome": "Tiago Almeida Nogueira", "baterias": [{"codigo": "B-0171", "modelo": "antigo", "vendida_em": {"$date": "2025-05-19T00:00:00Z"}}]}
+{"cliente_id": 1635, "nome": "Denise Ferraz Lopes", "baterias": [{"codigo": "B-0761", "modelo": "antigo", "vendida_em": {"$date": "2025-11-27T00:00:00Z"}}]}
+{"cliente_id": 1637, "nome": "Lucas Inácio Santos", "baterias": [{"codigo": "B-0249", "modelo": "antigo", "vendida_em": {"$date": "2026-01-26T00:00:00Z"}}, {"codigo": "B-0595", "modelo": "antigo", "vendida_em": {"$date": "2025-08-10T00:00:00Z"}}, {"codigo": "B-0995", "modelo": "antigo", "vendida_em": {"$date": "2024-05-12T00:00:00Z"}}]}
+{"cliente_id": 1639, "nome": "Kátia Uchoa Dantas", "baterias": [{"codigo": "B-0176", "modelo": "novo", "vendida_em": {"$date": "2024-10-30T00:00:00Z"}}]}
+{"cliente_id": 1642, "nome": "Breno Inácio Ferraz", "baterias": [{"codigo": "B-0280", "modelo": "novo", "vendida_em": {"$date": "2024-01-14T00:00:00Z"}}, {"codigo": "B-0803", "modelo": "antigo", "vendida_em": {"$date": "2025-08-25T00:00:00Z"}}]}
+{"cliente_id": 1643, "nome": "Bruno Xavier Duarte", "baterias": [{"codigo": "B-0841", "modelo": "antigo", "vendida_em": {"$date": "2025-04-17T00:00:00Z"}}]}
+{"cliente_id": 1645, "nome": "Elaine Santos Fontes", "baterias": [{"codigo": "B-0253", "modelo": "antigo", "vendida_em": {"$date": "2025-03-17T00:00:00Z"}}]}
+{"cliente_id": 1646, "nome": "Breno Fontes Werneck", "baterias": [{"codigo": "B-0685", "modelo": "antigo", "vendida_em": {"$date": "2025-04-03T00:00:00Z"}}]}
+{"cliente_id": 1647, "nome": "Quitéria Domingues Esteves", "baterias": [{"codigo": "B-0064", "modelo": "novo", "vendida_em": {"$date": "2026-10-09T00:00:00Z"}}, {"codigo": "B-0286", "modelo": "novo", "vendida_em": {"$date": "2024-11-23T00:00:00Z"}}]}
+{"cliente_id": 1649, "nome": "Leonardo Holanda Werneck", "baterias": [{"codigo": "B-0581", "modelo": "antigo", "vendida_em": {"$date": "2026-06-20T00:00:00Z"}}]}
+{"cliente_id": 1650, "nome": "Rafael Nunes Queiroz", "baterias": [{"codigo": "B-0141", "modelo": "antigo", "vendida_em": {"$date": "2025-11-29T00:00:00Z"}}]}
+{"cliente_id": 1651, "nome": "Natália Duarte Oliveira", "baterias": [{"codigo": "B-0154", "modelo": "novo", "vendida_em": {"$date": "2026-04-13T00:00:00Z"}}, {"codigo": "B-0523", "modelo": "antigo", "vendida_em": {"$date": "2024-07-14T00:00:00Z"}}]}
+{"cliente_id": 1655, "nome": "Yara Xavier Duarte", "baterias": [{"codigo": "B-0128", "modelo": "novo", "vendida_em": {"$date": "2026-06-28T00:00:00Z"}}]}
+{"cliente_id": 1656, "nome": "Yara Paiva Farias", "baterias": [{"codigo": "B-0066", "modelo": "novo", "vendida_em": {"$date": "2026-09-11T00:00:00Z"}}]}
+{"cliente_id": 1662, "nome": "Carla Pereira Gomes", "baterias": [{"codigo": "B-0244", "modelo": "novo", "vendida_em": {"$date": "2026-05-24T00:00:00Z"}}, {"codigo": "B-0335", "modelo": "antigo", "vendida_em": {"$date": "2024-08-11T00:00:00Z"}}]}
+{"cliente_id": 1667, "nome": "Caio Jardim Barros", "baterias": [{"codigo": "B-0458", "modelo": "novo", "vendida_em": {"$date": "2025-03-01T00:00:00Z"}}]}
+{"cliente_id": 1668, "nome": "Úrsula Pereira Vasconcelos", "baterias": [{"codigo": "B-0058", "modelo": "novo", "vendida_em": {"$date": "2024-05-24T00:00:00Z"}}, {"codigo": "B-0400", "modelo": "novo", "vendida_em": {"$date": "2025-01-25T00:00:00Z"}}]}
+{"cliente_id": 1672, "nome": "Yara Henrique Zanetti", "baterias": [{"codigo": "B-0440", "modelo": "novo", "vendida_em": {"$date": "2025-05-11T00:00:00Z"}}, {"codigo": "B-0443", "modelo": "antigo", "vendida_em": {"$date": "2026-10-13T00:00:00Z"}}, {"codigo": "B-0536", "modelo": "novo", "vendida_em": {"$date": "2025-04-24T00:00:00Z"}}]}
+{"cliente_id": 1674, "nome": "Úrsula Xavier Klein", "baterias": [{"codigo": "B-0540", "modelo": "novo", "vendida_em": {"$date": "2026-04-27T00:00:00Z"}}]}
+{"cliente_id": 1677, "nome": "Yara Nogueira Xavier", "baterias": [{"codigo": "B-0918", "modelo": "novo", "vendida_em": {"$date": "2026-04-25T00:00:00Z"}}]}
+{"cliente_id": 1678, "nome": "Olívia Pereira Queiroz", "baterias": [{"codigo": "B-0040", "modelo": "novo", "vendida_em": {"$date": "2024-04-21T00:00:00Z"}}, {"codigo": "B-0189", "modelo": "antigo", "vendida_em": {"$date": "2026-08-03T00:00:00Z"}}, {"codigo": "B-0902", "modelo": "novo", "vendida_em": {"$date": "2024-03-04T00:00:00Z"}}]}
+{"cliente_id": 1679, "nome": "Vitor Barros Inácio", "baterias": [{"codigo": "B-0104", "modelo": "novo", "vendida_em": {"$date": "2025-06-10T00:00:00Z"}}, {"codigo": "B-0138", "modelo": "novo", "vendida_em": {"$date": "2025-10-23T00:00:00Z"}}, {"codigo": "B-0903", "modelo": "antigo", "vendida_em": {"$date": "2025-09-11T00:00:00Z"}}]}
+{"cliente_id": 1685, "nome": "Paulo Werneck Rocha", "baterias": [{"codigo": "B-0129", "modelo": "antigo", "vendida_em": {"$date": "2024-08-09T00:00:00Z"}}, {"codigo": "B-0724", "modelo": "novo", "vendida_em": {"$date": "2024-03-26T00:00:00Z"}}]}
+{"cliente_id": 1691, "nome": "Marta Esperança Xavier", "baterias": [{"codigo": "B-0003", "modelo": "antigo", "vendida_em": {"$date": "2024-09-22T00:00:00Z"}}, {"codigo": "B-0202", "modelo": "novo", "vendida_em": {"$date": "2024-09-13T00:00:00Z"}}]}
+{"cliente_id": 1692, "nome": "Eduarda Campos Almeida", "baterias": [{"codigo": "B-0422", "modelo": "novo", "vendida_em": {"$date": "2025-09-19T00:00:00Z"}}, {"codigo": "B-0952", "modelo": "novo", "vendida_em": {"$date": "2025-07-22T00:00:00Z"}}]}
+{"cliente_id": 1694, "nome": "Isabela Almeida Dantas", "baterias": [{"codigo": "B-0387", "modelo": "antigo", "vendida_em": {"$date": "2025-05-06T00:00:00Z"}}]}
+{"cliente_id": 1696, "nome": "Caio Domingues Nunes", "baterias": [{"codigo": "B-0148", "modelo": "novo", "vendida_em": {"$date": "2026-04-28T00:00:00Z"}}, {"codigo": "B-0364", "modelo": "novo", "vendida_em": {"$date": "2024-01-29T00:00:00Z"}}, {"codigo": "B-0403", "modelo": "antigo", "vendida_em": {"$date": "2025-07-25T00:00:00Z"}}]}
+{"cliente_id": 1699, "nome": "Valter Pereira Gomes", "baterias": [{"codigo": "B-0717", "modelo": "antigo", "vendida_em": {"$date": "2024-08-02T00:00:00Z"}}]}
+{"cliente_id": 1703, "nome": "Elaine Xavier Yamada", "baterias": [{"codigo": "B-0699", "modelo": "antigo", "vendida_em": {"$date": "2026-05-29T00:00:00Z"}}]}
+{"cliente_id": 1704, "nome": "Isabela Jardim Werneck", "baterias": [{"codigo": "B-0546", "modelo": "novo", "vendida_em": {"$date": "2026-05-05T00:00:00Z"}}]}
+{"cliente_id": 1709, "nome": "Irene Borges Santos", "baterias": [{"codigo": "B-0849", "modelo": "antigo", "vendida_em": {"$date": "2024-11-30T00:00:00Z"}}]}
+{"cliente_id": 1711, "nome": "Vitor Matos Zanetti", "baterias": [{"codigo": "B-0344", "modelo": "novo", "vendida_em": {"$date": "2024-10-30T00:00:00Z"}}]}
+{"cliente_id": 1720, "nome": "Irene Ribeiro Gomes", "baterias": [{"codigo": "B-0034", "modelo": "novo", "vendida_em": {"$date": "2024-07-18T00:00:00Z"}}, {"codigo": "B-0049", "modelo": "antigo", "vendida_em": {"$date": "2025-07-18T00:00:00Z"}}, {"codigo": "B-0720", "modelo": "novo", "vendida_em": {"$date": "2025-09-04T00:00:00Z"}}]}
+{"cliente_id": 1721, "nome": "Diego Moraes Almeida", "baterias": [{"codigo": "B-0305", "modelo": "antigo", "vendida_em": {"$date": "2024-08-17T00:00:00Z"}}]}
+{"cliente_id": 1724, "nome": "Natália Ribeiro Inácio", "baterias": [{"codigo": "B-0518", "modelo": "novo", "vendida_em": {"$date": "2026-07-14T00:00:00Z"}}]}
+{"cliente_id": 1725, "nome": "Eduarda Esperança Esteves", "baterias": [{"codigo": "B-0374", "modelo": "novo", "vendida_em": {"$date": "2025-01-10T00:00:00Z"}}]}
+{"cliente_id": 1726, "nome": "Quitéria Rocha Batista", "baterias": [{"codigo": "B-0265", "modelo": "antigo", "vendida_em": {"$date": "2026-04-01T00:00:00Z"}}]}
+{"cliente_id": 1727, "nome": "Adriana Holanda Queiroz", "baterias": [{"codigo": "B-0590", "modelo": "novo", "vendida_em": {"$date": "2024-07-09T00:00:00Z"}}]}
+{"cliente_id": 1735, "nome": "Quitéria Almeida Lopes", "baterias": [{"codigo": "B-0738", "modelo": "novo", "vendida_em": {"$date": "2025-01-29T00:00:00Z"}}]}
+{"cliente_id": 1736, "nome": "Ana Pereira Salgado", "baterias": [{"codigo": "B-0999", "modelo": "antigo", "vendida_em": {"$date": "2024-08-21T00:00:00Z"}}]}
+{"cliente_id": 1738, "nome": "Cíntia Lacerda Tavares", "baterias": [{"codigo": "B-0264", "modelo": "novo", "vendida_em": {"$date": "2026-02-01T00:00:00Z"}}]}
+{"cliente_id": 1741, "nome": "Mariana Uchoa Campos", "baterias": [{"codigo": "B-0349", "modelo": "antigo", "vendida_em": {"$date": "2026-08-03T00:00:00Z"}}]}
+{"cliente_id": 1747, "nome": "Tiago Esteves Dantas", "baterias": [{"codigo": "B-0686", "modelo": "novo", "vendida_em": {"$date": "2025-07-16T00:00:00Z"}}]}
+{"cliente_id": 1748, "nome": "Gabriela Xavier Santos", "baterias": [{"codigo": "B-0960", "modelo": "novo", "vendida_em": {"$date": "2025-01-22T00:00:00Z"}}]}
+{"cliente_id": 1751, "nome": "Elaine Holanda Farias", "baterias": [{"codigo": "B-0396", "modelo": "novo", "vendida_em": {"$date": "2025-03-09T00:00:00Z"}}]}
+{"cliente_id": 1753, "nome": "Yara Moraes Salgado", "baterias": [{"codigo": "B-0890", "modelo": "novo", "vendida_em": {"$date": "2024-04-24T00:00:00Z"}}]}
+{"cliente_id": 1754, "nome": "Patrícia Campos Lacerda", "baterias": [{"codigo": "B-0555", "modelo": "antigo", "vendida_em": {"$date": "2026-01-20T00:00:00Z"}}]}
+{"cliente_id": 1756, "nome": "Gabriela Queiroz Almeida", "baterias": [{"codigo": "B-0224", "modelo": "novo", "vendida_em": {"$date": "2026-02-23T00:00:00Z"}}]}
+{"cliente_id": 1766, "nome": "Mariana Henrique Barros", "baterias": [{"codigo": "B-0633", "modelo": "antigo", "vendida_em": {"$date": "2025-01-11T00:00:00Z"}}]}
+{"cliente_id": 1771, "nome": "Wagner Zanetti Ribeiro", "baterias": [{"codigo": "B-0047", "modelo": "antigo", "vendida_em": {"$date": "2026-08-26T00:00:00Z"}}]}
+{"cliente_id": 1773, "nome": "Felipe Duarte Nogueira", "baterias": [{"codigo": "B-0051", "modelo": "antigo", "vendida_em": {"$date": "2024-09-28T00:00:00Z"}}, {"codigo": "B-0754", "modelo": "novo", "vendida_em": {"$date": "2026-02-24T00:00:00Z"}}]}
+{"cliente_id": 1774, "nome": "Ximena Valadares Lopes", "baterias": [{"codigo": "B-0946", "modelo": "novo", "vendida_em": {"$date": "2026-01-15T00:00:00Z"}}]}
+{"cliente_id": 1781, "nome": "Mariana Gomes Amaral", "baterias": [{"codigo": "B-0108", "modelo": "novo", "vendida_em": {"$date": "2024-04-07T00:00:00Z"}}, {"codigo": "B-0147", "modelo": "antigo", "vendida_em": {"$date": "2024-09-24T00:00:00Z"}}]}
+{"cliente_id": 1782, "nome": "Alice Ribeiro Duarte", "baterias": [{"codigo": "B-0744", "modelo": "novo", "vendida_em": {"$date": "2025-12-12T00:00:00Z"}}]}
+{"cliente_id": 1784, "nome": "Patrícia Yamada Junqueira", "baterias": [{"codigo": "B-0967", "modelo": "antigo", "vendida_em": {"$date": "2026-03-18T00:00:00Z"}}]}
+{"cliente_id": 1785, "nome": "Tiago Teixeira Dantas", "baterias": [{"codigo": "B-0110", "modelo": "novo", "vendida_em": {"$date": "2025-05-24T00:00:00Z"}}]}
+{"cliente_id": 1786, "nome": "Bruno Esteves Nogueira", "baterias": [{"codigo": "B-0368", "modelo": "novo", "vendida_em": {"$date": "2024-06-02T00:00:00Z"}}]}
+{"cliente_id": 1788, "nome": "Paulo Lopes Uchoa", "baterias": [{"codigo": "B-0306", "modelo": "novo", "vendida_em": {"$date": "2026-08-28T00:00:00Z"}}]}
+{"cliente_id": 1790, "nome": "Otto Rocha Dantas", "baterias": [{"codigo": "B-0828", "modelo": "novo", "vendida_em": {"$date": "2024-07-20T00:00:00Z"}}]}
+{"cliente_id": 1793, "nome": "Sílvia Santos Werneck", "baterias": [{"codigo": "B-0646", "modelo": "novo", "vendida_em": {"$date": "2026-02-03T00:00:00Z"}}]}
+{"cliente_id": 1794, "nome": "Kátia Santos Werneck", "baterias": [{"codigo": "B-0100", "modelo": "novo", "vendida_em": {"$date": "2026-09-02T00:00:00Z"}}]}
+{"cliente_id": 1795, "nome": "Alice Esteves Guimarães", "baterias": [{"codigo": "B-0303", "modelo": "antigo", "vendida_em": {"$date": "2026-05-22T00:00:00Z"}}]}
+{"cliente_id": 1803, "nome": "Cíntia Tavares Batista", "baterias": [{"codigo": "B-0696", "modelo": "novo", "vendida_em": {"$date": "2026-05-14T00:00:00Z"}}]}
+{"cliente_id": 1804, "nome": "Giovana Gomes Tavares", "baterias": [{"codigo": "B-0653", "modelo": "antigo", "vendida_em": {"$date": "2024-06-09T00:00:00Z"}}]}
+{"cliente_id": 1805, "nome": "Tiago Uchoa Inácio", "baterias": [{"codigo": "B-0990", "modelo": "novo", "vendida_em": {"$date": "2024-11-12T00:00:00Z"}}]}
+{"cliente_id": 1807, "nome": "Kátia Werneck Pereira", "baterias": [{"codigo": "B-0843", "modelo": "antigo", "vendida_em": {"$date": "2025-09-15T00:00:00Z"}}]}
+{"cliente_id": 1809, "nome": "Denise Inácio Holanda", "baterias": [{"codigo": "B-0534", "modelo": "novo", "vendida_em": {"$date": "2024-04-11T00:00:00Z"}}, {"codigo": "B-0950", "modelo": "novo", "vendida_em": {"$date": "2026-06-23T00:00:00Z"}}]}
+{"cliente_id": 1812, "nome": "Sônia Pereira Holanda", "baterias": [{"codigo": "B-0468", "modelo": "novo", "vendida_em": {"$date": "2024-04-15T00:00:00Z"}}, {"codigo": "B-0969", "modelo": "antigo", "vendida_em": {"$date": "2025-04-29T00:00:00Z"}}]}
+{"cliente_id": 1814, "nome": "Elaine Uchoa Tavares", "baterias": [{"codigo": "B-0017", "modelo": "antigo", "vendida_em": {"$date": "2026-05-03T00:00:00Z"}}, {"codigo": "B-0247", "modelo": "antigo", "vendida_em": {"$date": "2025-09-04T00:00:00Z"}}]}
+{"cliente_id": 1815, "nome": "Sílvia Campos Ferraz", "baterias": [{"codigo": "B-0183", "modelo": "antigo", "vendida_em": {"$date": "2024-09-12T00:00:00Z"}}, {"codigo": "B-0976", "modelo": "novo", "vendida_em": {"$date": "2025-12-12T00:00:00Z"}}]}
+{"cliente_id": 1819, "nome": "Eduarda Amaral Inácio", "baterias": [{"codigo": "B-0210", "modelo": "novo", "vendida_em": {"$date": "2025-12-11T00:00:00Z"}}]}
+{"cliente_id": 1821, "nome": "Jorge Lopes Ferraz", "baterias": [{"codigo": "B-0188", "modelo": "novo", "vendida_em": {"$date": "2024-10-12T00:00:00Z"}}, {"codigo": "B-0867", "modelo": "antigo", "vendida_em": {"$date": "2025-01-20T00:00:00Z"}}]}
+{"cliente_id": 1823, "nome": "Bruno Esperança Ribeiro", "baterias": [{"codigo": "B-0700", "modelo": "novo", "vendida_em": {"$date": "2026-05-24T00:00:00Z"}}]}
+{"cliente_id": 1824, "nome": "Breno Coelho Esperança", "baterias": [{"codigo": "B-0580", "modelo": "novo", "vendida_em": {"$date": "2024-10-16T00:00:00Z"}}]}
+{"cliente_id": 1825, "nome": "Bruno Xavier Santos", "baterias": [{"codigo": "B-0212", "modelo": "novo", "vendida_em": {"$date": "2026-03-01T00:00:00Z"}}]}
+{"cliente_id": 1826, "nome": "Alice Almeida Valadares", "baterias": [{"codigo": "B-0452", "modelo": "novo", "vendida_em": {"$date": "2025-08-12T00:00:00Z"}}]}
+{"cliente_id": 1828, "nome": "Marta Almeida Ferraz", "baterias": [{"codigo": "B-0062", "modelo": "novo", "vendida_em": {"$date": "2024-08-30T00:00:00Z"}}, {"codigo": "B-0498", "modelo": "novo", "vendida_em": {"$date": "2025-03-25T00:00:00Z"}}]}
+{"cliente_id": 1831, "nome": "Ana Werneck Rocha", "baterias": [{"codigo": "B-0012", "modelo": "novo", "vendida_em": {"$date": "2026-04-03T00:00:00Z"}}, {"codigo": "B-0554", "modelo": "novo", "vendida_em": {"$date": "2024-10-05T00:00:00Z"}}]}
+{"cliente_id": 1834, "nome": "Adriana Moraes Queiroz", "baterias": [{"codigo": "B-0258", "modelo": "novo", "vendida_em": {"$date": "2024-05-22T00:00:00Z"}}]}
+{"cliente_id": 1835, "nome": "Vitor Oliveira Pereira", "baterias": [{"codigo": "B-0083", "modelo": "antigo", "vendida_em": {"$date": "2025-01-08T00:00:00Z"}}, {"codigo": "B-0834", "modelo": "novo", "vendida_em": {"$date": "2026-08-02T00:00:00Z"}}]}
+{"cliente_id": 1836, "nome": "Elaine Almeida Salgado", "baterias": [{"codigo": "B-0701", "modelo": "antigo", "vendida_em": {"$date": "2025-04-05T00:00:00Z"}}]}
+{"cliente_id": 1845, "nome": "Wagner Lacerda Nunes", "baterias": [{"codigo": "B-0810", "modelo": "novo", "vendida_em": {"$date": "2026-01-12T00:00:00Z"}}]}
+{"cliente_id": 1848, "nome": "Yara Lacerda Cardoso", "baterias": [{"codigo": "B-0153", "modelo": "antigo", "vendida_em": {"$date": "2024-11-01T00:00:00Z"}}, {"codigo": "B-0956", "modelo": "novo", "vendida_em": {"$date": "2025-10-02T00:00:00Z"}}, {"codigo": "B-0992", "modelo": "novo", "vendida_em": {"$date": "2024-12-19T00:00:00Z"}}]}
+{"cliente_id": 1851, "nome": "Olívia Xavier Moraes", "baterias": [{"codigo": "B-0791", "modelo": "antigo", "vendida_em": {"$date": "2024-02-02T00:00:00Z"}}, {"codigo": "B-0800", "modelo": "novo", "vendida_em": {"$date": "2025-11-14T00:00:00Z"}}]}
+{"cliente_id": 1852, "nome": "Patrícia Jardim Zanetti", "baterias": [{"codigo": "B-0145", "modelo": "antigo", "vendida_em": {"$date": "2024-04-01T00:00:00Z"}}, {"codigo": "B-0859", "modelo": "antigo", "vendida_em": {"$date": "2025-08-04T00:00:00Z"}}, {"codigo": "B-0941", "modelo": "antigo", "vendida_em": {"$date": "2026-06-22T00:00:00Z"}}]}
+{"cliente_id": 1857, "nome": "Leonardo Amaral Fontes", "baterias": [{"codigo": "B-0223", "modelo": "antigo", "vendida_em": {"$date": "2025-04-19T00:00:00Z"}}]}
+{"cliente_id": 1858, "nome": "Breno Rocha Nogueira", "baterias": [{"codigo": "B-0377", "modelo": "antigo", "vendida_em": {"$date": "2025-10-24T00:00:00Z"}}]}
+{"cliente_id": 1860, "nome": "Cíntia Henrique Nogueira", "baterias": [{"codigo": "B-0006", "modelo": "novo", "vendida_em": {"$date": "2026-03-20T00:00:00Z"}}]}
+{"cliente_id": 1861, "nome": "Ana Lacerda Holanda", "baterias": [{"codigo": "B-0288", "modelo": "novo", "vendida_em": {"$date": "2026-04-12T00:00:00Z"}}]}
+{"cliente_id": 1864, "nome": "Mariana Vasconcelos Vasconcelos", "baterias": [{"codigo": "B-0238", "modelo": "novo", "vendida_em": {"$date": "2025-01-15T00:00:00Z"}}, {"codigo": "B-0478", "modelo": "novo", "vendida_em": {"$date": "2026-01-02T00:00:00Z"}}]}
+{"cliente_id": 1865, "nome": "Quitéria Esteves Moraes", "baterias": [{"codigo": "B-0379", "modelo": "antigo", "vendida_em": {"$date": "2024-06-06T00:00:00Z"}}, {"codigo": "B-0980", "modelo": "novo", "vendida_em": {"$date": "2026-06-15T00:00:00Z"}}]}
+{"cliente_id": 1866, "nome": "Sônia Batista Santos", "baterias": [{"codigo": "B-0204", "modelo": "novo", "vendida_em": {"$date": "2024-07-21T00:00:00Z"}}, {"codigo": "B-0850", "modelo": "novo", "vendida_em": {"$date": "2025-07-30T00:00:00Z"}}]}
+{"cliente_id": 1868, "nome": "Denise Nogueira Campos", "baterias": [{"codigo": "B-0938", "modelo": "novo", "vendida_em": {"$date": "2026-03-08T00:00:00Z"}}]}
+{"cliente_id": 1874, "nome": "Bruno Esteves Henrique", "baterias": [{"codigo": "B-0385", "modelo": "antigo", "vendida_em": {"$date": "2026-09-29T00:00:00Z"}}]}
+{"cliente_id": 1877, "nome": "Denise Holanda Oliveira", "baterias": [{"codigo": "B-0362", "modelo": "novo", "vendida_em": {"$date": "2024-01-01T00:00:00Z"}}, {"codigo": "B-0863", "modelo": "antigo", "vendida_em": {"$date": "2025-05-07T00:00:00Z"}}]}
+{"cliente_id": 1884, "nome": "Ximena Amaral Uchoa", "baterias": [{"codigo": "B-0402", "modelo": "novo", "vendida_em": {"$date": "2024-01-23T00:00:00Z"}}, {"codigo": "B-0894", "modelo": "novo", "vendida_em": {"$date": "2024-01-11T00:00:00Z"}}]}
+{"cliente_id": 1887, "nome": "Gabriela Ferraz Coelho", "baterias": [{"codigo": "B-0984", "modelo": "novo", "vendida_em": {"$date": "2024-07-25T00:00:00Z"}}]}
+{"cliente_id": 1893, "nome": "Sônia Domingues Andrade", "baterias": [{"codigo": "B-0778", "modelo": "novo", "vendida_em": {"$date": "2025-08-11T00:00:00Z"}}]}
+{"cliente_id": 1895, "nome": "Natália Ibrahim Campos", "baterias": [{"codigo": "B-0462", "modelo": "novo", "vendida_em": {"$date": "2024-03-02T00:00:00Z"}}]}
+{"cliente_id": 1896, "nome": "Sílvia Yamada Salgado", "baterias": [{"codigo": "B-0974", "modelo": "novo", "vendida_em": {"$date": "2026-07-03T00:00:00Z"}}]}
+{"cliente_id": 1897, "nome": "Rafael Uchoa Salgado", "baterias": [{"codigo": "B-0648", "modelo": "novo", "vendida_em": {"$date": "2026-09-17T00:00:00Z"}}, {"codigo": "B-0749", "modelo": "antigo", "vendida_em": {"$date": "2026-01-12T00:00:00Z"}}]}
+{"cliente_id": 1898, "nome": "Denise Macedo Gomes", "baterias": [{"codigo": "B-0257", "modelo": "antigo", "vendida_em": {"$date": "2025-12-07T00:00:00Z"}}, {"codigo": "B-0424", "modelo": "novo", "vendida_em": {"$date": "2024-09-16T00:00:00Z"}}]}
+{"cliente_id": 1901, "nome": "Karina Ribeiro Yamada", "baterias": [{"codigo": "B-0432", "modelo": "novo", "vendida_em": {"$date": "2024-03-15T00:00:00Z"}}]}
+{"cliente_id": 1902, "nome": "Lucas Nogueira Jardim", "baterias": [{"codigo": "B-0449", "modelo": "antigo", "vendida_em": {"$date": "2024-11-01T00:00:00Z"}}]}
+{"cliente_id": 1903, "nome": "Elaine Nogueira Xavier", "baterias": [{"codigo": "B-0730", "modelo": "novo", "vendida_em": {"$date": "2025-08-19T00:00:00Z"}}, {"codigo": "B-0895", "modelo": "antigo", "vendida_em": {"$date": "2025-09-07T00:00:00Z"}}]}
+{"cliente_id": 1904, "nome": "Vitor Gomes Tavares", "baterias": [{"codigo": "B-0845", "modelo": "antigo", "vendida_em": {"$date": "2025-02-21T00:00:00Z"}}]}
+{"cliente_id": 1910, "nome": "Úrsula Domingues Rocha", "baterias": [{"codigo": "B-0388", "modelo": "novo", "vendida_em": {"$date": "2026-04-07T00:00:00Z"}}]}
+{"cliente_id": 1915, "nome": "Edson Valadares Moraes", "baterias": [{"codigo": "B-0092", "modelo": "novo", "vendida_em": {"$date": "2026-02-24T00:00:00Z"}}, {"codigo": "B-0205", "modelo": "antigo", "vendida_em": {"$date": "2026-02-01T00:00:00Z"}}, {"codigo": "B-0544", "modelo": "novo", "vendida_em": {"$date": "2024-06-27T00:00:00Z"}}]}
+{"cliente_id": 1922, "nome": "Leonardo Zanetti Duarte", "baterias": [{"codigo": "B-0878", "modelo": "novo", "vendida_em": {"$date": "2024-11-30T00:00:00Z"}}]}
+{"cliente_id": 1924, "nome": "Cíntia Ibrahim Duarte", "baterias": [{"codigo": "B-0766", "modelo": "novo", "vendida_em": {"$date": "2026-01-23T00:00:00Z"}}]}
+{"cliente_id": 1926, "nome": "Tiago Henrique Tavares", "baterias": [{"codigo": "B-0151", "modelo": "antigo", "vendida_em": {"$date": "2024-05-18T00:00:00Z"}}]}
+{"cliente_id": 1927, "nome": "Quitéria Moraes Jardim", "baterias": [{"codigo": "B-0861", "modelo": "antigo", "vendida_em": {"$date": "2026-02-12T00:00:00Z"}}]}
+{"cliente_id": 1928, "nome": "Cíntia Santos Campos", "baterias": [{"codigo": "B-0399", "modelo": "antigo", "vendida_em": {"$date": "2026-09-03T00:00:00Z"}}]}
+{"cliente_id": 1934, "nome": "Natália Yamada Yamada", "baterias": [{"codigo": "B-0105", "modelo": "antigo", "vendida_em": {"$date": "2026-09-23T00:00:00Z"}}, {"codigo": "B-0273", "modelo": "antigo", "vendida_em": {"$date": "2026-02-28T00:00:00Z"}}]}
+{"cliente_id": 1935, "nome": "Breno Junqueira Zanetti", "baterias": [{"codigo": "B-0166", "modelo": "novo", "vendida_em": {"$date": "2025-01-30T00:00:00Z"}}, {"codigo": "B-0933", "modelo": "antigo", "vendida_em": {"$date": "2024-02-22T00:00:00Z"}}]}
+{"cliente_id": 1943, "nome": "Cíntia Pereira Coelho", "baterias": [{"codigo": "B-0031", "modelo": "antigo", "vendida_em": {"$date": "2024-11-07T00:00:00Z"}}]}
+{"cliente_id": 1947, "nome": "Vitor Nunes Batista", "baterias": [{"codigo": "B-0027", "modelo": "antigo", "vendida_em": {"$date": "2024-01-24T00:00:00Z"}}]}
+{"cliente_id": 1948, "nome": "Cíntia Dantas Jardim", "baterias": [{"codigo": "B-0315", "modelo": "antigo", "vendida_em": {"$date": "2026-07-31T00:00:00Z"}}, {"codigo": "B-0529", "modelo": "antigo", "vendida_em": {"$date": "2026-06-15T00:00:00Z"}}]}
+{"cliente_id": 1951, "nome": "Fábio Nunes Dantas", "baterias": [{"codigo": "B-0465", "modelo": "antigo", "vendida_em": {"$date": "2024-06-14T00:00:00Z"}}]}
+{"cliente_id": 1955, "nome": "Úrsula Rocha Andrade", "baterias": [{"codigo": "B-0756", "modelo": "novo", "vendida_em": {"$date": "2026-01-26T00:00:00Z"}}]}
+{"cliente_id": 1958, "nome": "Rafael Oliveira Macedo", "baterias": [{"codigo": "B-0089", "modelo": "antigo", "vendida_em": {"$date": "2024-11-09T00:00:00Z"}}]}
+{"cliente_id": 1960, "nome": "Sônia Uchoa Duarte", "baterias": [{"codigo": "B-0711", "modelo": "antigo", "vendida_em": {"$date": "2024-03-11T00:00:00Z"}}]}
+{"cliente_id": 1963, "nome": "Tânia Paiva Ferraz", "baterias": [{"codigo": "B-0525", "modelo": "antigo", "vendida_em": {"$date": "2026-03-18T00:00:00Z"}}]}
+{"cliente_id": 1964, "nome": "Jorge Campos Batista", "baterias": [{"codigo": "B-0968", "modelo": "novo", "vendida_em": {"$date": "2025-10-19T00:00:00Z"}}]}
+{"cliente_id": 1966, "nome": "Paulo Tavares Domingues", "baterias": [{"codigo": "B-0564", "modelo": "novo", "vendida_em": {"$date": "2024-09-22T00:00:00Z"}}]}
+{"cliente_id": 1969, "nome": "Jorge Tavares Paiva", "baterias": [{"codigo": "B-0077", "modelo": "antigo", "vendida_em": {"$date": "2026-09-04T00:00:00Z"}}]}
+{"cliente_id": 1973, "nome": "Natália Oliveira Henrique", "baterias": [{"codigo": "B-0197", "modelo": "antigo", "vendida_em": {"$date": "2025-12-14T00:00:00Z"}}]}
+{"cliente_id": 1976, "nome": "Ximena Batista Holanda", "baterias": [{"codigo": "B-0169", "modelo": "antigo", "vendida_em": {"$date": "2024-06-04T00:00:00Z"}}]}
+{"cliente_id": 1979, "nome": "Leonardo Paiva Gomes", "baterias": [{"codigo": "B-0880", "modelo": "novo", "vendida_em": {"$date": "2026-04-19T00:00:00Z"}}, {"codigo": "B-0909", "modelo": "antigo", "vendida_em": {"$date": "2026-02-15T00:00:00Z"}}]}
+{"cliente_id": 1980, "nome": "Isabela Zanetti Santos", "baterias": [{"codigo": "B-0639", "modelo": "antigo", "vendida_em": {"$date": "2026-05-12T00:00:00Z"}}, {"codigo": "B-0811", "modelo": "antigo", "vendida_em": {"$date": "2026-09-01T00:00:00Z"}}]}
+{"cliente_id": 1981, "nome": "Giovana Rocha Matos", "baterias": [{"codigo": "B-0412", "modelo": "novo", "vendida_em": {"$date": "2024-10-08T00:00:00Z"}}, {"codigo": "B-0501", "modelo": "antigo", "vendida_em": {"$date": "2024-08-13T00:00:00Z"}}, {"codigo": "B-0656", "modelo": "novo", "vendida_em": {"$date": "2024-06-16T00:00:00Z"}}]}
+{"cliente_id": 1983, "nome": "Otto Macedo Uchoa", "baterias": [{"codigo": "B-0852", "modelo": "novo", "vendida_em": {"$date": "2026-09-26T00:00:00Z"}}]}
+{"cliente_id": 1984, "nome": "Giovana Andrade Henrique", "baterias": [{"codigo": "B-0137", "modelo": "antigo", "vendida_em": {"$date": "2025-06-17T00:00:00Z"}}]}
+{"cliente_id": 1986, "nome": "Zélia Ribeiro Inácio", "baterias": [{"codigo": "B-0080", "modelo": "novo", "vendida_em": {"$date": "2025-01-05T00:00:00Z"}}]}
+{"cliente_id": 1987, "nome": "Paulo Werneck Ribeiro", "baterias": [{"codigo": "B-0770", "modelo": "novo", "vendida_em": {"$date": "2025-08-23T00:00:00Z"}}]}
+{"cliente_id": 1991, "nome": "Carla Pereira Esperança", "baterias": [{"codigo": "B-0475", "modelo": "antigo", "vendida_em": {"$date": "2025-05-23T00:00:00Z"}}]}
+{"cliente_id": 1993, "nome": "Natália Campos Yamada", "baterias": [{"codigo": "B-0135", "modelo": "antigo", "vendida_em": {"$date": "2026-07-29T00:00:00Z"}}]}
+{"cliente_id": 1996, "nome": "Rafael Andrade Coelho", "baterias": [{"codigo": "B-0826", "modelo": "novo", "vendida_em": {"$date": "2026-05-10T00:00:00Z"}}, {"codigo": "B-0922", "modelo": "novo", "vendida_em": {"$date": "2026-06-21T00:00:00Z"}}]}

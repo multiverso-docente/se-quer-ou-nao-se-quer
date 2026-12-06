@@ -1,0 +1,31 @@
+@startuml
+' Figura 5.2 - Como uma ligação "muitos para muitos" vira tabela
+skinparam monochrome true
+skinparam dpi 200
+skinparam shadowing false
+skinparam defaultFontName Arial
+hide circle
+
+rectangle "Antes (conceitual)" {
+  entity "Ordem de serviço" as o1
+  entity "Peça" as p1
+  o1 }o--o{ p1 : usa
+}
+
+rectangle "Depois (lógico)" {
+  entity ordens_servico {
+    *id : INT <<PK>>
+  }
+  entity itens_ordem {
+    *ordem_id : INT <<PK, FK>>
+    *peca_id : INT <<PK, FK>>
+    --
+    *quantidade : INT
+  }
+  entity pecas {
+    *id : INT <<PK>>
+  }
+  ordens_servico ||--o{ itens_ordem
+  pecas ||--o{ itens_ordem
+}
+@enduml
