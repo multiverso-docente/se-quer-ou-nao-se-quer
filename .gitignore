@@ -1,0 +1,10 @@
+# Este repositório é PÚBLICO: nunca versionar segredos nem dados reais.
+.env
+*.env
+*.key
+*.pem
+*.secret
+*.bak
+*.dump
+.DS_Store
+Thumbs.db
